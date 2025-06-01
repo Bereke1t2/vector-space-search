@@ -11,6 +11,8 @@ const nextConfig = {
   },
   webpack: (config) => {
     // pdfjs-dist only needs the native canvas package when rendering in Node
+    config.resolve.alias.canvas = false
+    return config
 }
 
 export default nextConfig
