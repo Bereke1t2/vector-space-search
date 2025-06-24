@@ -9,3 +9,6 @@ export type DocumentInput = {
 }
 
 export type DocumentData = {
+  name: string
+  content: string
+  type: string
