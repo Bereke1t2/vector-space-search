@@ -3,3 +3,5 @@
 export type RankingModel = "tfidf" | "bm25"
 
 export type DocumentInput = {
+  name: string
+  content: string
