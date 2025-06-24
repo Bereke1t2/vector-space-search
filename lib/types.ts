@@ -7,3 +7,5 @@ export type DocumentInput = {
   content: string
   type: string
 }
+
+export type DocumentData = {
