@@ -1,3 +1,5 @@
 // Shared type definitions for the vector space search engine
 
 export type RankingModel = "tfidf" | "bm25"
+
+export type DocumentInput = {
