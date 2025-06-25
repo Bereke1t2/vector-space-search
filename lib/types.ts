@@ -20,3 +20,6 @@ export type DocumentData = {
 }
 
 export type ModelData = {
+  version: number
+  documents: Record<string, DocumentData>
+  idf: Record<string, number>
