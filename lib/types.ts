@@ -25,3 +25,5 @@ export type ModelData = {
   idf: Record<string, number>
   terms: string[]
   avgDocLength: number
+}
+
