@@ -27,3 +27,5 @@ export type ModelData = {
   avgDocLength: number
 }
 
+export type ParsedQuery = {
+  raw: string
