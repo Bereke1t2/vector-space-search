@@ -18,3 +18,5 @@ export type DocumentData = {
   vector: Record<string, number>
   magnitude: number
 }
+
+export type ModelData = {
