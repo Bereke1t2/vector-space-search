@@ -16,3 +16,5 @@ export type DocumentData = {
   tf: Record<string, number>
   tfidf: Record<string, number>
   vector: Record<string, number>
+  magnitude: number
+}
