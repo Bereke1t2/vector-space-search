@@ -12,3 +12,5 @@ export type DocumentData = {
   name: string
   content: string
   type: string
+  tokenCount: number
+  tf: Record<string, number>
