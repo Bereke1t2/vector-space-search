@@ -14,3 +14,5 @@ export type DocumentData = {
   type: string
   tokenCount: number
   tf: Record<string, number>
+  tfidf: Record<string, number>
+  vector: Record<string, number>
