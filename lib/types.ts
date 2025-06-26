@@ -34,3 +34,5 @@ export type ParsedQuery = {
   excludedTerms: string[]
   phrases: string[]
 }
+
+export type SearchOptions = {
