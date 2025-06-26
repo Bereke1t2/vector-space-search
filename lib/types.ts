@@ -29,3 +29,5 @@ export type ModelData = {
 
 export type ParsedQuery = {
   raw: string
+  terms: string[]
+  requiredTerms: string[]
