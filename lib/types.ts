@@ -38,3 +38,5 @@ export type ParsedQuery = {
 export type SearchOptions = {
   model?: RankingModel
   minScore?: number
+  maxResults?: number
+  k1?: number
