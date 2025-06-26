@@ -31,3 +31,6 @@ export type ParsedQuery = {
   raw: string
   terms: string[]
   requiredTerms: string[]
+  excludedTerms: string[]
+  phrases: string[]
+}
