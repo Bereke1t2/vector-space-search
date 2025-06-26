@@ -40,3 +40,5 @@ export type SearchOptions = {
   minScore?: number
   maxResults?: number
   k1?: number
+  b?: number
+}
