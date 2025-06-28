@@ -49,3 +49,5 @@ export type SearchResult = {
   similarity: number
   model: RankingModel
   queryTerms: string[]
+  matchingTerms: string[]
+  termContributions: Record<string, number>
