@@ -51,3 +51,5 @@ export type SearchResult = {
   queryTerms: string[]
   matchingTerms: string[]
   termContributions: Record<string, number>
+}
+
