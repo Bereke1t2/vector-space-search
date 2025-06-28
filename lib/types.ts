@@ -47,3 +47,5 @@ export type SearchResult = {
   docId: string
   document: DocumentInput
   similarity: number
+  model: RankingModel
+  queryTerms: string[]
