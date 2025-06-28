@@ -53,3 +53,5 @@ export type SearchResult = {
   termContributions: Record<string, number>
 }
 
+export type MatchRange = {
+  start: number
