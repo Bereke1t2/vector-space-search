@@ -45,3 +45,5 @@ export type SearchOptions = {
 
 export type SearchResult = {
   docId: string
+  document: DocumentInput
+  similarity: number
