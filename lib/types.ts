@@ -42,3 +42,6 @@ export type SearchOptions = {
   k1?: number
   b?: number
 }
+
+export type SearchResult = {
+  docId: string
