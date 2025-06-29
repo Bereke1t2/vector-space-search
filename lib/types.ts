@@ -58,3 +58,5 @@ export type MatchRange = {
   end: number
 }
 
+export type SnippetWindow = {
+  start: number
