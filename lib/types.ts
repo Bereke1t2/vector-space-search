@@ -84,3 +84,5 @@ export type SampleDocument = {
   name: string
   type: string
   content: string
+}
+
