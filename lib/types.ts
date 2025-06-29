@@ -64,3 +64,5 @@ export type SnippetWindow = {
   hasLeadingEllipsis: boolean
   hasTrailingEllipsis: boolean
 }
+
+export type TermStat = {
