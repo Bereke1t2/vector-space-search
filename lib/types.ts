@@ -60,3 +60,5 @@ export type MatchRange = {
 
 export type SnippetWindow = {
   start: number
+  end: number
+  hasLeadingEllipsis: boolean
