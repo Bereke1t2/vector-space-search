@@ -71,3 +71,5 @@ export type TermStat = {
   documentFrequency: number
 }
 
+export type CorpusStats = {
+  documentCount: number
