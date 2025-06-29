@@ -69,3 +69,5 @@ export type TermStat = {
   term: string
   idf: number
   documentFrequency: number
+}
+
