@@ -80,3 +80,5 @@ export type CorpusStats = {
 }
 
 export type SampleDocument = {
+  id: string
+  name: string
