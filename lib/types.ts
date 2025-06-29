@@ -77,3 +77,6 @@ export type CorpusStats = {
   totalTokens: number
   avgDocLength: number
   topTerms: TermStat[]
+}
+
+export type SampleDocument = {
