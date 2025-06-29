@@ -62,3 +62,5 @@ export type SnippetWindow = {
   start: number
   end: number
   hasLeadingEllipsis: boolean
+  hasTrailingEllipsis: boolean
+}
