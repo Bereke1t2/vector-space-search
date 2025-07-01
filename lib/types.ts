@@ -86,3 +86,5 @@ export type SampleDocument = {
   content: string
 }
 
+export type ExportedIndex = {
+  exportedAt: string
