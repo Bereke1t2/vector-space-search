@@ -93,3 +93,5 @@ export type ExportedIndex = {
   documents: Record<
     string,
     {
+      name: string
+      type: string
