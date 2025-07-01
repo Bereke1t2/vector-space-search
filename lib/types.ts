@@ -91,3 +91,5 @@ export type ExportedIndex = {
   version: number
   stats: CorpusStats
   documents: Record<
+    string,
+    {
