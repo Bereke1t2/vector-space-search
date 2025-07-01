@@ -88,3 +88,6 @@ export type SampleDocument = {
 
 export type ExportedIndex = {
   exportedAt: string
+  version: number
+  stats: CorpusStats
+  documents: Record<
