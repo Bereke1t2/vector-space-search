@@ -97,3 +97,5 @@ export type ExportedIndex = {
       type: string
       tokenCount: number
       uniqueTerms: number
+    }
+  >
