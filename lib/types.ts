@@ -99,3 +99,4 @@ export type ExportedIndex = {
       uniqueTerms: number
     }
   >
+}
