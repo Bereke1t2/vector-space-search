@@ -1,2 +1,4 @@
 // English stopword list and helpers for text preprocessing
 
+export const DEFAULT_STOPWORDS: readonly string[] = [
+  "a",
