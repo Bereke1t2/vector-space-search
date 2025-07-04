@@ -26,3 +26,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "both",
   "but",
   "by",
+  "can't",
+  "cannot",
