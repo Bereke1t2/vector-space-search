@@ -11,3 +11,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "am",
   "an",
   "and",
+  "any",
+  "are",
