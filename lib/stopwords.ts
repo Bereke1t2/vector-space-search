@@ -28,3 +28,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "by",
   "can't",
   "cannot",
+  "could",
+  "couldn't",
