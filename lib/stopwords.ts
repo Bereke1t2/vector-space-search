@@ -17,3 +17,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "as",
   "at",
   "be",
+  "because",
+  "been",
