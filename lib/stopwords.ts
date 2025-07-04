@@ -22,3 +22,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "before",
   "being",
   "below",
+  "between",
+  "both",
