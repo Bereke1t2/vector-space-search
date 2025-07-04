@@ -6,3 +6,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "above",
   "after",
   "again",
+  "against",
+  "all",
