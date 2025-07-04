@@ -13,3 +13,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "and",
   "any",
   "are",
+  "aren't",
+  "as",
