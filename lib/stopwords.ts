@@ -8,3 +8,6 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "again",
   "against",
   "all",
+  "am",
+  "an",
+  "and",
