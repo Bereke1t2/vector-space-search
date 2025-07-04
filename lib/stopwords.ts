@@ -24,3 +24,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "below",
   "between",
   "both",
+  "but",
+  "by",
