@@ -19,3 +19,6 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "be",
   "because",
   "been",
+  "before",
+  "being",
+  "below",
