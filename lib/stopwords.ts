@@ -37,3 +37,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "doesn't",
   "doing",
   "don't",
+  "down",
+  "during",
