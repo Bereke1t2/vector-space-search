@@ -35,3 +35,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "do",
   "does",
   "doesn't",
+  "doing",
+  "don't",
