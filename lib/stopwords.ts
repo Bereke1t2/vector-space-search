@@ -30,3 +30,6 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "cannot",
   "could",
   "couldn't",
+  "did",
+  "didn't",
+  "do",
