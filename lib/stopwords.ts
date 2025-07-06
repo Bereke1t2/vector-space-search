@@ -39,3 +39,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "don't",
   "down",
   "during",
+  "each",
+  "few",
