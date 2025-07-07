@@ -44,3 +44,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "for",
   "from",
   "further",
+  "had",
+  "hadn't",
