@@ -52,3 +52,6 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "haven't",
   "having",
   "he",
+  "he'd",
+  "he'll",
+  "he's",
