@@ -41,3 +41,6 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "during",
   "each",
   "few",
+  "for",
+  "from",
+  "further",
