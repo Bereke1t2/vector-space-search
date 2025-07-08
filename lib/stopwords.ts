@@ -55,3 +55,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "he'd",
   "he'll",
   "he's",
+  "her",
+  "here",
