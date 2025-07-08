@@ -57,3 +57,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "he's",
   "her",
   "here",
+  "here's",
+  "hers",
