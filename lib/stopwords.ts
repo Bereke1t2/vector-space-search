@@ -63,3 +63,6 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "him",
   "himself",
   "his",
+  "how",
+  "how's",
+  "i",
