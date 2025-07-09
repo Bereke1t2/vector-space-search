@@ -92,3 +92,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "of",
   "off",
   "on",
+  "once",
+  "only",
