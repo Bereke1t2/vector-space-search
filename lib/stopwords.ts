@@ -88,3 +88,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "myself",
   "no",
   "nor",
+  "not",
+  "of",
