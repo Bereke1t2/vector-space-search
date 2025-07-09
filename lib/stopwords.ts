@@ -68,3 +68,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "i",
   "i'd",
   "i'll",
+  "i'm",
+  "i've",
