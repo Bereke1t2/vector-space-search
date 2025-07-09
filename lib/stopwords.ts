@@ -66,3 +66,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "how",
   "how's",
   "i",
+  "i'd",
+  "i'll",
