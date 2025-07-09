@@ -83,3 +83,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "me",
   "more",
   "most",
+  "mustn't",
+  "my",
