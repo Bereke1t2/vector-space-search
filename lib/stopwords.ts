@@ -77,3 +77,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "isn't",
   "it",
   "it's",
+  "its",
+  "itself",
