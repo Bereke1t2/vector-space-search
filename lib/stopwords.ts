@@ -74,3 +74,6 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "in",
   "into",
   "is",
+  "isn't",
+  "it",
+  "it's",
