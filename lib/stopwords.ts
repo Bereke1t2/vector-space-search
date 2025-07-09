@@ -72,3 +72,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "i've",
   "if",
   "in",
+  "into",
+  "is",
