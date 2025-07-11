@@ -99,3 +99,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "ought",
   "our",
   "ours",
+  "ourselves",
+  "out",
