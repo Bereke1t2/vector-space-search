@@ -116,3 +116,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "such",
   "than",
   "that",
+  "that's",
+  "the",
