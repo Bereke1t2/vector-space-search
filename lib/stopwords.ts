@@ -112,3 +112,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "should",
   "shouldn't",
   "so",
+  "some",
+  "such",
