@@ -114,3 +114,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "so",
   "some",
   "such",
+  "than",
+  "that",
