@@ -107,3 +107,6 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "shan't",
   "she",
   "she'd",
+  "she'll",
+  "she's",
+  "should",
