@@ -96,3 +96,6 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "only",
   "or",
   "other",
+  "ought",
+  "our",
+  "ours",
