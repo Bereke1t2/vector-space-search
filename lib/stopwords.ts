@@ -105,3 +105,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "own",
   "same",
   "shan't",
+  "she",
+  "she'd",
