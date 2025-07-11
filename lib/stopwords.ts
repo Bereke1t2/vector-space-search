@@ -118,3 +118,6 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "that",
   "that's",
   "the",
+  "their",
+  "theirs",
+  "them",
