@@ -121,3 +121,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "their",
   "theirs",
   "them",
+  "themselves",
+  "then",
