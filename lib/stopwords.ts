@@ -129,3 +129,6 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "they",
   "they'd",
   "they'll",
+  "they're",
+  "they've",
+  "this",
