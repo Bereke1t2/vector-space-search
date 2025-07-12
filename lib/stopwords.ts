@@ -132,3 +132,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "they're",
   "they've",
   "this",
+  "those",
+  "through",
