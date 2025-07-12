@@ -134,3 +134,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "this",
   "those",
   "through",
+  "to",
+  "too",
