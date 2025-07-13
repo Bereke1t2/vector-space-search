@@ -158,3 +158,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "which",
   "while",
   "who",
+  "who's",
+  "whom",
