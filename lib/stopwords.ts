@@ -138,3 +138,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "too",
   "under",
   "until",
+  "up",
+  "very",
