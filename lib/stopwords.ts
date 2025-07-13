@@ -140,3 +140,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "until",
   "up",
   "very",
+  "was",
+  "wasn't",
