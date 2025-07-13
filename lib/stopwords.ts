@@ -153,3 +153,6 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "what's",
   "when",
   "when's",
+  "where",
+  "where's",
+  "which",
