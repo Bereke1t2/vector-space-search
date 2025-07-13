@@ -136,3 +136,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "through",
   "to",
   "too",
+  "under",
+  "until",
