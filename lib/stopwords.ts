@@ -142,3 +142,6 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "very",
   "was",
   "wasn't",
+  "we",
+  "we'd",
+  "we'll",
