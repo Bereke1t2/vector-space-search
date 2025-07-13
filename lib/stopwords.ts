@@ -151,3 +151,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "weren't",
   "what",
   "what's",
+  "when",
+  "when's",
