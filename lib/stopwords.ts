@@ -149,3 +149,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "we've",
   "were",
   "weren't",
+  "what",
+  "what's",
