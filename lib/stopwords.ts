@@ -162,3 +162,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "whom",
   "why",
   "why's",
+  "with",
+  "won't",
