@@ -182,3 +182,5 @@ export const STOPWORDS: ReadonlySet<string> = new Set(DEFAULT_STOPWORDS)
 export const isStopword = (token: string, stopwords: ReadonlySet<string> = STOPWORDS): boolean =>
   stopwords.has(token.toLowerCase().replace(/[\u2018\u2019]/g, "'"))
 
+export const createStopwordSet = (extra: readonly string[] = []): Set<string> => {
+  const result = new Set(DEFAULT_STOPWORDS)
