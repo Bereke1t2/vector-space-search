@@ -167,3 +167,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "would",
   "wouldn't",
   "you",
+  "you'd",
+  "you'll",
