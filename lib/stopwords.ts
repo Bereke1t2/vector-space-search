@@ -175,3 +175,6 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "yours",
   "yourself",
   "yourselves",
+]
+
+export const STOPWORDS: ReadonlySet<string> = new Set(DEFAULT_STOPWORDS)
