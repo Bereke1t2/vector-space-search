@@ -169,3 +169,5 @@ export const DEFAULT_STOPWORDS: readonly string[] = [
   "you",
   "you'd",
   "you'll",
+  "you're",
+  "you've",
