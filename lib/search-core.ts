@@ -8,3 +8,5 @@ import type {
   MatchRange,
   ModelData,
   ParsedQuery,
+  RankingModel,
+  SearchOptions,
