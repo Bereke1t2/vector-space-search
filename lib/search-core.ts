@@ -5,3 +5,6 @@ import type {
   CorpusStats,
   DocumentData,
   DocumentInput,
+  MatchRange,
+  ModelData,
+  ParsedQuery,
