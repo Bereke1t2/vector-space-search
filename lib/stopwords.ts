@@ -186,3 +186,6 @@ export const createStopwordSet = (extra: readonly string[] = []): Set<string> =>
   const result = new Set(DEFAULT_STOPWORDS)
   for (const word of extra) {
     const normalized = word.trim().toLowerCase().replace(/[\u2018\u2019]/g, "'")
+    if (normalized) result.add(normalized)
+  }
+  return result
