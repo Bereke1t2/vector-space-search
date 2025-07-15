@@ -3,3 +3,5 @@
 import { STOPWORDS, isStopword } from "./stopwords.ts"
 import type {
   CorpusStats,
+  DocumentData,
+  DocumentInput,
