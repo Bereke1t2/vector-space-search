@@ -1,3 +1,5 @@
 // Pure text processing and scoring for the vector space model
 
 import { STOPWORDS, isStopword } from "./stopwords.ts"
+import type {
+  CorpusStats,
