@@ -10,3 +10,5 @@ import type {
   ParsedQuery,
   RankingModel,
   SearchOptions,
+  SearchResult,
+  SnippetWindow,
