@@ -12,3 +12,5 @@ import type {
   SearchOptions,
   SearchResult,
   SnippetWindow,
+  TermStat,
+} from "./types.ts"
