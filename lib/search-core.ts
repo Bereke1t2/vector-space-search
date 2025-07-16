@@ -32,3 +32,5 @@ export const tokenize = (text: string): string[] =>
     .replace(/[\u2018\u2019]/g, "'")
     .match(WORD_PATTERN) ?? []
 
+const hasVowel = (s: string): boolean => /[aeiouy]/.test(s)
+
