@@ -23,3 +23,5 @@ export const DEFAULT_BM25_B = 0.75
 const WORD_PATTERN = /[\p{L}\p{M}\p{N}_]+(?:'[\p{L}\p{M}]+)*/gu
 const MATCH_PATTERN = /[\p{L}\p{M}\p{N}_]+(?:['\u2018\u2019][\p{L}\p{M}]+)*/gu
 
+// Tokenize text into lowercase words. Unicode-aware so non-Latin scripts are kept,
+// and contractions stay whole so they can match the stopword list.
