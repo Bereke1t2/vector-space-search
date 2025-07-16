@@ -41,3 +41,5 @@ const undouble = (s: string): string => (/([^aeioulsz])\1$/.test(s) ? s.slice(0,
 // only has to be consistent, not a real word.
 export const stem = (word: string): string => {
   let w = word.replace(/'s$/, "")
+  if (w.length <= 3 || !/^[a-z]+$/.test(w)) return w
+
