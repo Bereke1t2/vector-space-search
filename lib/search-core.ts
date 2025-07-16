@@ -14,3 +14,5 @@ import type {
   SnippetWindow,
   TermStat,
 } from "./types.ts"
+
+export const MODEL_VERSION = 2
