@@ -27,3 +27,6 @@ const MATCH_PATTERN = /[\p{L}\p{M}\p{N}_]+(?:['\u2018\u2019][\p{L}\p{M}]+)*/gu
 // and contractions stay whole so they can match the stopword list.
 export const tokenize = (text: string): string[] =>
   text
+    .normalize("NFC")
+    .toLowerCase()
+    .replace(/[\u2018\u2019]/g, "'")
