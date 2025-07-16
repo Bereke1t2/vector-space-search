@@ -16,3 +16,6 @@ import type {
 } from "./types.ts"
 
 export const MODEL_VERSION = 2
+
+export const DEFAULT_BM25_K1 = 1.5
+export const DEFAULT_BM25_B = 0.75
