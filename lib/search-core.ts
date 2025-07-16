@@ -38,3 +38,6 @@ const hasVowel = (s: string): boolean => /[aeiouy]/.test(s)
 const undouble = (s: string): string => (/([^aeioulsz])\1$/.test(s) ? s.slice(0, -1) : s)
 
 // Small suffix stemmer. Both documents and queries go through it, so the result
+// only has to be consistent, not a real word.
+export const stem = (word: string): string => {
+  let w = word.replace(/'s$/, "")
