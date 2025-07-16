@@ -34,3 +34,5 @@ export const tokenize = (text: string): string[] =>
 
 const hasVowel = (s: string): boolean => /[aeiouy]/.test(s)
 
+// "runn" -> "run", but keep natural doubles such as "fall" and "pass"
+const undouble = (s: string): string => (/([^aeioulsz])\1$/.test(s) ? s.slice(0, -1) : s)
