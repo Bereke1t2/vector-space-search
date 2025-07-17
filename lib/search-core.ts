@@ -43,3 +43,5 @@ export const stem = (word: string): string => {
   let w = word.replace(/'s$/, "")
   if (w.length <= 3 || !/^[a-z]+$/.test(w)) return w
 
+  if (w.endsWith("sses")) w = w.slice(0, -2)
+  else if (w.endsWith("ies")) w = w.length > 4 ? w.slice(0, -3) + "y" : w.slice(0, -1)
