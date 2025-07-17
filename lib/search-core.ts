@@ -45,3 +45,5 @@ export const stem = (word: string): string => {
 
   if (w.endsWith("sses")) w = w.slice(0, -2)
   else if (w.endsWith("ies")) w = w.length > 4 ? w.slice(0, -3) + "y" : w.slice(0, -1)
+  else if (/[^su]s$/.test(w) && !w.endsWith("is")) w = w.slice(0, -1)
+
