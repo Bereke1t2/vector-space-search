@@ -78,3 +78,5 @@ export const preprocessText = (text: string, stopwords: ReadonlySet<string> = ST
     .filter((token) => !isStopword(token, stopwords) && token.length > 1)
     .map(stem)
 
+// Parse a query string supporting "exact phrases", +required terms, and -excluded terms
+export const parseQuery = (query: string, stopwords: ReadonlySet<string> = STOPWORDS): ParsedQuery => {
