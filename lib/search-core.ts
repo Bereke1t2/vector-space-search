@@ -74,3 +74,5 @@ export const stem = (word: string): string => {
 
 // Preprocess text: tokenize, remove stopwords, and stem
 export const preprocessText = (text: string, stopwords: ReadonlySet<string> = STOPWORDS): string[] =>
+  tokenize(text)
+    .filter((token) => !isStopword(token, stopwords) && token.length > 1)
