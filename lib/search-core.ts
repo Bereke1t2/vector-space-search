@@ -63,3 +63,5 @@ export const stem = (word: string): string => {
     for (const suffix of ["ness", "ment", "ly"]) {
       if (w.endsWith(suffix) && w.length - suffix.length >= 4) {
         w = w.slice(0, -suffix.length)
+        break
+      }
