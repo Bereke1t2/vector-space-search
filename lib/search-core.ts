@@ -54,3 +54,5 @@ export const stem = (word: string): string => {
       if (w.endsWith(suffix) && base.length >= 3 && hasVowel(base)) {
         w = undouble(base)
         break
+      }
+    }
