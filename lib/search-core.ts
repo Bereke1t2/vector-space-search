@@ -49,3 +49,6 @@ export const stem = (word: string): string => {
 
   if (w.endsWith("ied") && w.length > 4) w = w.slice(0, -3) + "y"
   else {
+    for (const suffix of ["ing", "ed"]) {
+      const base = w.slice(0, -suffix.length)
+      if (w.endsWith(suffix) && base.length >= 3 && hasVowel(base)) {
