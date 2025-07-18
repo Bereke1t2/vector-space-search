@@ -71,3 +71,6 @@ export const stem = (word: string): string => {
   // "make" and "making" should share a stem
   return w.length > 3 && w.endsWith("e") ? w.slice(0, -1) : w
 }
+
+// Preprocess text: tokenize, remove stopwords, and stem
+export const preprocessText = (text: string, stopwords: ReadonlySet<string> = STOPWORDS): string[] =>
