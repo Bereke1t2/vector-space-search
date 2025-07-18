@@ -56,3 +56,5 @@ export const stem = (word: string): string => {
         break
       }
     }
+  }
+
