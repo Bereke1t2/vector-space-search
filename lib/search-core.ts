@@ -58,3 +58,5 @@ export const stem = (word: string): string => {
     }
   }
 
+  if (w.endsWith("ily") && w.length > 4) w = w.slice(0, -3) + "y"
+  else {
