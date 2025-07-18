@@ -65,3 +65,5 @@ export const stem = (word: string): string => {
         w = w.slice(0, -suffix.length)
         break
       }
+    }
+  }
