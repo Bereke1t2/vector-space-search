@@ -52,3 +52,5 @@ export const stem = (word: string): string => {
     for (const suffix of ["ing", "ed"]) {
       const base = w.slice(0, -suffix.length)
       if (w.endsWith(suffix) && base.length >= 3 && hasVowel(base)) {
+        w = undouble(base)
+        break
