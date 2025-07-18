@@ -69,3 +69,5 @@ export const stem = (word: string): string => {
   }
 
   // "make" and "making" should share a stem
+  return w.length > 3 && w.endsWith("e") ? w.slice(0, -1) : w
+}
