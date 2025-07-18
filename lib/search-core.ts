@@ -67,3 +67,5 @@ export const stem = (word: string): string => {
       }
     }
   }
+
+  // "make" and "making" should share a stem
