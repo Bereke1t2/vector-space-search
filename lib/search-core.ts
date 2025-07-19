@@ -96,3 +96,5 @@ export const parseQuery = (query: string, stopwords: ReadonlySet<string> = STOPW
 
   for (const rawPart of withoutPhrases.split(/\s+/)) {
     const part = rawPart.trim()
+    if (!part) continue
+
