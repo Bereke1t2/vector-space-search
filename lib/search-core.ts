@@ -87,3 +87,5 @@ export const parseQuery = (query: string, stopwords: ReadonlySet<string> = STOPW
 
   const withoutPhrases = query.replace(/"([^"]+)"/g, (_, phrase: string) => {
     const cleaned = phrase.trim().toLowerCase()
+    if (cleaned) {
+      phrases.push(cleaned)
