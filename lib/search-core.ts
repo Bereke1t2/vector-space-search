@@ -102,3 +102,5 @@ export const parseQuery = (query: string, stopwords: ReadonlySet<string> = STOPW
       const stems = preprocessText(part.slice(1), stopwords)
       requiredTerms.push(...stems)
       regularTerms.push(...stems)
+    } else if (part.startsWith("-") && part.length > 1) {
+      excludedTerms.push(...preprocessText(part.slice(1), stopwords))
