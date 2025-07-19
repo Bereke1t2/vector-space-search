@@ -107,3 +107,5 @@ export const parseQuery = (query: string, stopwords: ReadonlySet<string> = STOPW
     } else {
       regularTerms.push(...preprocessText(part, stopwords))
     }
+  }
+
