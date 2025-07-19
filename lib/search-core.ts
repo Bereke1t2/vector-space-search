@@ -82,3 +82,6 @@ export const preprocessText = (text: string, stopwords: ReadonlySet<string> = ST
 export const parseQuery = (query: string, stopwords: ReadonlySet<string> = STOPWORDS): ParsedQuery => {
   const phrases: string[] = []
   const requiredTerms: string[] = []
+  const excludedTerms: string[] = []
+  const regularTerms: string[] = []
+
