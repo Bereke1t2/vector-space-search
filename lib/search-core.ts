@@ -100,3 +100,5 @@ export const parseQuery = (query: string, stopwords: ReadonlySet<string> = STOPW
 
     if (part.startsWith("+") && part.length > 1) {
       const stems = preprocessText(part.slice(1), stopwords)
+      requiredTerms.push(...stems)
+      regularTerms.push(...stems)
