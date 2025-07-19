@@ -91,3 +91,5 @@ export const parseQuery = (query: string, stopwords: ReadonlySet<string> = STOPW
       phrases.push(cleaned)
       regularTerms.push(...preprocessText(cleaned, stopwords))
     }
+    return " "
+  })
