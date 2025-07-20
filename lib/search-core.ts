@@ -139,3 +139,6 @@ export const findMatches = (text: string, terms: string[], phrases: string[] = [
       if (!target) continue
       let offset = 0
       while (offset < lowerText.length) {
+        const index = lowerText.indexOf(target, offset)
+        if (index === -1) break
+        matches.push({ start: index, end: index + target.length })
