@@ -137,3 +137,5 @@ export const findMatches = (text: string, terms: string[], phrases: string[] = [
     for (const phrase of phrases) {
       const target = phrase.toLowerCase()
       if (!target) continue
+      let offset = 0
+      while (offset < lowerText.length) {
