@@ -142,3 +142,5 @@ export const findMatches = (text: string, terms: string[], phrases: string[] = [
         const index = lowerText.indexOf(target, offset)
         if (index === -1) break
         matches.push({ start: index, end: index + target.length })
+        offset = index + target.length
+      }
