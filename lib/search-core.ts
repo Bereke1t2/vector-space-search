@@ -131,3 +131,5 @@ export const findMatches = (text: string, terms: string[], phrases: string[] = [
       matches.push({ start: m.index!, end: m.index! + m[0].length })
     }
   }
+
+  if (phrases.length > 0) {
