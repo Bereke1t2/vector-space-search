@@ -120,3 +120,5 @@ export const parseQuery = (query: string, stopwords: ReadonlySet<string> = STOPW
     phrases: Array.from(new Set(phrases)),
   }
 }
+
+// Find the words in a text whose stem is one of the given search terms, plus any exact phrases
