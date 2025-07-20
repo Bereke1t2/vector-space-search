@@ -118,3 +118,5 @@ export const parseQuery = (query: string, stopwords: ReadonlySet<string> = STOPW
     requiredTerms: Array.from(new Set(requiredTerms)),
     excludedTerms: Array.from(excludedSet),
     phrases: Array.from(new Set(phrases)),
+  }
+}
