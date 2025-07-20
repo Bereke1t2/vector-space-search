@@ -111,3 +111,5 @@ export const parseQuery = (query: string, stopwords: ReadonlySet<string> = STOPW
 
   const excludedSet = new Set(excludedTerms)
   const terms = Array.from(new Set(regularTerms)).filter((term) => !excludedSet.has(term))
+
+  return {
