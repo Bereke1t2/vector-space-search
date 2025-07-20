@@ -126,3 +126,6 @@ export const findMatches = (text: string, terms: string[], phrases: string[] = [
   const wanted = new Set(terms)
   const matches: MatchRange[] = []
 
+  for (const m of text.matchAll(MATCH_PATTERN)) {
+    if (preprocessText(m[0]).some((term) => wanted.has(term))) {
+      matches.push({ start: m.index!, end: m.index! + m[0].length })
