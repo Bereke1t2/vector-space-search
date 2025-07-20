@@ -122,3 +122,5 @@ export const parseQuery = (query: string, stopwords: ReadonlySet<string> = STOPW
 }
 
 // Find the words in a text whose stem is one of the given search terms, plus any exact phrases
+export const findMatches = (text: string, terms: string[], phrases: string[] = []): MatchRange[] => {
+  const wanted = new Set(terms)
