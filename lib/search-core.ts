@@ -159,3 +159,5 @@ export const findMatches = (text: string, terms: string[], phrases: string[] = [
     } else {
       merged.push(current)
     }
+  }
+
