@@ -148,3 +148,5 @@ export const findMatches = (text: string, terms: string[], phrases: string[] = [
   }
 
   if (matches.length <= 1) return matches
+
+  matches.sort((a, b) => a.start - b.start || b.end - a.end)
