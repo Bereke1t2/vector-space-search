@@ -157,3 +157,5 @@ export const findMatches = (text: string, terms: string[], phrases: string[] = [
     if (current.start <= last.end) {
       last.end = Math.max(last.end, current.end)
     } else {
+      merged.push(current)
+    }
