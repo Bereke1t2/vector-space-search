@@ -164,3 +164,5 @@ export const findMatches = (text: string, terms: string[], phrases: string[] = [
   return merged
 }
 
+// Compute a snippet window centered on the first match within maxLength characters
+export const extractSnippetWindow = (textLength: number, matches: MatchRange[], maxLength = 300): SnippetWindow => {
