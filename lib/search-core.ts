@@ -161,3 +161,6 @@ export const findMatches = (text: string, terms: string[], phrases: string[] = [
     }
   }
 
+  return merged
+}
+
