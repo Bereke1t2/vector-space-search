@@ -153,3 +153,5 @@ export const findMatches = (text: string, terms: string[], phrases: string[] = [
   const merged: MatchRange[] = [matches[0]]
   for (let i = 1; i < matches.length; i++) {
     const current = matches[i]
+    const last = merged[merged.length - 1]
+    if (current.start <= last.end) {
