@@ -186,3 +186,5 @@ export const extractSnippetWindow = (textLength: number, matches: MatchRange[], 
 export const calculateTF = (tokens: string[]): Record<string, number> => {
   const tf: Record<string, number> = Object.create(null)
 
+  tokens.forEach((token) => {
+    tf[token] = (tf[token] || 0) + 1
