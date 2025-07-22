@@ -192,3 +192,5 @@ export const calculateTF = (tokens: string[]): Record<string, number> => {
 
   return tf
 }
+
+// Calculate smoothed inverse document frequency: log(1 + N / df).
