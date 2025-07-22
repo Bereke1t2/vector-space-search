@@ -175,3 +175,5 @@ export const extractSnippetWindow = (textLength: number, matches: MatchRange[], 
   const end = Math.min(textLength, start + safeMax)
 
   return {
+    start,
+    end,
