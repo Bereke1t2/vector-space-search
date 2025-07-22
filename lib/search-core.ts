@@ -181,3 +181,5 @@ export const extractSnippetWindow = (textLength: number, matches: MatchRange[], 
     hasTrailingEllipsis: end < textLength,
   }
 }
+
+// Calculate term frequency for a document
