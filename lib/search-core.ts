@@ -183,3 +183,6 @@ export const extractSnippetWindow = (textLength: number, matches: MatchRange[], 
 }
 
 // Calculate term frequency for a document
+export const calculateTF = (tokens: string[]): Record<string, number> => {
+  const tf: Record<string, number> = Object.create(null)
+
