@@ -179,3 +179,5 @@ export const extractSnippetWindow = (textLength: number, matches: MatchRange[], 
     end,
     hasLeadingEllipsis: start > 0,
     hasTrailingEllipsis: end < textLength,
+  }
+}
