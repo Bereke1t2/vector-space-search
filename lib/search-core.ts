@@ -188,3 +188,5 @@ export const calculateTF = (tokens: string[]): Record<string, number> => {
 
   tokens.forEach((token) => {
     tf[token] = (tf[token] || 0) + 1
+  })
+
