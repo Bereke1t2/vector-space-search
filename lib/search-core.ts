@@ -170,3 +170,5 @@ export const extractSnippetWindow = (textLength: number, matches: MatchRange[], 
     return { start: 0, end: 0, hasLeadingEllipsis: false, hasTrailingEllipsis: false }
   }
   const safeMax = Math.min(maxLength, textLength)
+  const center = matches.length ? Math.floor((matches[0].start + matches[0].end) / 2) : 0
+  const start = Math.max(0, Math.min(center - Math.floor(safeMax / 2), textLength - safeMax))
