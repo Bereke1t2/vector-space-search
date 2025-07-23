@@ -203,3 +203,5 @@ export const calculateIDF = (documentTerms: Record<string, Set<string>>, totalDo
   })
 
   const idf: Record<string, number> = Object.create(null)
+  df.forEach((count, term) => {
+    idf[term] = Math.log(1 + totalDocs / count)
