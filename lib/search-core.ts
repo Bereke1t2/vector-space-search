@@ -199,3 +199,5 @@ export const calculateTF = (tokens: string[]): Record<string, number> => {
 export const calculateIDF = (documentTerms: Record<string, Set<string>>, totalDocs: number): Record<string, number> => {
   const df = new Map<string, number>()
   Object.values(documentTerms).forEach((terms) => {
+    terms.forEach((term) => df.set(term, (df.get(term) ?? 0) + 1))
+  })
