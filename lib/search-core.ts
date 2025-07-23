@@ -210,3 +210,5 @@ export const calculateIDF = (documentTerms: Record<string, Set<string>>, totalDo
 }
 
 // Calculate BM25 IDF: log(1 + (N - df + 0.5) / (df + 0.5))
+export const calculateBM25IDF = (totalDocs: number, docFreq: number): number => {
+  if (totalDocs <= 0 || docFreq <= 0) return 0
