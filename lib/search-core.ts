@@ -197,3 +197,5 @@ export const calculateTF = (tokens: string[]): Record<string, number> => {
 // Plain log(N / df) is 0 for a term found in every document, which made
 // single-document collections impossible to search.
 export const calculateIDF = (documentTerms: Record<string, Set<string>>, totalDocs: number): Record<string, number> => {
+  const df = new Map<string, number>()
+  Object.values(documentTerms).forEach((terms) => {
