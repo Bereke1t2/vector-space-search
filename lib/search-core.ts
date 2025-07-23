@@ -194,3 +194,6 @@ export const calculateTF = (tokens: string[]): Record<string, number> => {
 }
 
 // Calculate smoothed inverse document frequency: log(1 + N / df).
+// Plain log(N / df) is 0 for a term found in every document, which made
+// single-document collections impossible to search.
+export const calculateIDF = (documentTerms: Record<string, Set<string>>, totalDocs: number): Record<string, number> => {
