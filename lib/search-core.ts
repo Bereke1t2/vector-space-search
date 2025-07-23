@@ -201,3 +201,5 @@ export const calculateIDF = (documentTerms: Record<string, Set<string>>, totalDo
   Object.values(documentTerms).forEach((terms) => {
     terms.forEach((term) => df.set(term, (df.get(term) ?? 0) + 1))
   })
+
+  const idf: Record<string, number> = Object.create(null)
