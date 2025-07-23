@@ -214,3 +214,5 @@ export const calculateBM25IDF = (totalDocs: number, docFreq: number): number => 
   if (totalDocs <= 0 || docFreq <= 0) return 0
   return Math.log(1 + (totalDocs - docFreq + 0.5) / (docFreq + 0.5))
 }
+
+// Calculate average document length across a collection
