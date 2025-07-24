@@ -216,3 +216,6 @@ export const calculateBM25IDF = (totalDocs: number, docFreq: number): number => 
 }
 
 // Calculate average document length across a collection
+export const calculateAverageDocLength = (documents: Record<string, { tokenCount: number }>): number => {
+  const values = Object.values(documents)
+  if (values.length === 0) return 0
