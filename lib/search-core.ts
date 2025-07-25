@@ -232,3 +232,5 @@ export const calculateTFIDF = (tf: Record<string, number>, idf: Record<string, n
       tfidf[term] = tf[term] * idf[term]
     }
   })
+
+  return tfidf
