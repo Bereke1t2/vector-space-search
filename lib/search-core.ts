@@ -230,3 +230,5 @@ export const calculateTFIDF = (tf: Record<string, number>, idf: Record<string, n
   Object.keys(tf).forEach((term) => {
     if (Object.hasOwn(idf, term)) {
       tfidf[term] = tf[term] * idf[term]
+    }
+  })
