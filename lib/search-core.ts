@@ -234,3 +234,5 @@ export const calculateTFIDF = (tf: Record<string, number>, idf: Record<string, n
   })
 
   return tfidf
+}
+
