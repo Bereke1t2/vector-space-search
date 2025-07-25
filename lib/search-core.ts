@@ -227,3 +227,6 @@ export const calculateAverageDocLength = (documents: Record<string, { tokenCount
 export const calculateTFIDF = (tf: Record<string, number>, idf: Record<string, number>): Record<string, number> => {
   const tfidf: Record<string, number> = Object.create(null)
 
+  Object.keys(tf).forEach((term) => {
+    if (Object.hasOwn(idf, term)) {
+      tfidf[term] = tf[term] * idf[term]
