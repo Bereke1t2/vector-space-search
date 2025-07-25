@@ -221,3 +221,5 @@ export const calculateAverageDocLength = (documents: Record<string, { tokenCount
   if (values.length === 0) return 0
   const total = values.reduce((sum, doc) => sum + doc.tokenCount, 0)
   return total / values.length
+}
+
