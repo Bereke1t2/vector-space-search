@@ -238,3 +238,6 @@ export const calculateTFIDF = (tf: Record<string, number>, idf: Record<string, n
 
 // Calculate vector magnitude (for cosine similarity)
 export const calculateMagnitude = (vector: Record<string, number>): number => {
+  return Math.sqrt(Object.values(vector).reduce((sum, value) => sum + value * value, 0))
+}
+
