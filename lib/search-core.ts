@@ -223,3 +223,5 @@ export const calculateAverageDocLength = (documents: Record<string, { tokenCount
   return total / values.length
 }
 
+// Calculate TF-IDF weights
+export const calculateTFIDF = (tf: Record<string, number>, idf: Record<string, number>): Record<string, number> => {
