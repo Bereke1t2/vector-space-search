@@ -219,3 +219,5 @@ export const calculateBM25IDF = (totalDocs: number, docFreq: number): number => 
 export const calculateAverageDocLength = (documents: Record<string, { tokenCount: number }>): number => {
   const values = Object.values(documents)
   if (values.length === 0) return 0
+  const total = values.reduce((sum, doc) => sum + doc.tokenCount, 0)
+  return total / values.length
