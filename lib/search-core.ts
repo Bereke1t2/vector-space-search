@@ -247,3 +247,5 @@ export const cosineSimilarity = (
   magnitudeA: number,
   vectorB: Record<string, number>,
   magnitudeB: number,
+): number => {
+  if (magnitudeA === 0 || magnitudeB === 0) return 0
