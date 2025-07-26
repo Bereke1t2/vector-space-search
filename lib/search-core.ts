@@ -245,3 +245,5 @@ export const calculateMagnitude = (vector: Record<string, number>): number => {
 export const cosineSimilarity = (
   vectorA: Record<string, number>,
   magnitudeA: number,
+  vectorB: Record<string, number>,
+  magnitudeB: number,
