@@ -258,3 +258,5 @@ export const cosineSimilarity = (
   })
 
   return dotProduct / (magnitudeA * magnitudeB)
+}
+
