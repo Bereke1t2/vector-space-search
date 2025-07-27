@@ -256,3 +256,5 @@ export const cosineSimilarity = (
       dotProduct += vectorA[term] * vectorB[term]
     }
   })
+
+  return dotProduct / (magnitudeA * magnitudeB)
