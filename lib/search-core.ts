@@ -252,3 +252,5 @@ export const cosineSimilarity = (
 
   let dotProduct = 0
   Object.keys(vectorA).forEach((term) => {
+    if (Object.hasOwn(vectorB, term)) {
+      dotProduct += vectorA[term] * vectorB[term]
