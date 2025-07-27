@@ -260,3 +260,6 @@ export const cosineSimilarity = (
   return dotProduct / (magnitudeA * magnitudeB)
 }
 
+// Score a document against query terms using Okapi BM25
+export const scoreBM25 = (
+  queryTerms: string[],
