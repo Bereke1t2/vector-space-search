@@ -265,3 +265,5 @@ export const scoreBM25 = (
   queryTerms: string[],
   docTF: Record<string, number>,
   docLength: number,
+  avgDocLength: number,
+  docFrequencies: Map<string, number>,
