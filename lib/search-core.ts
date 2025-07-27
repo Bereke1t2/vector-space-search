@@ -278,3 +278,5 @@ export const scoreBM25 = (
 
   let totalScore = 0
   for (const term of queryTerms) {
+    const tf = Object.hasOwn(docTF, term) ? docTF[term] : 0
+    if (tf <= 0) continue
