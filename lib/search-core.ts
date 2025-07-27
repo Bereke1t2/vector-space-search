@@ -271,3 +271,6 @@ export const scoreBM25 = (
   k1 = DEFAULT_BM25_K1,
   b = DEFAULT_BM25_B,
 ): { score: number; contributions: Record<string, number> } => {
+  const contributions: Record<string, number> = Object.create(null)
+  if (totalDocs <= 0 || avgDocLength <= 0 || queryTerms.length === 0) {
+    return { score: 0, contributions }
