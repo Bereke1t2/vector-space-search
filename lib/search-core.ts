@@ -263,3 +263,5 @@ export const cosineSimilarity = (
 // Score a document against query terms using Okapi BM25
 export const scoreBM25 = (
   queryTerms: string[],
+  docTF: Record<string, number>,
+  docLength: number,
