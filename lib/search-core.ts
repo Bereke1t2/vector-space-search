@@ -249,3 +249,6 @@ export const cosineSimilarity = (
   magnitudeB: number,
 ): number => {
   if (magnitudeA === 0 || magnitudeB === 0) return 0
+
+  let dotProduct = 0
+  Object.keys(vectorA).forEach((term) => {
