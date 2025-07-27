@@ -276,3 +276,5 @@ export const scoreBM25 = (
     return { score: 0, contributions }
   }
 
+  let totalScore = 0
+  for (const term of queryTerms) {
