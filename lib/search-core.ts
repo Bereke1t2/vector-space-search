@@ -280,3 +280,5 @@ export const scoreBM25 = (
   for (const term of queryTerms) {
     const tf = Object.hasOwn(docTF, term) ? docTF[term] : 0
     if (tf <= 0) continue
+
+    const df = docFrequencies.get(term) ?? 0
