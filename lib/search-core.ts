@@ -274,3 +274,5 @@ export const scoreBM25 = (
   const contributions: Record<string, number> = Object.create(null)
   if (totalDocs <= 0 || avgDocLength <= 0 || queryTerms.length === 0) {
     return { score: 0, contributions }
+  }
+
