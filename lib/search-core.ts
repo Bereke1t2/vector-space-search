@@ -269,3 +269,5 @@ export const scoreBM25 = (
   docFrequencies: Map<string, number>,
   totalDocs: number,
   k1 = DEFAULT_BM25_K1,
+  b = DEFAULT_BM25_B,
+): { score: number; contributions: Record<string, number> } => {
