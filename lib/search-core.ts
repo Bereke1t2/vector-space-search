@@ -267,3 +267,5 @@ export const scoreBM25 = (
   docLength: number,
   avgDocLength: number,
   docFrequencies: Map<string, number>,
+  totalDocs: number,
+  k1 = DEFAULT_BM25_K1,
