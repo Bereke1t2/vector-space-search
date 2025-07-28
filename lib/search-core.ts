@@ -298,3 +298,5 @@ export const buildModel = (documents: Record<string, DocumentInput>): ModelData 
     version: MODEL_VERSION,
     documents: {},
     idf: {},
+    terms: [],
+    avgDocLength: 0,
