@@ -302,3 +302,5 @@ export const buildModel = (documents: Record<string, DocumentInput>): ModelData 
     avgDocLength: 0,
   }
 
+  const documentTerms: Record<string, Set<string>> = {}
+
