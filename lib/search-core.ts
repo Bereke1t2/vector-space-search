@@ -287,3 +287,5 @@ export const scoreBM25 = (
     const termScore = idf * ((tf * (k1 + 1)) / (tf + k1 * lengthNorm))
     contributions[term] = termScore
     totalScore += termScore
+  }
+
