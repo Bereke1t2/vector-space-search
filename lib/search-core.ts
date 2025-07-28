@@ -293,3 +293,6 @@ export const scoreBM25 = (
 }
 
 // Build a complete ModelData index from input documents
+export const buildModel = (documents: Record<string, DocumentInput>): ModelData => {
+  const model: ModelData = {
+    version: MODEL_VERSION,
