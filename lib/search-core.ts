@@ -309,3 +309,5 @@ export const buildModel = (documents: Record<string, DocumentInput>): ModelData 
     const tf = calculateTF(tokens)
     documentTerms[docId] = new Set(tokens)
 
+    model.documents[docId] = {
+      name: doc.name,
