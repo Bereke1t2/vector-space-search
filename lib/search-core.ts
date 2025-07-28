@@ -307,3 +307,5 @@ export const buildModel = (documents: Record<string, DocumentInput>): ModelData 
   Object.entries(documents).forEach(([docId, doc]) => {
     const tokens = preprocessText(doc.content)
     const tf = calculateTF(tokens)
+    documentTerms[docId] = new Set(tokens)
+
