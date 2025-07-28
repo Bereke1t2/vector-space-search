@@ -285,3 +285,5 @@ export const scoreBM25 = (
     const idf = calculateBM25IDF(totalDocs, df)
     const lengthNorm = 1 - b + b * (docLength / avgDocLength)
     const termScore = idf * ((tf * (k1 + 1)) / (tf + k1 * lengthNorm))
+    contributions[term] = termScore
+    totalScore += termScore
