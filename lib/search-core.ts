@@ -289,3 +289,5 @@ export const scoreBM25 = (
     totalScore += termScore
   }
 
+  return { score: totalScore, contributions }
+}
