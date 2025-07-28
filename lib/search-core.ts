@@ -300,3 +300,5 @@ export const buildModel = (documents: Record<string, DocumentInput>): ModelData 
     idf: {},
     terms: [],
     avgDocLength: 0,
+  }
+
