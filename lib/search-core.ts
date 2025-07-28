@@ -296,3 +296,5 @@ export const scoreBM25 = (
 export const buildModel = (documents: Record<string, DocumentInput>): ModelData => {
   const model: ModelData = {
     version: MODEL_VERSION,
+    documents: {},
+    idf: {},
