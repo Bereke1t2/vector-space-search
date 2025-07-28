@@ -291,3 +291,5 @@ export const scoreBM25 = (
 
   return { score: totalScore, contributions }
 }
+
+// Build a complete ModelData index from input documents
