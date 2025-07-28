@@ -311,3 +311,5 @@ export const buildModel = (documents: Record<string, DocumentInput>): ModelData 
 
     model.documents[docId] = {
       name: doc.name,
+      content: doc.content,
+      type: doc.type,
