@@ -315,3 +315,6 @@ export const buildModel = (documents: Record<string, DocumentInput>): ModelData 
       type: doc.type,
       tokenCount: tokens.length,
       tf,
+      tfidf: {},
+      vector: {},
+      magnitude: 0,
