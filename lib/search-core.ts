@@ -326,3 +326,5 @@ export const buildModel = (documents: Record<string, DocumentInput>): ModelData 
   model.avgDocLength = calculateAverageDocLength(model.documents)
 
   Object.values(model.documents).forEach((doc: DocumentData) => {
+    doc.tfidf = calculateTFIDF(doc.tf, model.idf)
+    doc.vector = { ...doc.tfidf }
