@@ -322,3 +322,5 @@ export const buildModel = (documents: Record<string, DocumentInput>): ModelData 
   })
 
   model.idf = calculateIDF(documentTerms, Object.keys(documents).length)
+  model.terms = Object.keys(model.idf)
+  model.avgDocLength = calculateAverageDocLength(model.documents)
