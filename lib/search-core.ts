@@ -328,3 +328,6 @@ export const buildModel = (documents: Record<string, DocumentInput>): ModelData 
   Object.values(model.documents).forEach((doc: DocumentData) => {
     doc.tfidf = calculateTFIDF(doc.tf, model.idf)
     doc.vector = { ...doc.tfidf }
+    doc.magnitude = calculateMagnitude(doc.vector)
+  })
+
