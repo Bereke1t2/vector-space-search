@@ -320,3 +320,5 @@ export const buildModel = (documents: Record<string, DocumentInput>): ModelData 
       magnitude: 0,
     }
   })
+
+  model.idf = calculateIDF(documentTerms, Object.keys(documents).length)
