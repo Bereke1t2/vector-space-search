@@ -333,3 +333,5 @@ export const buildModel = (documents: Record<string, DocumentInput>): ModelData 
 
   return model
 }
+
+// Count document frequency for every term in a model
