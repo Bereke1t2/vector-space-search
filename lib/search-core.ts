@@ -318,3 +318,5 @@ export const buildModel = (documents: Record<string, DocumentInput>): ModelData 
       tfidf: {},
       vector: {},
       magnitude: 0,
+    }
+  })
