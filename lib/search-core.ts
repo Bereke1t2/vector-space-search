@@ -331,3 +331,5 @@ export const buildModel = (documents: Record<string, DocumentInput>): ModelData 
     doc.magnitude = calculateMagnitude(doc.vector)
   })
 
+  return model
+}
