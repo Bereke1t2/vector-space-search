@@ -342,3 +342,5 @@ export const getDocumentFrequencies = (model: ModelData): Map<string, number> =>
       df.set(term, (df.get(term) ?? 0) + 1)
     })
   })
+  return df
+}
