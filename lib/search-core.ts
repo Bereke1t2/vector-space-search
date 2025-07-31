@@ -344,3 +344,5 @@ export const getDocumentFrequencies = (model: ModelData): Map<string, number> =>
   })
   return df
 }
+
+// Compute summary statistics for an indexed corpus
