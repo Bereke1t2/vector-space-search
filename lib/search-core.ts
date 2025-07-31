@@ -339,3 +339,6 @@ export const getDocumentFrequencies = (model: ModelData): Map<string, number> =>
   const df = new Map<string, number>()
   Object.values(model.documents).forEach((doc) => {
     Object.keys(doc.tf).forEach((term) => {
+      df.set(term, (df.get(term) ?? 0) + 1)
+    })
+  })
