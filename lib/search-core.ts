@@ -337,3 +337,5 @@ export const buildModel = (documents: Record<string, DocumentInput>): ModelData 
 // Count document frequency for every term in a model
 export const getDocumentFrequencies = (model: ModelData): Map<string, number> => {
   const df = new Map<string, number>()
+  Object.values(model.documents).forEach((doc) => {
+    Object.keys(doc.tf).forEach((term) => {
