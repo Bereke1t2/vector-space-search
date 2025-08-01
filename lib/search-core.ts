@@ -357,3 +357,5 @@ export const getCorpusStats = (model: ModelData, topLimit = 30): CorpusStats => 
 
   const topTerms: TermStat[] = Object.entries(model.idf)
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .slice(0, Math.max(0, topLimit))
+    .map(([term, idf]) => ({
