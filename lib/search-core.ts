@@ -355,3 +355,5 @@ export const getCorpusStats = (model: ModelData, topLimit = 30): CorpusStats => 
   )
   const avgDocLength = docs.length > 0 ? totalTokens / docs.length : 0
 
+  const topTerms: TermStat[] = Object.entries(model.idf)
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
