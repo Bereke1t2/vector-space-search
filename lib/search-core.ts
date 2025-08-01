@@ -353,3 +353,5 @@ export const getCorpusStats = (model: ModelData, topLimit = 30): CorpusStats => 
     (sum, doc) => sum + (doc.tokenCount ?? Object.values(doc.tf).reduce((a, b) => a + b, 0)),
     0,
   )
+  const avgDocLength = docs.length > 0 ? totalTokens / docs.length : 0
+
