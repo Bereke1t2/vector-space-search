@@ -350,3 +350,6 @@ export const getCorpusStats = (model: ModelData, topLimit = 30): CorpusStats => 
   const docs = Object.values(model.documents)
   const documentFrequencies = getDocumentFrequencies(model)
   const totalTokens = docs.reduce(
+    (sum, doc) => sum + (doc.tokenCount ?? Object.values(doc.tf).reduce((a, b) => a + b, 0)),
+    0,
+  )
