@@ -346,3 +346,5 @@ export const getDocumentFrequencies = (model: ModelData): Map<string, number> =>
 }
 
 // Compute summary statistics for an indexed corpus
+export const getCorpusStats = (model: ModelData, topLimit = 30): CorpusStats => {
+  const docs = Object.values(model.documents)
