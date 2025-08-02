@@ -361,3 +361,6 @@ export const getCorpusStats = (model: ModelData, topLimit = 30): CorpusStats => 
     .map(([term, idf]) => ({
       term,
       idf,
+      documentFrequency: documentFrequencies.get(term) ?? 0,
+    }))
+
