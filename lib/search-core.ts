@@ -379,3 +379,5 @@ export const levenshteinDistance = (a: string, b: string): number => {
   if (a.length === 0) return b.length
   if (b.length === 0) return a.length
 
+  const prev = new Array<number>(b.length + 1)
+  const curr = new Array<number>(b.length + 1)
