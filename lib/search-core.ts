@@ -366,3 +366,5 @@ export const getCorpusStats = (model: ModelData, topLimit = 30): CorpusStats => 
 
   return {
     documentCount: docs.length,
+    uniqueTerms: Object.keys(model.idf).length,
+    totalTokens,
