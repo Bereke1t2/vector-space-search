@@ -364,3 +364,5 @@ export const getCorpusStats = (model: ModelData, topLimit = 30): CorpusStats => 
       documentFrequency: documentFrequencies.get(term) ?? 0,
     }))
 
+  return {
+    documentCount: docs.length,
