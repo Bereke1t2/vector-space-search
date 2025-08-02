@@ -370,3 +370,5 @@ export const getCorpusStats = (model: ModelData, topLimit = 30): CorpusStats => 
     totalTokens,
     avgDocLength,
     topTerms,
+  }
+}
