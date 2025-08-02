@@ -383,3 +383,6 @@ export const levenshteinDistance = (a: string, b: string): number => {
   const curr = new Array<number>(b.length + 1)
 
   for (let j = 0; j <= b.length; j++) prev[j] = j
+
+  for (let i = 1; i <= a.length; i++) {
+    curr[0] = i
