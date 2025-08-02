@@ -372,3 +372,6 @@ export const getCorpusStats = (model: ModelData, topLimit = 30): CorpusStats => 
     topTerms,
   }
 }
+
+// Compute Levenshtein edit distance between two short strings
+export const levenshteinDistance = (a: string, b: string): number => {
