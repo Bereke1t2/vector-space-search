@@ -408,3 +408,5 @@ export const suggestTerms = (query: string, vocabulary: string[], maxSuggestions
     if (vocabSet.has(term)) continue
     const maxDist = term.length <= 4 ? 1 : 2
 
+    for (const candidate of vocabulary) {
+      if (Math.abs(candidate.length - term.length) > maxDist && !candidate.startsWith(term)) continue
