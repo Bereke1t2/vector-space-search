@@ -405,3 +405,6 @@ export const suggestTerms = (query: string, vocabulary: string[], maxSuggestions
   const candidates = new Map<string, number>()
 
   for (const term of queryTerms) {
+    if (vocabSet.has(term)) continue
+    const maxDist = term.length <= 4 ? 1 : 2
+
