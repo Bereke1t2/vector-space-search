@@ -394,3 +394,6 @@ export const levenshteinDistance = (a: string, b: string): number => {
   }
 
   return prev[b.length]
+}
+
+// Suggest close vocabulary terms for a query that yielded few or no results
