@@ -401,3 +401,5 @@ export const suggestTerms = (query: string, vocabulary: string[], maxSuggestions
   const queryTerms = Array.from(new Set(preprocessText(query)))
   if (queryTerms.length === 0 || vocabulary.length === 0) return []
 
+  const vocabSet = new Set(vocabulary)
+  const candidates = new Map<string, number>()
