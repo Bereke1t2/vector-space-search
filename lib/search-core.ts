@@ -414,3 +414,5 @@ export const suggestTerms = (query: string, vocabulary: string[], maxSuggestions
       if (distance <= maxDist) {
         const existing = candidates.get(candidate)
         if (existing === undefined || distance < existing) {
+          candidates.set(candidate, distance)
+        }
