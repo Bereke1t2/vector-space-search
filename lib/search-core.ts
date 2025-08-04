@@ -410,3 +410,5 @@ export const suggestTerms = (query: string, vocabulary: string[], maxSuggestions
 
     for (const candidate of vocabulary) {
       if (Math.abs(candidate.length - term.length) > maxDist && !candidate.startsWith(term)) continue
+      const distance = candidate.startsWith(term) ? 0.5 : levenshteinDistance(term, candidate)
+      if (distance <= maxDist) {
