@@ -416,3 +416,6 @@ export const suggestTerms = (query: string, vocabulary: string[], maxSuggestions
         if (existing === undefined || distance < existing) {
           candidates.set(candidate, distance)
         }
+      }
+    }
+  }
