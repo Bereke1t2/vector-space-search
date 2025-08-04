@@ -399,3 +399,5 @@ export const levenshteinDistance = (a: string, b: string): number => {
 // Suggest close vocabulary terms for a query that yielded few or no results
 export const suggestTerms = (query: string, vocabulary: string[], maxSuggestions = 5): string[] => {
   const queryTerms = Array.from(new Set(preprocessText(query)))
+  if (queryTerms.length === 0 || vocabulary.length === 0) return []
+
