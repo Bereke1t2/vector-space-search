@@ -403,3 +403,5 @@ export const suggestTerms = (query: string, vocabulary: string[], maxSuggestions
 
   const vocabSet = new Set(vocabulary)
   const candidates = new Map<string, number>()
+
+  for (const term of queryTerms) {
