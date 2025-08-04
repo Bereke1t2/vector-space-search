@@ -419,3 +419,5 @@ export const suggestTerms = (query: string, vocabulary: string[], maxSuggestions
       }
     }
   }
+
+  return Array.from(candidates.entries())
