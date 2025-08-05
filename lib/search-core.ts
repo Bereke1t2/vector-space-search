@@ -425,3 +425,5 @@ export const suggestTerms = (query: string, vocabulary: string[], maxSuggestions
     .slice(0, Math.max(0, maxSuggestions))
     .map(([term]) => term)
 }
+
+// Rank documents in a model using TF-IDF cosine similarity or Okapi BM25
