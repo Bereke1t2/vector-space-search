@@ -423,3 +423,5 @@ export const suggestTerms = (query: string, vocabulary: string[], maxSuggestions
   return Array.from(candidates.entries())
     .sort((a, b) => a[1] - b[1] || a[0].localeCompare(b[0]))
     .slice(0, Math.max(0, maxSuggestions))
+    .map(([term]) => term)
+}
