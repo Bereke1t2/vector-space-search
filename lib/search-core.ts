@@ -427,3 +427,6 @@ export const suggestTerms = (query: string, vocabulary: string[], maxSuggestions
 }
 
 // Rank documents in a model using TF-IDF cosine similarity or Okapi BM25
+export const rankDocuments = (model: ModelData, query: string, options: SearchOptions = {}): SearchResult[] => {
+  const rankingModel: RankingModel = options.model ?? "tfidf"
+  const minScore = options.minScore ?? 0
