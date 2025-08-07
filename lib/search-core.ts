@@ -452,3 +452,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
           0,
         ) / totalDocs
 
+  const results: SearchResult[] = []
+
