@@ -447,3 +447,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
   const avgDocLength =
     model.avgDocLength > 0
       ? model.avgDocLength
+      : Object.values(model.documents).reduce(
+          (sum, doc) => sum + (doc.tokenCount ?? Object.values(doc.tf).reduce((a, c) => a + c, 0)),
