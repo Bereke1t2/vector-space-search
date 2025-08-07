@@ -456,3 +456,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
 
   for (const [docId, doc] of Object.entries(model.documents)) {
     const lowerContent = doc.content.toLowerCase()
+
+    if (parsed.requiredTerms.some((term) => !(Object.hasOwn(doc.tf, term) && doc.tf[term] > 0))) {
