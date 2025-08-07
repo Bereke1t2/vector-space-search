@@ -436,3 +436,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
 
   const parsed = parseQuery(query)
   if (parsed.terms.length === 0 && parsed.phrases.length === 0) return []
+
+  const totalDocs = Object.keys(model.documents).length
