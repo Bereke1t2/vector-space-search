@@ -434,3 +434,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
   const k1 = options.k1 ?? DEFAULT_BM25_K1
   const b = options.b ?? DEFAULT_BM25_B
 
+  const parsed = parseQuery(query)
+  if (parsed.terms.length === 0 && parsed.phrases.length === 0) return []
