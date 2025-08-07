@@ -430,3 +430,5 @@ export const suggestTerms = (query: string, vocabulary: string[], maxSuggestions
 export const rankDocuments = (model: ModelData, query: string, options: SearchOptions = {}): SearchResult[] => {
   const rankingModel: RankingModel = options.model ?? "tfidf"
   const minScore = options.minScore ?? 0
+  const maxResults = options.maxResults
+  const k1 = options.k1 ?? DEFAULT_BM25_K1
