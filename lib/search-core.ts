@@ -454,3 +454,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
 
   const results: SearchResult[] = []
 
+  for (const [docId, doc] of Object.entries(model.documents)) {
+    const lowerContent = doc.content.toLowerCase()
