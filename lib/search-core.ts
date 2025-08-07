@@ -445,3 +445,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
   const queryMagnitude = calculateMagnitude(queryTFIDF)
   const docFrequencies = rankingModel === "bm25" ? getDocumentFrequencies(model) : new Map<string, number>()
   const avgDocLength =
+    model.avgDocLength > 0
+      ? model.avgDocLength
