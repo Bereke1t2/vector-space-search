@@ -441,3 +441,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
   if (totalDocs === 0) return []
 
   const queryTF = calculateTF(parsed.terms)
+  const queryTFIDF = calculateTFIDF(queryTF, model.idf)
+  const queryMagnitude = calculateMagnitude(queryTFIDF)
