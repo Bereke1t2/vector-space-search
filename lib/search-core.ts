@@ -471,3 +471,6 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
     const docLength = doc.tokenCount ?? Object.values(doc.tf).reduce((sum, count) => sum + count, 0)
 
     let similarity = 0
+    const termContributions: Record<string, number> = Object.create(null)
+
+    if (rankingModel === "bm25") {
