@@ -469,3 +469,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
 
     const matchingTerms = parsed.terms.filter((term) => Object.hasOwn(doc.tf, term) && doc.tf[term] > 0)
     const docLength = doc.tokenCount ?? Object.values(doc.tf).reduce((sum, count) => sum + count, 0)
+
+    let similarity = 0
