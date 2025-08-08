@@ -465,3 +465,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
     }
     if (parsed.phrases.some((phrase) => !lowerContent.includes(phrase))) {
       continue
+    }
+
