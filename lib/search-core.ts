@@ -480,3 +480,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
     } else {
       similarity = cosineSimilarity(queryTFIDF, queryMagnitude, doc.vector, doc.magnitude)
       const denom = queryMagnitude * doc.magnitude
+      if (denom > 0) {
+        for (const term of matchingTerms) {
