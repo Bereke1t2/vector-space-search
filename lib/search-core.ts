@@ -482,3 +482,6 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
       const denom = queryMagnitude * doc.magnitude
       if (denom > 0) {
         for (const term of matchingTerms) {
+          if (Object.hasOwn(queryTFIDF, term) && Object.hasOwn(doc.vector, term)) {
+            termContributions[term] = (queryTFIDF[term] * doc.vector[term]) / denom
+          }
