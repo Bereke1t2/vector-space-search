@@ -478,3 +478,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
       similarity = bm25.score
       Object.assign(termContributions, bm25.contributions)
     } else {
+      similarity = cosineSimilarity(queryTFIDF, queryMagnitude, doc.vector, doc.magnitude)
+      const denom = queryMagnitude * doc.magnitude
