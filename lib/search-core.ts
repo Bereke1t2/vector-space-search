@@ -476,3 +476,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
     if (rankingModel === "bm25") {
       const bm25 = scoreBM25(parsed.terms, doc.tf, docLength, avgDocLength, docFrequencies, totalDocs, k1, b)
       similarity = bm25.score
+      Object.assign(termContributions, bm25.contributions)
+    } else {
