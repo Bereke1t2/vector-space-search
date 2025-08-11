@@ -496,3 +496,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
       document: {
         name: doc.name,
         content: doc.content,
+        type: doc.type,
+      },
