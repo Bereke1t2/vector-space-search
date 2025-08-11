@@ -491,3 +491,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
 
     if (similarity <= 0 || similarity < minScore) continue
 
+    results.push({
+      docId,
