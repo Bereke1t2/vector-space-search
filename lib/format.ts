@@ -10,3 +10,5 @@ const EXTENSION_MIME_MAP: Record<string, string> = {
   doc: "application/msword",
   docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
   csv: "text/csv",
+  json: "application/json",
+  html: "text/html",
