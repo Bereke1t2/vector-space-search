@@ -498,3 +498,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
         content: doc.content,
         type: doc.type,
       },
+      similarity,
+      model: rankingModel,
