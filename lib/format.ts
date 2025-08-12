@@ -8,3 +8,5 @@ const EXTENSION_MIME_MAP: Record<string, string> = {
   markdown: "text/markdown",
   pdf: "application/pdf",
   doc: "application/msword",
+  docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  csv: "text/csv",
