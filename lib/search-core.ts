@@ -502,3 +502,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
       model: rankingModel,
       queryTerms: parsed.terms,
       matchingTerms,
+      termContributions,
+    })
