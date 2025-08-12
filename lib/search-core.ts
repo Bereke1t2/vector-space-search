@@ -509,3 +509,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
   results.sort((a, b) => b.similarity - a.similarity || a.document.name.localeCompare(b.document.name))
 
   if (typeof maxResults === "number" && maxResults > 0) {
+    return results.slice(0, maxResults)
+  }
