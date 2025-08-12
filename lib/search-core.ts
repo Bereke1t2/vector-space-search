@@ -500,3 +500,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
       },
       similarity,
       model: rankingModel,
+      queryTerms: parsed.terms,
+      matchingTerms,
