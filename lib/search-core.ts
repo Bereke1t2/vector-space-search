@@ -511,3 +511,5 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
   if (typeof maxResults === "number" && maxResults > 0) {
     return results.slice(0, maxResults)
   }
+
+  return results
