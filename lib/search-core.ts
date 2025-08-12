@@ -504,3 +504,6 @@ export const rankDocuments = (model: ModelData, query: string, options: SearchOp
       matchingTerms,
       termContributions,
     })
+  }
+
+  results.sort((a, b) => b.similarity - a.similarity || a.document.name.localeCompare(b.document.name))
