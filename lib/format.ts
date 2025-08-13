@@ -15,3 +15,5 @@ const EXTENSION_MIME_MAP: Record<string, string> = {
   htm: "text/html",
   xml: "application/xml",
 }
+
+const HTML_ENTITIES: Record<string, string> = {
