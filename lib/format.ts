@@ -26,3 +26,5 @@ const HTML_ENTITIES: Record<string, string> = {
   "&nbsp;": " ",
 }
 
+/** Resolve a MIME type using the browser-reported value with extension fallback. */
+export const detectMimeType = (fileName: string, reportedType = ""): string => {
