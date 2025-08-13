@@ -28,3 +28,5 @@ const HTML_ENTITIES: Record<string, string> = {
 
 /** Resolve a MIME type using the browser-reported value with extension fallback. */
 export const detectMimeType = (fileName: string, reportedType = ""): string => {
+  const trimmed = reportedType.trim().toLowerCase()
+  if (trimmed && trimmed !== "application/octet-stream") {
