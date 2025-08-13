@@ -12,3 +12,6 @@ const EXTENSION_MIME_MAP: Record<string, string> = {
   csv: "text/csv",
   json: "application/json",
   html: "text/html",
+  htm: "text/html",
+  xml: "application/xml",
+}
