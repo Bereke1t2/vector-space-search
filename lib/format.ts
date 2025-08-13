@@ -17,3 +17,5 @@ const EXTENSION_MIME_MAP: Record<string, string> = {
 }
 
 const HTML_ENTITIES: Record<string, string> = {
+  "&amp;": "&",
+  "&lt;": "<",
