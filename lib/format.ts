@@ -45,3 +45,6 @@ export const formatFileTypeLabel = (mimeType: string): string => {
   if (!mimeType) return "text"
   if (mimeType === "application/vnd.openxmlformats-officedocument.wordprocessingml.document") return "docx"
   if (mimeType === "application/msword") return "doc"
+  const parts = mimeType.split("/")
+  return parts[1] || parts[0] || "text"
+}
