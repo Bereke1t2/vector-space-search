@@ -37,3 +37,5 @@ export const detectMimeType = (fileName: string, reportedType = ""): string => {
     return trimmed || "text/plain"
   }
   const ext = fileName.slice(dotIndex + 1).toLowerCase()
+  return EXTENSION_MIME_MAP[ext] ?? trimmed ?? "text/plain"
+}
