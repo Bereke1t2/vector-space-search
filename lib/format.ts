@@ -32,3 +32,5 @@ export const detectMimeType = (fileName: string, reportedType = ""): string => {
   if (trimmed && trimmed !== "application/octet-stream") {
     return trimmed
   }
+  const dotIndex = fileName.lastIndexOf(".")
+  if (dotIndex === -1 || dotIndex === fileName.length - 1) {
