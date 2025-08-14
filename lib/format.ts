@@ -48,3 +48,5 @@ export const formatFileTypeLabel = (mimeType: string): string => {
   const parts = mimeType.split("/")
   return parts[1] || parts[0] || "text"
 }
+
+/** Decode common named and numeric HTML entities. */
