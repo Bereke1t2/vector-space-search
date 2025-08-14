@@ -30,3 +30,5 @@ const HTML_ENTITIES: Record<string, string> = {
 export const detectMimeType = (fileName: string, reportedType = ""): string => {
   const trimmed = reportedType.trim().toLowerCase()
   if (trimmed && trimmed !== "application/octet-stream") {
+    return trimmed
+  }
