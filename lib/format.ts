@@ -43,3 +43,5 @@ export const detectMimeType = (fileName: string, reportedType = ""): string => {
 /** Return a short human-readable label for a MIME type. */
 export const formatFileTypeLabel = (mimeType: string): string => {
   if (!mimeType) return "text"
+  if (mimeType === "application/vnd.openxmlformats-officedocument.wordprocessingml.document") return "docx"
+  if (mimeType === "application/msword") return "doc"
