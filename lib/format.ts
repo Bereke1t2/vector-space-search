@@ -61,3 +61,5 @@ export const stripMarkup = (markup: string): string => {
   const withoutBlocks = markup
     .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, " ")
     .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, " ")
+    .replace(/<!--[\s\S]*?-->/g, " ")
+  const stripped = withoutBlocks.replace(/<[^>]*>/g, " ")
