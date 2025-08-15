@@ -72,3 +72,5 @@ export const csvToText = (csv: string): string =>
     .replace(/\r?\n/g, " ")
     .replace(/,/g, " ")
     .replace(/"/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
