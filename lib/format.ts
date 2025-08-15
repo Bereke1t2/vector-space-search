@@ -50,3 +50,5 @@ export const formatFileTypeLabel = (mimeType: string): string => {
 }
 
 /** Decode common named and numeric HTML entities. */
+export const decodeHtmlEntities = (input: string): string =>
+  input
