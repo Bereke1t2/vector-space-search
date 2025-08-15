@@ -59,3 +59,5 @@ export const decodeHtmlEntities = (input: string): string =>
 /** Strip script/style blocks and markup tags from HTML or XML text. */
 export const stripMarkup = (markup: string): string => {
   const withoutBlocks = markup
+    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, " ")
