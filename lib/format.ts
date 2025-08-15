@@ -65,3 +65,5 @@ export const stripMarkup = (markup: string): string => {
   const stripped = withoutBlocks.replace(/<[^>]*>/g, " ")
   return decodeHtmlEntities(stripped).replace(/\s+/g, " ").trim()
 }
+
+/** Convert CSV content into space-separated searchable text. */
