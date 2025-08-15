@@ -63,3 +63,5 @@ export const stripMarkup = (markup: string): string => {
     .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, " ")
     .replace(/<!--[\s\S]*?-->/g, " ")
   const stripped = withoutBlocks.replace(/<[^>]*>/g, " ")
+  return decodeHtmlEntities(stripped).replace(/\s+/g, " ").trim()
+}
