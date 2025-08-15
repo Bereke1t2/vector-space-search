@@ -67,3 +67,6 @@ export const stripMarkup = (markup: string): string => {
 }
 
 /** Convert CSV content into space-separated searchable text. */
+export const csvToText = (csv: string): string =>
+  csv
+    .replace(/\r?\n/g, " ")
