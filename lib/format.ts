@@ -54,3 +54,5 @@ export const decodeHtmlEntities = (input: string): string =>
   input
     .replace(/&(?:amp|lt|gt|quot|apos|nbsp|#39);/gi, (entity) => HTML_ENTITIES[entity.toLowerCase()] ?? entity)
     .replace(/&#(\d+);/g, (_, code) => String.fromCharCode(Number(code)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCharCode(parseInt(hex, 16)))
+
