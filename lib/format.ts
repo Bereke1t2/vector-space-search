@@ -70,3 +70,5 @@ export const stripMarkup = (markup: string): string => {
 export const csvToText = (csv: string): string =>
   csv
     .replace(/\r?\n/g, " ")
+    .replace(/,/g, " ")
+    .replace(/"/g, " ")
