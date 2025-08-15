@@ -52,3 +52,5 @@ export const formatFileTypeLabel = (mimeType: string): string => {
 /** Decode common named and numeric HTML entities. */
 export const decodeHtmlEntities = (input: string): string =>
   input
+    .replace(/&(?:amp|lt|gt|quot|apos|nbsp|#39);/gi, (entity) => HTML_ENTITIES[entity.toLowerCase()] ?? entity)
+    .replace(/&#(\d+);/g, (_, code) => String.fromCharCode(Number(code)))
