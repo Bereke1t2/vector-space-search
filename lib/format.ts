@@ -74,3 +74,5 @@ export const csvToText = (csv: string): string =>
     .replace(/"/g, " ")
     .replace(/\s+/g, " ")
     .trim()
+
+/** Convert JSON text into a readable string, throwing on malformed JSON. */
