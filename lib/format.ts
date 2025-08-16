@@ -76,3 +76,5 @@ export const csvToText = (csv: string): string =>
     .trim()
 
 /** Convert JSON text into a readable string, throwing on malformed JSON. */
+export const jsonToText = (raw: string): string => {
+  const parsed = JSON.parse(raw)
