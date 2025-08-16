@@ -81,3 +81,5 @@ export const jsonToText = (raw: string): string => {
   return JSON.stringify(parsed, null, 2)
 }
 
+/** Count whitespace-delimited words in a string. */
+export const countWords = (text: string): number => {
