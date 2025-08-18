@@ -92,3 +92,5 @@ export const countWords = (text: string): number => {
 export const formatScore = (score: number, digits = 4): string => {
   if (!Number.isFinite(score)) return (0).toFixed(digits)
   return score.toFixed(digits)
+}
+
