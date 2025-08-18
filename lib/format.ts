@@ -103,3 +103,5 @@ export const formatBytes = (bytes: number): string => {
   return exponent === 0 ? `${Math.round(value)} B` : `${value.toFixed(1)} ${units[exponent]}`
 }
 
+/** Normalize a user-supplied text document name to end with .txt. */
+export const normalizeTextDocName = (rawName: string, fallbackIndex: number): string => {
