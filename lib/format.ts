@@ -109,3 +109,5 @@ export const normalizeTextDocName = (rawName: string, fallbackIndex: number): st
   if (!cleaned) return `Document-${fallbackIndex}.txt`
   return /\.[a-z0-9]+$/i.test(cleaned) ? cleaned : `${cleaned}.txt`
 }
+
+/** Serialize search results into a clean exportable JSON document. */
