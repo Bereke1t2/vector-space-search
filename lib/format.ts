@@ -96,3 +96,5 @@ export const formatScore = (score: number, digits = 4): string => {
 
 /** Format a byte size into a readable string (B, KB, MB, GB). */
 export const formatBytes = (bytes: number): string => {
+  if (!Number.isFinite(bytes) || bytes <= 0) return "0 B"
+  const units = ["B", "KB", "MB", "GB"]
