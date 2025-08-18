@@ -114,3 +114,5 @@ export const normalizeTextDocName = (rawName: string, fallbackIndex: number): st
 export const serializeSearchResults = (query: string, results: SearchResult[]): string =>
   JSON.stringify(
     {
+      query,
+      totalResults: results.length,
