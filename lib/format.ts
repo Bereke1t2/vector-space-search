@@ -107,3 +107,5 @@ export const formatBytes = (bytes: number): string => {
 export const normalizeTextDocName = (rawName: string, fallbackIndex: number): string => {
   const cleaned = rawName.trim().replace(/[\\/:*?"<>|]+/g, "-")
   if (!cleaned) return `Document-${fallbackIndex}.txt`
+  return /\.[a-z0-9]+$/i.test(cleaned) ? cleaned : `${cleaned}.txt`
+}
