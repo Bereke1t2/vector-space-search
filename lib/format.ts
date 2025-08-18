@@ -87,3 +87,5 @@ export const countWords = (text: string): number => {
   if (!trimmed) return 0
   return trimmed.split(/\s+/).length
 }
+
+/** Format a numeric relevance score to a fixed precision string. */
