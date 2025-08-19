@@ -122,3 +122,6 @@ export const serializeSearchResults = (query: string, results: SearchResult[]): 
         docId: result.docId,
         name: result.document.name,
         type: result.document.type,
+        score: Number(result.similarity.toFixed(6)),
+        matchingTerms: result.matchingTerms,
+        termContributions: result.termContributions,
