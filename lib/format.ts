@@ -120,3 +120,5 @@ export const serializeSearchResults = (query: string, results: SearchResult[]): 
       results: results.map((result, index) => ({
         rank: index + 1,
         docId: result.docId,
+        name: result.document.name,
+        type: result.document.type,
