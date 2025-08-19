@@ -116,3 +116,5 @@ export const serializeSearchResults = (query: string, results: SearchResult[]): 
     {
       query,
       totalResults: results.length,
+      model: results[0]?.model ?? "tfidf",
+      results: results.map((result, index) => ({
