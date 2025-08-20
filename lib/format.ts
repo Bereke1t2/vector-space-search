@@ -125,3 +125,5 @@ export const serializeSearchResults = (query: string, results: SearchResult[]): 
         score: Number(result.similarity.toFixed(6)),
         matchingTerms: result.matchingTerms,
         termContributions: result.termContributions,
+      })),
+    },
