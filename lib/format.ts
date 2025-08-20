@@ -129,3 +129,4 @@ export const serializeSearchResults = (query: string, results: SearchResult[]): 
     },
     null,
     2,
+  )
