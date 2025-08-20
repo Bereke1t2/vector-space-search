@@ -127,3 +127,5 @@ export const serializeSearchResults = (query: string, results: SearchResult[]): 
         termContributions: result.termContributions,
       })),
     },
+    null,
+    2,
