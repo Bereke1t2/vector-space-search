@@ -8,3 +8,5 @@ export const SAMPLE_DOCUMENTS: readonly SampleDocument[] = [
     name: "sample1.txt",
     type: "text/plain",
     content: [
+      "# Information Retrieval Systems",
+      "",
