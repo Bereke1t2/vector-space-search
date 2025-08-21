@@ -10,3 +10,5 @@ export const SAMPLE_DOCUMENTS: readonly SampleDocument[] = [
     content: [
       "# Information Retrieval Systems",
       "",
+      "Information retrieval (IR) is the process of obtaining information system resources that are relevant to an information need from a collection of those resources. Searches can be based on full-text or other content-based indexing.",
+      "",
