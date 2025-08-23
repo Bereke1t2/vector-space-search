@@ -23,3 +23,6 @@ export const SAMPLE_DOCUMENTS: readonly SampleDocument[] = [
     type: "text/plain",
     content: [
       "# Vector Space Model",
+      "",
+      "The vector space model (VSM) is an algebraic model for representing text documents as vectors of identifiers, such as index terms. It is used in information filtering, information retrieval, indexing and relevancy rankings.",
+      "",
