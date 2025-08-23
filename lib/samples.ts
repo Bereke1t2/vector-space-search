@@ -21,3 +21,5 @@ export const SAMPLE_DOCUMENTS: readonly SampleDocument[] = [
     id: "sample-vector-space-model",
     name: "sample2.txt",
     type: "text/plain",
+    content: [
+      "# Vector Space Model",
