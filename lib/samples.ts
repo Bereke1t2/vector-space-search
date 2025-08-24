@@ -32,3 +32,5 @@ export const SAMPLE_DOCUMENTS: readonly SampleDocument[] = [
     ].join("\n"),
   },
   {
+    id: "sample-nlp",
+    name: "sample3.txt",
