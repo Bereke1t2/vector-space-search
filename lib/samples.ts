@@ -30,3 +30,5 @@ export const SAMPLE_DOCUMENTS: readonly SampleDocument[] = [
       "",
       "Several different ways of computing these values, also known as term weights, have been developed. One of the best known schemes is tf-idf weighting (term frequency–inverse document frequency).",
     ].join("\n"),
+  },
+  {
