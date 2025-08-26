@@ -45,3 +45,4 @@ export const SAMPLE_DOCUMENTS: readonly SampleDocument[] = [
       "Challenges in natural language processing frequently involve speech recognition, natural language understanding, and natural language generation.",
     ].join("\n"),
   },
+]

@@ -1,5 +1,7 @@
 // Vector Space Model implementation for client-side processing
 import * as pdfjs from "pdfjs-dist"
+import { csvToText, detectMimeType, jsonToText, stripMarkup } from "./format"
+import { MODEL_VERSION, buildModel, getCorpusStats, rankDocuments, suggestTerms } from "./search-core"
 
 // Type definitions
 type DocumentData = {
