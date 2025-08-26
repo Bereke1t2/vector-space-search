@@ -6,6 +6,8 @@ import type {
   CorpusStats,
   DocumentInput,
   ExportedIndex,
+  ModelData,
+  SearchOptions,
 
 // Type definitions
 type DocumentData = {
