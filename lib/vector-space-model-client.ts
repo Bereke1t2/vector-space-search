@@ -4,6 +4,8 @@ import { csvToText, detectMimeType, jsonToText, stripMarkup } from "./format"
 import { MODEL_VERSION, buildModel, getCorpusStats, rankDocuments, suggestTerms } from "./search-core"
 import type {
   CorpusStats,
+  DocumentInput,
+  ExportedIndex,
 
 // Type definitions
 type DocumentData = {
