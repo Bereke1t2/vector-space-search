@@ -13,8 +13,6 @@ import type {
 
 // Bump the version when stemming or scoring changes, so old saved indexes are ignored
 const STORAGE_KEY = "vectorSpaceModelData.v2"
-}
-
 type ModelData = {
   documents: Record<string, DocumentData>
   idf: Record<string, number> // Inverse document frequency
