@@ -11,8 +11,8 @@ import type {
   SearchResult,
 } from "./types"
 
-// Type definitions
-type DocumentData = {
+// Bump the version when stemming or scoring changes, so old saved indexes are ignored
+const STORAGE_KEY = "vectorSpaceModelData.v2"
   name: string
   content: string
   type: string
