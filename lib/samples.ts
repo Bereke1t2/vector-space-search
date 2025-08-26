@@ -34,3 +34,6 @@ export const SAMPLE_DOCUMENTS: readonly SampleDocument[] = [
   {
     id: "sample-nlp",
     name: "sample3.txt",
+    type: "text/plain",
+    content: [
+      "# Natural Language Processing",
