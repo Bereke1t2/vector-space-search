@@ -8,6 +8,8 @@ import type {
   ExportedIndex,
   ModelData,
   SearchOptions,
+  SearchResult,
+} from "./types"
 
 // Type definitions
 type DocumentData = {
