@@ -13,9 +13,6 @@ import type {
 
 // Bump the version when stemming or scoring changes, so old saved indexes are ignored
 const STORAGE_KEY = "vectorSpaceModelData.v2"
-  name: string
-  content: string
-  type: string
   tf: Record<string, number> // Term frequency
   tfidf: Record<string, number> // TF-IDF weights
   vector: Record<string, number> // Vector representation
