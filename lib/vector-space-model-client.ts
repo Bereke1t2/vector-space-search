@@ -25,9 +25,9 @@ const persistModel = (model: ModelData | null): void => {
     if (model) {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(model))
     } else {
-  "all",
-  "am",
-  "an",
+      localStorage.removeItem(STORAGE_KEY)
+    }
+  } catch (error) {
   "and",
   "any",
   "are",
