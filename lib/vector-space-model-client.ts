@@ -28,8 +28,8 @@ const persistModel = (model: ModelData | null): void => {
       localStorage.removeItem(STORAGE_KEY)
     }
   } catch (error) {
-  "and",
-  "any",
+    console.warn("Failed to update model data in localStorage:", error)
+  }
   "are",
   "aren't",
   "as",
