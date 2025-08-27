@@ -21,8 +21,8 @@ const isBrowser = (): boolean => typeof window !== "undefined" && typeof localSt
 
 const persistModel = (model: ModelData | null): void => {
   if (!isBrowser()) return
-  "above",
-  "after",
+  try {
+    if (model) {
   "again",
   "against",
   "all",
