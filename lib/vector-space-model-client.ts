@@ -17,8 +17,8 @@ const STORAGE_KEY = "vectorSpaceModelData.v2"
 // Global variable to store model data
 export let modelData: ModelData | null = null
 
-// English stopwords
-const STOPWORDS = new Set([
+const isBrowser = (): boolean => typeof window !== "undefined" && typeof localStorage !== "undefined"
+
   "a",
   "about",
   "above",
