@@ -32,8 +32,8 @@ const persistModel = (model: ModelData | null): void => {
   }
 }
 
-  "as",
-  "at",
+const readFileAsText = (file: File): Promise<string> =>
+  new Promise((resolve, reject) => {
   "be",
   "because",
   "been",
