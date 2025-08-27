@@ -30,8 +30,8 @@ const persistModel = (model: ModelData | null): void => {
   } catch (error) {
     console.warn("Failed to update model data in localStorage:", error)
   }
-  "are",
-  "aren't",
+}
+
   "as",
   "at",
   "be",
