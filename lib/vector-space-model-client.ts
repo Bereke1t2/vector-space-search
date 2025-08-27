@@ -19,8 +19,8 @@ export let modelData: ModelData | null = null
 
 const isBrowser = (): boolean => typeof window !== "undefined" && typeof localStorage !== "undefined"
 
-  "a",
-  "about",
+const persistModel = (model: ModelData | null): void => {
+  if (!isBrowser()) return
   "above",
   "after",
   "again",
