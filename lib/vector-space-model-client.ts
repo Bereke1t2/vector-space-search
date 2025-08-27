@@ -13,9 +13,6 @@ import type {
 
 // Bump the version when stemming or scoring changes, so old saved indexes are ignored
 const STORAGE_KEY = "vectorSpaceModelData.v2"
-  idf: Record<string, number> // Inverse document frequency
-  terms: string[] // All unique terms
-}
 
 // Global variable to store model data
 export let modelData: ModelData | null = null
