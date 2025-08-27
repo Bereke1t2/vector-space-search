@@ -23,8 +23,8 @@ const persistModel = (model: ModelData | null): void => {
   if (!isBrowser()) return
   try {
     if (model) {
-  "again",
-  "against",
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(model))
+    } else {
   "all",
   "am",
   "an",
