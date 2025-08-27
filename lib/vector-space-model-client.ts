@@ -36,9 +36,9 @@ const readFileAsText = (file: File): Promise<string> =>
   new Promise((resolve, reject) => {
     const reader = new FileReader()
     reader.onload = (e) => resolve((e.target?.result as string) ?? "")
-  "been",
-  "before",
-  "being",
+    reader.onerror = () => reject(new Error(`Failed to read "${file.name}"`))
+    reader.readAsText(file)
+  })
   "below",
   "between",
   "both",
