@@ -39,9 +39,6 @@ const readFileAsText = (file: File): Promise<string> =>
     reader.onerror = () => reject(new Error(`Failed to read "${file.name}"`))
     reader.readAsText(file)
   })
-  "they'll",
-  "they're",
-  "they've",
   "this",
   "those",
   "through",
