@@ -46,10 +46,9 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
 
   if (mimeType === "text/plain" || mimeType === "text/markdown") {
     return readFileAsText(file)
-    })
   }
 
-  // For PDF files
+  if (mimeType === "application/pdf") {
   else if (file.type === "application/pdf") {
     try {
       // Load the PDF.js library dynamically
