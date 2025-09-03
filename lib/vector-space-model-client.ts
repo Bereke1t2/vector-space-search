@@ -45,8 +45,7 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
   const mimeType = detectMimeType(file.name, file.type)
 
   if (mimeType === "text/plain" || mimeType === "text/markdown") {
-      const reader = new FileReader()
-      reader.onload = (e) => resolve(e.target?.result as string)
+    return readFileAsText(file)
       reader.onerror = reject
       reader.readAsText(file)
     })
