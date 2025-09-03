@@ -73,8 +73,8 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
   }
 
   if (
-  else if (
-    file.type === "application/vnd.openxmlformats-officedocument.wordprocessingml.document" ||
+    mimeType === "application/vnd.openxmlformats-officedocument.wordprocessingml.document" ||
+    mimeType === "application/msword"
     file.type === "application/msword"
   ) {
     try {
