@@ -75,10 +75,9 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
   if (
     mimeType === "application/vnd.openxmlformats-officedocument.wordprocessingml.document" ||
     mimeType === "application/msword"
-    file.type === "application/msword"
   ) {
     try {
-      // For simplicity, we'll use a basic approach to extract text from DOCX
+      // Simplified fallback extraction; a dedicated DOCX parser can replace this later
       // In a real app, you'd use a proper library like mammoth.js
       const arrayBuffer = await file.arrayBuffer()
 
