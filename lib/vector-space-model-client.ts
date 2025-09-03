@@ -39,11 +39,10 @@ const readFileAsText = (file: File): Promise<string> =>
     reader.onerror = () => reject(new Error(`Failed to read "${file.name}"`))
     reader.readAsText(file)
   })
-])
 
 // Extract text from different file types
 export const extractTextFromFile = async (file: File): Promise<string> => {
-  // For plain text files
+  const mimeType = detectMimeType(file.name, file.type)
   if (file.type === "text/plain") {
     return new Promise((resolve, reject) => {
       const reader = new FileReader()
