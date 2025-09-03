@@ -49,9 +49,7 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
   }
 
   if (mimeType === "application/pdf") {
-  else if (file.type === "application/pdf") {
     try {
-      // Load the PDF.js library dynamically
       if (!pdfjs.GlobalWorkerOptions.workerSrc) {
         pdfjs.GlobalWorkerOptions.workerSrc = `https://cdnjs.cloudflare.com/ajax/libs/pdf.js/${pdfjs.version}/pdf.worker.min.js`
       }
@@ -74,7 +72,7 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
     }
   }
 
-  // For Word documents (DOCX)
+  if (
   else if (
     file.type === "application/vnd.openxmlformats-officedocument.wordprocessingml.document" ||
     file.type === "application/msword"
