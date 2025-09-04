@@ -79,8 +79,6 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
     try {
       // Simplified fallback extraction; a dedicated DOCX parser can replace this later
       const arrayBuffer = await file.arrayBuffer()
-      // This is a simplified approach - in a real app, use a proper DOCX parser
-      // Convert to string and extract text between tags
       const text = new TextDecoder("utf-8").decode(arrayBuffer)
 
       // Very basic extraction - just get text between XML tags
