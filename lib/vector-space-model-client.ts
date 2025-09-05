@@ -81,8 +81,6 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
       const arrayBuffer = await file.arrayBuffer()
       const text = new TextDecoder("utf-8").decode(arrayBuffer)
       return stripMarkup(text)
-        .replace(/<[^>]*>/g, " ")
-        .replace(/\s+/g, " ")
         .trim()
     } catch (error) {
       console.error("Error extracting text from Word document:", error)
