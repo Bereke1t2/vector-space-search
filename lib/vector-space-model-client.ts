@@ -81,14 +81,13 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
       const arrayBuffer = await file.arrayBuffer()
       const text = new TextDecoder("utf-8").decode(arrayBuffer)
       return stripMarkup(text)
-        .trim()
     } catch (error) {
       console.error("Error extracting text from Word document:", error)
       throw new Error("Failed to extract text from Word document")
     }
   }
 
-  // For CSV files
+  if (mimeType === "text/csv") {
   else if (file.type === "text/csv") {
     return new Promise((resolve, reject) => {
       const reader = new FileReader()
