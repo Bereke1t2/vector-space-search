@@ -89,8 +89,6 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
 
   if (mimeType === "text/csv") {
     return csvToText(await readFileAsText(file))
-      }
-      reader.onerror = reject
       reader.readAsText(file)
     })
   }
