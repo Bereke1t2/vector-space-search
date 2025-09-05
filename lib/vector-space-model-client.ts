@@ -88,8 +88,7 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
   }
 
   if (mimeType === "text/csv") {
-  else if (file.type === "text/csv") {
-    return new Promise((resolve, reject) => {
+    return csvToText(await readFileAsText(file))
       const reader = new FileReader()
       reader.onload = (e) => {
         const text = e.target?.result as string
