@@ -89,8 +89,6 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
 
   if (mimeType === "text/csv") {
     return csvToText(await readFileAsText(file))
-      const reader = new FileReader()
-      reader.onload = (e) => {
         const text = e.target?.result as string
         // Convert CSV to plain text by replacing commas with spaces
         resolve(text.replace(/,/g, " "))
