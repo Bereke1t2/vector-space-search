@@ -93,8 +93,8 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
 
   if (mimeType === "application/json") {
     try {
-    return new Promise((resolve, reject) => {
-      const reader = new FileReader()
+      return jsonToText(await readFileAsText(file))
+    } catch {
       reader.onload = (e) => {
         try {
           const jsonData = JSON.parse(e.target?.result as string)
