@@ -95,9 +95,8 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
     try {
       return jsonToText(await readFileAsText(file))
     } catch {
-      reader.onload = (e) => {
-        try {
-          const jsonData = JSON.parse(e.target?.result as string)
+      throw new Error("Invalid JSON file")
+    }
           // Convert JSON to string representation
           resolve(JSON.stringify(jsonData, null, 2))
         } catch (error) {
