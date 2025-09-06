@@ -97,8 +97,6 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
     } catch {
       throw new Error("Invalid JSON file")
     }
-        } catch (error) {
-          reject(new Error("Invalid JSON file"))
         }
       }
       reader.onerror = reject
