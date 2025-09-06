@@ -101,10 +101,9 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
 
   if (mimeType === "text/html" || mimeType === "application/xml" || mimeType === "text/xml") {
     return stripMarkup(await readFileAsText(file))
-    })
   }
 
-  // For XML files
+  return readFileAsText(file)
   else if (file.type === "application/xml" || file.type === "text/xml") {
     return new Promise((resolve, reject) => {
       const reader = new FileReader()
