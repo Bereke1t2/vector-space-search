@@ -101,8 +101,6 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
 
   if (mimeType === "text/html" || mimeType === "application/xml" || mimeType === "text/xml") {
     return stripMarkup(await readFileAsText(file))
-    return new Promise((resolve, reject) => {
-      const reader = new FileReader()
       reader.onload = (e) => {
         const html = e.target?.result as string
         // Strip HTML tags to get plain text
