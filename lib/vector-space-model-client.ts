@@ -104,8 +104,8 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
   }
 
   return readFileAsText(file)
-  else if (file.type === "application/xml" || file.type === "text/xml") {
-    return new Promise((resolve, reject) => {
+}
+
       const reader = new FileReader()
       reader.onload = (e) => {
         const xml = e.target?.result as string
