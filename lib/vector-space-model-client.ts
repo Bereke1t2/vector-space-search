@@ -97,11 +97,10 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
     } catch {
       throw new Error("Invalid JSON file")
     }
-    })
   }
 
-  // For HTML files
-  else if (file.type === "text/html") {
+  if (mimeType === "text/html" || mimeType === "application/xml" || mimeType === "text/xml") {
+    return stripMarkup(await readFileAsText(file))
     return new Promise((resolve, reject) => {
       const reader = new FileReader()
       reader.onload = (e) => {
