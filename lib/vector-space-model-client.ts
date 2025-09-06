@@ -106,8 +106,8 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
   return readFileAsText(file)
 }
 
-      const reader = new FileReader()
-      reader.onload = (e) => {
+// Process documents and build the vector space model
+export const processDocumentsClient = async (documents: Record<string, DocumentInput>): Promise<ModelData> => {
         const xml = e.target?.result as string
         // Strip XML tags to get plain text
         const text = xml
