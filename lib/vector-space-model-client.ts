@@ -119,8 +119,10 @@ export const searchDocumentsClient = (query: string, options: SearchOptions = {}
   if (!modelData) {
     throw new Error("No documents have been processed. Please process documents first.")
   }
+  return rankDocuments(modelData, query, options)
+}
 
-  // Default fallback for other file types
+// Suggest close terms from the current index vocabulary
   else {
     return new Promise((resolve, reject) => {
       const reader = new FileReader()
