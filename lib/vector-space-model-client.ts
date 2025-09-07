@@ -129,7 +129,8 @@ export const getQuerySuggestions = (query: string, maxSuggestions = 5): string[]
 }
 
 // Summarize corpus statistics for the active model
-    })
+export const getCorpusSummary = (topLimit = 30): CorpusStats | null => {
+  if (!modelData) return null
   }
 }
 
