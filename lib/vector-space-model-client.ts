@@ -123,8 +123,8 @@ export const searchDocumentsClient = (query: string, options: SearchOptions = {}
 }
 
 // Suggest close terms from the current index vocabulary
-  else {
-    return new Promise((resolve, reject) => {
+export const getQuerySuggestions = (query: string, maxSuggestions = 5): string[] => {
+  if (!modelData) return []
       const reader = new FileReader()
       reader.onload = (e) => resolve(e.target?.result as string)
       reader.onerror = reject
