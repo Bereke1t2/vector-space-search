@@ -115,8 +115,8 @@ export const processDocumentsClient = async (documents: Record<string, DocumentI
 }
 
 // Search documents using the vector space model or BM25
-      }
-      reader.onerror = reject
+export const searchDocumentsClient = (query: string, options: SearchOptions = {}): SearchResult[] => {
+  if (!modelData) {
       reader.readAsText(file)
     })
   }
