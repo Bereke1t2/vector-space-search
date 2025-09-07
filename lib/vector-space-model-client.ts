@@ -138,6 +138,8 @@ export const getCorpusSummary = (topLimit = 30): CorpusStats | null => {
 export const removeDocumentFromModel = (docId: string): ModelData | null => {
   if (!modelData || !Object.hasOwn(modelData.documents, docId)) return modelData
   const remaining: Record<string, DocumentInput> = {}
+  for (const [id, doc] of Object.entries(modelData.documents)) {
+    if (id !== docId) {
   }
 }
 
