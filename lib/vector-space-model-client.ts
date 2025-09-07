@@ -113,8 +113,8 @@ export const processDocumentsClient = async (documents: Record<string, DocumentI
   persistModel(model)
   return model
 }
-          .trim()
-        resolve(text)
+
+// Search documents using the vector space model or BM25
       }
       reader.onerror = reject
       reader.readAsText(file)
