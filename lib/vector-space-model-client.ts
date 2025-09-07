@@ -140,6 +140,8 @@ export const removeDocumentFromModel = (docId: string): ModelData | null => {
   const remaining: Record<string, DocumentInput> = {}
   for (const [id, doc] of Object.entries(modelData.documents)) {
     if (id !== docId) {
+      remaining[id] = { name: doc.name, content: doc.content, type: doc.type }
+    }
   }
 }
 
