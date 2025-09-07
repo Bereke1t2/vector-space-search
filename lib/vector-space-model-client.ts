@@ -108,9 +108,9 @@ export const extractTextFromFile = async (file: File): Promise<string> => {
 
 // Process documents and build the vector space model
 export const processDocumentsClient = async (documents: Record<string, DocumentInput>): Promise<ModelData> => {
-        const xml = e.target?.result as string
-        // Strip XML tags to get plain text
-        const text = xml
+  const model = buildModel(documents)
+  modelData = model
+  persistModel(model)
           .replace(/<[^>]*>/g, " ")
           .replace(/\s+/g, " ")
           .trim()
