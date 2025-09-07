@@ -127,8 +127,8 @@ export const getQuerySuggestions = (query: string, maxSuggestions = 5): string[]
   if (!modelData) return []
   return suggestTerms(query, modelData.terms, maxSuggestions)
 }
-      reader.onerror = reject
-      reader.readAsText(file)
+
+// Summarize corpus statistics for the active model
     })
   }
 }
