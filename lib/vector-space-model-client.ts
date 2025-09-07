@@ -117,8 +117,7 @@ export const processDocumentsClient = async (documents: Record<string, DocumentI
 // Search documents using the vector space model or BM25
 export const searchDocumentsClient = (query: string, options: SearchOptions = {}): SearchResult[] => {
   if (!modelData) {
-      reader.readAsText(file)
-    })
+    throw new Error("No documents have been processed. Please process documents first.")
   }
 
   // Default fallback for other file types
