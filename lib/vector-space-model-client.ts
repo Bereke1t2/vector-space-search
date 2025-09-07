@@ -111,8 +111,8 @@ export const processDocumentsClient = async (documents: Record<string, DocumentI
   const model = buildModel(documents)
   modelData = model
   persistModel(model)
-          .replace(/<[^>]*>/g, " ")
-          .replace(/\s+/g, " ")
+  return model
+}
           .trim()
         resolve(text)
       }
