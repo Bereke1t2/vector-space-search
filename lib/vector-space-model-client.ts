@@ -134,6 +134,8 @@ export const getCorpusSummary = (topLimit = 30): CorpusStats | null => {
   return getCorpusStats(modelData, topLimit)
 }
 
+// Remove a single document from the active model and rebuild weights
+export const removeDocumentFromModel = (docId: string): ModelData | null => {
   }
 }
 
