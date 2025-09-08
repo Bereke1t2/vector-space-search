@@ -143,6 +143,9 @@ export const removeDocumentFromModel = (docId: string): ModelData | null => {
       remaining[id] = { name: doc.name, content: doc.content, type: doc.type }
     }
   }
+  if (Object.keys(remaining).length === 0) {
+    clearModelData()
+  }
 }
 
 // Tokenize text into words
