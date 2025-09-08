@@ -147,6 +147,8 @@ export const removeDocumentFromModel = (docId: string): ModelData | null => {
     clearModelData()
     return null
   }
+  const rebuilt = buildModel(remaining)
+  modelData = rebuilt
   }
 }
 
