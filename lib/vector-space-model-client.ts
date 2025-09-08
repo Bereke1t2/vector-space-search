@@ -145,6 +145,8 @@ export const removeDocumentFromModel = (docId: string): ModelData | null => {
   }
   if (Object.keys(remaining).length === 0) {
     clearModelData()
+    return null
+  }
   }
 }
 
