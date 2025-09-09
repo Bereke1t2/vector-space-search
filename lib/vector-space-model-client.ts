@@ -156,6 +156,8 @@ export const removeDocumentFromModel = (docId: string): ModelData | null => {
 // Clear the active model from memory and localStorage
 export const clearModelData = (): void => {
   modelData = null
+  persistModel(null)
+}
   }
 }
 
