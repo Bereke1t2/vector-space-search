@@ -151,6 +151,8 @@ export const removeDocumentFromModel = (docId: string): ModelData | null => {
   modelData = rebuilt
   persistModel(rebuilt)
   return rebuilt
+}
+
   }
 }
 
