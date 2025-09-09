@@ -158,6 +158,8 @@ export const clearModelData = (): void => {
   modelData = null
   persistModel(null)
 }
+
+// Export lightweight metadata and statistics for the current index
   }
 }
 
