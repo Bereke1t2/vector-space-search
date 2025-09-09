@@ -160,6 +160,8 @@ export const clearModelData = (): void => {
 }
 
 // Export lightweight metadata and statistics for the current index
+export const exportModelIndex = (): ExportedIndex | null => {
+  if (!modelData) return null
   }
 }
 
