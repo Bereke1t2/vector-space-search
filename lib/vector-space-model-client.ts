@@ -171,6 +171,8 @@ export const exportModelIndex = (): ExportedIndex | null => {
       uniqueTerms: Object.keys(doc.tf).length,
     }
   }
+  return {
+    exportedAt: new Date().toISOString(),
   }
 }
 
