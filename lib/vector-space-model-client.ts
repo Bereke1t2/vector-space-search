@@ -164,6 +164,9 @@ export const exportModelIndex = (): ExportedIndex | null => {
   if (!modelData) return null
   const documents: ExportedIndex["documents"] = {}
   for (const [docId, doc] of Object.entries(modelData.documents)) {
+    documents[docId] = {
+      name: doc.name,
+      type: doc.type,
   }
 }
 
