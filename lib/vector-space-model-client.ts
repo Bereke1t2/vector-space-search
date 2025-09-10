@@ -185,8 +185,8 @@ if (isBrowser()) {
     const storedData = localStorage.getItem(STORAGE_KEY)
     if (storedData) {
       const parsed = JSON.parse(storedData) as ModelData
-    .filter((word) => word.length > 0)
-}
+      if (parsed && typeof parsed === "object" && parsed.documents && parsed.idf) {
+        modelData = parsed
 
 // Simple stemming function (Porter stemming algorithm simplified)
 const stem = (word: string): string => {
