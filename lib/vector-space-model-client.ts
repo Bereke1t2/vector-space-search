@@ -173,6 +173,8 @@ export const exportModelIndex = (): ExportedIndex | null => {
   }
   return {
     exportedAt: new Date().toISOString(),
+    version: modelData.version ?? MODEL_VERSION,
+    stats: getCorpusStats(modelData),
   }
 }
 
