@@ -175,11 +175,12 @@ export const exportModelIndex = (): ExportedIndex | null => {
     exportedAt: new Date().toISOString(),
     version: modelData.version ?? MODEL_VERSION,
     stats: getCorpusStats(modelData),
+    documents,
   }
 }
 
-// Tokenize text into words
-const tokenize = (text: string): string[] => {
+// Try to load model data from localStorage on initialization (browser only)
+if (isBrowser()) {
   return text
     .toLowerCase()
     .replace(/[^\w\s]/g, " ") // Replace punctuation with spaces
