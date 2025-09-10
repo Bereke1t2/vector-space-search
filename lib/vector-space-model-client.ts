@@ -162,6 +162,8 @@ export const clearModelData = (): void => {
 // Export lightweight metadata and statistics for the current index
 export const exportModelIndex = (): ExportedIndex | null => {
   if (!modelData) return null
+  const documents: ExportedIndex["documents"] = {}
+  for (const [docId, doc] of Object.entries(modelData.documents)) {
   }
 }
 
