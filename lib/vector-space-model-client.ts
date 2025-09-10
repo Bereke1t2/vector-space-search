@@ -181,8 +181,8 @@ export const exportModelIndex = (): ExportedIndex | null => {
 
 // Try to load model data from localStorage on initialization (browser only)
 if (isBrowser()) {
-  return text
-    .toLowerCase()
+  try {
+    const storedData = localStorage.getItem(STORAGE_KEY)
     .replace(/[^\w\s]/g, " ") // Replace punctuation with spaces
     .split(/\s+/) // Split by whitespace
     .filter((word) => word.length > 0)
