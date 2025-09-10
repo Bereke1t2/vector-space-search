@@ -183,8 +183,8 @@ export const exportModelIndex = (): ExportedIndex | null => {
 if (isBrowser()) {
   try {
     const storedData = localStorage.getItem(STORAGE_KEY)
-    .replace(/[^\w\s]/g, " ") // Replace punctuation with spaces
-    .split(/\s+/) // Split by whitespace
+    if (storedData) {
+      const parsed = JSON.parse(storedData) as ModelData
     .filter((word) => word.length > 0)
 }
 
