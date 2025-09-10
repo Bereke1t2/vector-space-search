@@ -167,6 +167,8 @@ export const exportModelIndex = (): ExportedIndex | null => {
     documents[docId] = {
       name: doc.name,
       type: doc.type,
+      tokenCount: doc.tokenCount ?? Object.values(doc.tf).reduce((a, b) => a + b, 0),
+      uniqueTerms: Object.keys(doc.tf).length,
   }
 }
 
