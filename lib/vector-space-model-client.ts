@@ -187,8 +187,6 @@ if (isBrowser()) {
       const parsed = JSON.parse(storedData) as ModelData
       if (parsed && typeof parsed === "object" && parsed.documents && parsed.idf) {
         modelData = parsed
-  return tokens.filter((token) => !STOPWORDS.has(token) && token.length > 1).map((token) => stem(token))
-}
 
 // Calculate term frequency for a document
 const calculateTF = (tokens: string[]): Record<string, number> => {
