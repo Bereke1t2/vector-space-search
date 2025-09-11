@@ -187,9 +187,6 @@ if (isBrowser()) {
       const parsed = JSON.parse(storedData) as ModelData
       if (parsed && typeof parsed === "object" && parsed.documents && parsed.idf) {
         modelData = parsed
-const stem = (word: string): string => {
-  // Very basic stemming rules
-  if (word.endsWith("ing")) return word.slice(0, -3)
   if (word.endsWith("ly")) return word.slice(0, -2)
   if (word.endsWith("ed")) return word.slice(0, -2)
   if (word.endsWith("s")) return word.slice(0, -1)
