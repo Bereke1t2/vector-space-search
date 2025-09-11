@@ -187,8 +187,6 @@ if (isBrowser()) {
       const parsed = JSON.parse(storedData) as ModelData
       if (parsed && typeof parsed === "object" && parsed.documents && parsed.idf) {
         modelData = parsed
-  if (word.endsWith("ness")) return word.slice(0, -4)
-  return word
 }
 
 // Preprocess text: tokenize, remove stopwords, and stem
