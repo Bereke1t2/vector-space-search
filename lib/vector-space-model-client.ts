@@ -187,8 +187,6 @@ if (isBrowser()) {
       const parsed = JSON.parse(storedData) as ModelData
       if (parsed && typeof parsed === "object" && parsed.documents && parsed.idf) {
         modelData = parsed
-}
-
 // Preprocess text: tokenize, remove stopwords, and stem
 const preprocessText = (text: string): string[] => {
   const tokens = tokenize(text)
