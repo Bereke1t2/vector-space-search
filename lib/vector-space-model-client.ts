@@ -187,8 +187,6 @@ if (isBrowser()) {
       const parsed = JSON.parse(storedData) as ModelData
       if (parsed && typeof parsed === "object" && parsed.documents && parsed.idf) {
         modelData = parsed
-const calculateTF = (tokens: string[]): Record<string, number> => {
-  const tf: Record<string, number> = {}
 
   // Count occurrences of each term
   tokens.forEach((token) => {
