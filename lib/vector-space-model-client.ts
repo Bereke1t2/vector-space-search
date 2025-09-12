@@ -187,8 +187,6 @@ if (isBrowser()) {
       const parsed = JSON.parse(storedData) as ModelData
       if (parsed && typeof parsed === "object" && parsed.documents && parsed.idf) {
         modelData = parsed
-
-  // Count occurrences of each term
   tokens.forEach((token) => {
     tf[token] = (tf[token] || 0) + 1
   })
