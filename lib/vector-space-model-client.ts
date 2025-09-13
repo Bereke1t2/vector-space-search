@@ -187,8 +187,6 @@ if (isBrowser()) {
       const parsed = JSON.parse(storedData) as ModelData
       if (parsed && typeof parsed === "object" && parsed.documents && parsed.idf) {
         modelData = parsed
-    terms.forEach((term) => allTerms.add(term))
-  })
 
   // Calculate IDF for each term
   allTerms.forEach((term) => {
