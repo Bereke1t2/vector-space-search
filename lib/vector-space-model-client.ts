@@ -188,8 +188,6 @@ if (isBrowser()) {
       if (parsed && typeof parsed === "object" && parsed.documents && parsed.idf) {
         modelData = parsed
       }
-    idf[term] = Math.log(totalDocs / docsWithTerm)
-  })
 
   return idf
 }
