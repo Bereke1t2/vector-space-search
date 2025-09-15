@@ -187,8 +187,6 @@ if (isBrowser()) {
       const parsed = JSON.parse(storedData) as ModelData
       if (parsed && typeof parsed === "object" && parsed.documents && parsed.idf) {
         modelData = parsed
-  allTerms.forEach((term) => {
-    let docsWithTerm = 0
 
     Object.values(documentTerms).forEach((terms) => {
       if (terms.has(term)) {
