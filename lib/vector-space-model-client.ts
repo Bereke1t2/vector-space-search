@@ -188,9 +188,6 @@ if (isBrowser()) {
       if (parsed && typeof parsed === "object" && parsed.documents && parsed.idf) {
         modelData = parsed
       }
-    })
-
-    // IDF formula: log(totalDocs / docsWithTerm)
     idf[term] = Math.log(totalDocs / docsWithTerm)
   })
 
