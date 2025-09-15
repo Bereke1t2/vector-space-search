@@ -188,8 +188,6 @@ if (isBrowser()) {
       if (parsed && typeof parsed === "object" && parsed.documents && parsed.idf) {
         modelData = parsed
       }
-}
-
 // Calculate TF-IDF weights
 const calculateTFIDF = (tf: Record<string, number>, idf: Record<string, number>): Record<string, number> => {
   const tfidf: Record<string, number> = {}
