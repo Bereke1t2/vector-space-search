@@ -189,9 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-const calculateMagnitude = (vector: Record<string, number>): number => {
-  return Math.sqrt(Object.values(vector).reduce((sum, value) => sum + value * value, 0))
-}
 
 // Process documents and build the vector space model
 export const processDocumentsClient = async (
