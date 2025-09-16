@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-): Promise<void> => {
-  // Initialize model data
   const model: ModelData = {
     documents: {},
     idf: {},
