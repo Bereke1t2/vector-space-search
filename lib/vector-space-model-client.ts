@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-export const processDocumentsClient = async (
-  documents: Record<string, { name: string; content: string; type: string }>,
 ): Promise<void> => {
   // Initialize model data
   const model: ModelData = {
