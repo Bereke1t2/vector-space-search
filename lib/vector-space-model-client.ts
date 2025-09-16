@@ -188,9 +188,6 @@ if (isBrowser()) {
       if (parsed && typeof parsed === "object" && parsed.documents && parsed.idf) {
         modelData = parsed
       }
-  const tfidf: Record<string, number> = {}
-
-  Object.keys(tf).forEach((term) => {
     if (idf[term] !== undefined) {
       tfidf[term] = tf[term] * idf[term]
     }
