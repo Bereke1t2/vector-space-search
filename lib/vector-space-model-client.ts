@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-
-// Calculate vector magnitude (for cosine similarity)
 const calculateMagnitude = (vector: Record<string, number>): number => {
   return Math.sqrt(Object.values(vector).reduce((sum, value) => sum + value * value, 0))
 }
