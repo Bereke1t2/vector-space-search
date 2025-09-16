@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-  return tfidf
-}
 
 // Calculate vector magnitude (for cosine similarity)
 const calculateMagnitude = (vector: Record<string, number>): number => {
