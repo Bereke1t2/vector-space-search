@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-  const model: ModelData = {
-    documents: {},
     idf: {},
     terms: [],
   }
