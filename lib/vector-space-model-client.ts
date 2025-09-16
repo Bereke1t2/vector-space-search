@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-
-// Process documents and build the vector space model
 export const processDocumentsClient = async (
   documents: Record<string, { name: string; content: string; type: string }>,
 ): Promise<void> => {
