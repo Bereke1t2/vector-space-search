@@ -188,8 +188,6 @@ if (isBrowser()) {
       if (parsed && typeof parsed === "object" && parsed.documents && parsed.idf) {
         modelData = parsed
       }
-    if (idf[term] !== undefined) {
-      tfidf[term] = tf[term] * idf[term]
     }
   })
 
