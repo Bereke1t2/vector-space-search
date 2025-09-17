@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-    const tf = calculateTF(tokens)
-    const uniqueTerms = new Set(tokens)
 
     documentTerms[docId] = uniqueTerms
 
