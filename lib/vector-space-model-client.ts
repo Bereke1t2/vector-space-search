@@ -189,9 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-
-    documentTerms[docId] = uniqueTerms
-
     model.documents[docId] = {
       name: doc.name,
       content: doc.content,
