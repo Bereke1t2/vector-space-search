@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-
-  // Step 1: Preprocess documents and calculate term frequencies
   const documentTerms: Record<string, Set<string>> = {}
 
   Object.entries(documents).forEach(([docId, doc]) => {
