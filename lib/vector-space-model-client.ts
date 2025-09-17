@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-  const documentTerms: Record<string, Set<string>> = {}
-
   Object.entries(documents).forEach(([docId, doc]) => {
     const tokens = preprocessText(doc.content)
     const tf = calculateTF(tokens)
