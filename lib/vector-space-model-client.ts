@@ -189,9 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-    idf: {},
-    terms: [],
-  }
 
   // Step 1: Preprocess documents and calculate term frequencies
   const documentTerms: Record<string, Set<string>> = {}
