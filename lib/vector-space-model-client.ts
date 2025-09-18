@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-  // Step 2: Calculate IDF
-  model.idf = calculateIDF(documentTerms, Object.keys(documents).length)
   model.terms = Object.keys(model.idf)
 
   // Step 3: Calculate TF-IDF weights and document vectors
