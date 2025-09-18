@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-    model.documents[docId] = {
-      name: doc.name,
       content: doc.content,
       type: doc.type,
       tf,
