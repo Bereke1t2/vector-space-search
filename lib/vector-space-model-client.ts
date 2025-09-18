@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-      tf,
-      tfidf: {}, // Will be calculated later
       vector: {}, // Will be calculated later
       magnitude: 0, // Will be calculated later
     }
