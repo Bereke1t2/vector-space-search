@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-  model.terms = Object.keys(model.idf)
-
   // Step 3: Calculate TF-IDF weights and document vectors
   Object.entries(model.documents).forEach(([docId, doc]) => {
     doc.tfidf = calculateTFIDF(doc.tf, model.idf)
