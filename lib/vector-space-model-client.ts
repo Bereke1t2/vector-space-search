@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-      content: doc.content,
-      type: doc.type,
       tf,
       tfidf: {}, // Will be calculated later
       vector: {}, // Will be calculated later
