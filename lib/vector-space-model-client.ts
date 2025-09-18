@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-  // Step 3: Calculate TF-IDF weights and document vectors
-  Object.entries(model.documents).forEach(([docId, doc]) => {
     doc.tfidf = calculateTFIDF(doc.tf, model.idf)
     doc.vector = { ...doc.tfidf } // Vector is the same as TF-IDF weights
     doc.magnitude = calculateMagnitude(doc.vector)
