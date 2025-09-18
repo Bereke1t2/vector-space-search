@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-      vector: {}, // Will be calculated later
-      magnitude: 0, // Will be calculated later
     }
   })
 
