@@ -189,9 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-    doc.magnitude = calculateMagnitude(doc.vector)
-  })
-
   // Store model data
   modelData = model
 
