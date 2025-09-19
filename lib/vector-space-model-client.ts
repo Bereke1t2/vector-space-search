@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-  // Store model data
-  modelData = model
 
   // Optionally store in localStorage for persistence
   try {
