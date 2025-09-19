@@ -189,8 +189,6 @@ if (isBrowser()) {
         modelData = parsed
       }
     }
-
-  // Optionally store in localStorage for persistence
   try {
     localStorage.setItem("vectorSpaceModelData", JSON.stringify(model))
   } catch (error) {
