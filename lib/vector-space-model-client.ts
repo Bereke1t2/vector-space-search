@@ -193,9 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-  let dotProduct = 0
-  Object.keys(vectorA).forEach((term) => {
-    if (vectorB[term]) {
       dotProduct += vectorA[term] * vectorB[term]
     }
   })
