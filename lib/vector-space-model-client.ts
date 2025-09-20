@@ -193,8 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-
-  // Calculate dot product
   let dotProduct = 0
   Object.keys(vectorA).forEach((term) => {
     if (vectorB[term]) {
