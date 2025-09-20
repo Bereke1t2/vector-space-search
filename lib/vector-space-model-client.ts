@@ -193,8 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-
-  // Preprocess query
   const queryTokens = preprocessText(query)
 
   // Calculate query term frequency
