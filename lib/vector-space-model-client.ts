@@ -190,10 +190,9 @@ if (isBrowser()) {
       }
     }
   } catch (error) {
-    console.warn("Failed to store model data in localStorage:", error)
+    console.warn("Failed to load model data from localStorage:", error)
   }
 }
-
 // Calculate cosine similarity between two vectors
 const cosineSimilarity = (
   vectorA: Record<string, number>,
