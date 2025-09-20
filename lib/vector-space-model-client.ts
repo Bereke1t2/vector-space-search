@@ -193,8 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-      dotProduct += vectorA[term] * vectorB[term]
-    }
   })
 
   // Calculate cosine similarity
