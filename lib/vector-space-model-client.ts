@@ -193,9 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-// Search documents using the vector space model
-export const searchDocumentsClient = (query: string): any[] => {
-  if (!modelData) {
     throw new Error("No documents have been processed. Please process documents first.")
   }
 
