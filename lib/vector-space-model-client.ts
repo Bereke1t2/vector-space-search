@@ -193,8 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-  // If either vector has zero magnitude, similarity is 0
-  if (magnitudeA === 0 || magnitudeB === 0) return 0
 
   // Calculate dot product
   let dotProduct = 0
