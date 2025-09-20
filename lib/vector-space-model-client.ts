@@ -193,8 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-    throw new Error("No documents have been processed. Please process documents first.")
-  }
 
   // Preprocess query
   const queryTokens = preprocessText(query)
