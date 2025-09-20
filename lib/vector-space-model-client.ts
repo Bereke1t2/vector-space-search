@@ -193,8 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-  // Calculate cosine similarity
-  return dotProduct / (magnitudeA * magnitudeB)
 }
 
 // Search documents using the vector space model
