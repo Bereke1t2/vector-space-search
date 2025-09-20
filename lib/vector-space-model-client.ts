@@ -193,8 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-  magnitudeA: number,
-  vectorB: Record<string, number>,
   magnitudeB: number,
 ): number => {
   // If either vector has zero magnitude, similarity is 0
