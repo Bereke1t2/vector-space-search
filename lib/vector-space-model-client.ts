@@ -193,9 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-// Calculate cosine similarity between two vectors
-const cosineSimilarity = (
-  vectorA: Record<string, number>,
   magnitudeA: number,
   vectorB: Record<string, number>,
   magnitudeB: number,
