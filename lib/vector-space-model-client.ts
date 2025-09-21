@@ -193,8 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-  // Calculate similarity between query and each document
-  const results = Object.entries(modelData.documents).map(([docId, doc]) => {
     const similarity = cosineSimilarity(queryTFIDF, queryMagnitude, doc.vector, doc.magnitude)
 
     // Find matching terms between query and document
