@@ -193,8 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-
-  // Calculate query vector magnitude
   const queryMagnitude = calculateMagnitude(queryTFIDF)
 
   // Calculate similarity between query and each document
