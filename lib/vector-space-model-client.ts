@@ -194,9 +194,6 @@ if (isBrowser()) {
   }
 }
 
-  // Calculate query TF-IDF weights
-  const queryTFIDF = calculateTFIDF(queryTF, modelData.idf)
-
   // Calculate query vector magnitude
   const queryMagnitude = calculateMagnitude(queryTFIDF)
 
