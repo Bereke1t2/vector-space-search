@@ -193,8 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-  // Calculate query term frequency
-  const queryTF = calculateTF(queryTokens)
 
   // Calculate query TF-IDF weights
   const queryTFIDF = calculateTFIDF(queryTF, modelData.idf)
