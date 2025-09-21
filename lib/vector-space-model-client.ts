@@ -193,8 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-    const similarity = cosineSimilarity(queryTFIDF, queryMagnitude, doc.vector, doc.magnitude)
-
     // Find matching terms between query and document
     const matchingTerms = queryTokens.filter((term) => doc.tf[term] > 0)
 
