@@ -193,8 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-        content: doc.content,
-        type: doc.type,
       },
       similarity,
       queryTerms: queryTokens,
