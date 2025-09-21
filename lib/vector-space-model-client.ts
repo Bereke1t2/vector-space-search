@@ -193,9 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-    // Find matching terms between query and document
-    const matchingTerms = queryTokens.filter((term) => doc.tf[term] > 0)
-
     return {
       docId,
       document: {
