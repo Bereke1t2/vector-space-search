@@ -193,8 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-  // Sort results by similarity (descending)
-  return results.filter((result) => result.similarity > 0).sort((a, b) => b.similarity - a.similarity)
 }
 
 // Try to load model data from localStorage on initialization
