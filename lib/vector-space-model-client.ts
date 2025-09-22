@@ -193,7 +193,5 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-  }
-} catch (error) {
   console.warn("Failed to load model data from localStorage:", error)
 }
