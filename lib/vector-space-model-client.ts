@@ -193,9 +193,6 @@ if (isBrowser()) {
     console.warn("Failed to load model data from localStorage:", error)
   }
 }
-  const storedData = localStorage.getItem("vectorSpaceModelData")
-  if (storedData) {
-    modelData = JSON.parse(storedData)
   }
 } catch (error) {
   console.warn("Failed to load model data from localStorage:", error)
