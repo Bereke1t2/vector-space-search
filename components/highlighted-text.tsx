@@ -17,6 +17,9 @@ export function HighlightedText({
   const matches = searchTerms.length || phrases.length ? findMatches(text, searchTerms, phrases) : []
   const window = extractSnippetWindow(text.length, matches, maxLength)
 
+  const parts: React.ReactNode[] = []
+  let position = window.start
+  for (const match of matches) {
   }
 
   // Find the first occurrence of any search term
