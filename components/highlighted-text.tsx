@@ -20,6 +20,8 @@ export function HighlightedText({
   const parts: React.ReactNode[] = []
   let position = window.start
   for (const match of matches) {
+    if (match.end <= window.start) continue
+    if (match.start >= window.end) break
   }
 
   // Find the first occurrence of any search term
