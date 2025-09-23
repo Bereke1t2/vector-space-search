@@ -9,8 +9,8 @@ interface HighlightedTextProps {
 }
 
 export function HighlightedText({
-  // If no search terms or empty text, just return the truncated text
-  if (!searchTerms.length || !text) {
+  text,
+  searchTerms,
     return <span>{text.length > maxLength ? `${text.substring(0, maxLength)}...` : text}</span>
   }
 
