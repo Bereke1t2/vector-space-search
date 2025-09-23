@@ -1,12 +1,14 @@
 import type React from "react"
+import { extractSnippetWindow, findMatches } from "@/lib/search-core"
 
 interface HighlightedTextProps {
   text: string
   searchTerms: string[]
+  phrases?: string[]
   maxLength?: number
 }
 
-export function HighlightedText({ text, searchTerms, maxLength = 300 }: HighlightedTextProps) {
+export function HighlightedText({
   // If no search terms or empty text, just return the truncated text
   if (!searchTerms.length || !text) {
     return <span>{text.length > maxLength ? `${text.substring(0, maxLength)}...` : text}</span>
