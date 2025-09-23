@@ -13,6 +13,8 @@ export function HighlightedText({
   searchTerms,
   phrases = [],
   maxLength = 300,
+}: HighlightedTextProps) {
+  const matches = searchTerms.length || phrases.length ? findMatches(text, searchTerms, phrases) : []
   }
 
   // Find the first occurrence of any search term
