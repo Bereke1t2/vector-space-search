@@ -11,7 +11,8 @@ interface HighlightedTextProps {
 export function HighlightedText({
   text,
   searchTerms,
-    return <span>{text.length > maxLength ? `${text.substring(0, maxLength)}...` : text}</span>
+  phrases = [],
+  maxLength = 300,
   }
 
   // Find the first occurrence of any search term
