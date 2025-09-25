@@ -26,6 +26,8 @@ export function HighlightedText({
     const to = Math.min(match.end, window.end)
     parts.push(text.slice(position, from))
     parts.push(
+      <mark key={`${from}-${to}`} className="bg-yellow-200 dark:bg-yellow-800 text-inherit rounded px-0.5">
+        {text.slice(from, to)}
   }
 
   // Find the first occurrence of any search term
