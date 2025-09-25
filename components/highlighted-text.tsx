@@ -32,8 +32,9 @@ export function HighlightedText({
     )
     position = to
   }
+  parts.push(text.slice(position, window.end))
 
-  // Find the first occurrence of any search term
+  return (
   let firstMatchIndex = -1
   let matchTerm = ""
 
