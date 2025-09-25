@@ -22,6 +22,8 @@ export function HighlightedText({
   for (const match of matches) {
     if (match.end <= window.start) continue
     if (match.start >= window.end) break
+    const from = Math.max(match.start, window.start)
+    const to = Math.min(match.end, window.end)
   }
 
   // Find the first occurrence of any search term
