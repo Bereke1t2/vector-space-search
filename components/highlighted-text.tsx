@@ -35,8 +35,8 @@ export function HighlightedText({
   parts.push(text.slice(position, window.end))
 
   return (
-  let firstMatchIndex = -1
-  let matchTerm = ""
+    <>
+      {window.hasLeadingEllipsis && "..."}
 
   for (const term of searchTerms) {
     const index = text.toLowerCase().indexOf(term.toLowerCase())
