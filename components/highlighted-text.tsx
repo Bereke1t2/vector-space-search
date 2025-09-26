@@ -37,8 +37,8 @@ export function HighlightedText({
   return (
     <>
       {window.hasLeadingEllipsis && "..."}
-
-  for (const term of searchTerms) {
+      {parts}
+      {window.hasTrailingEllipsis && "..."}
     const index = text.toLowerCase().indexOf(term.toLowerCase())
     if (index !== -1 && (firstMatchIndex === -1 || index < firstMatchIndex)) {
       firstMatchIndex = index
