@@ -41,8 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-  if (endIndex - startIndex < maxLength) {
-    if (startIndex === 0) {
       endIndex = Math.min(text.length, maxLength)
     } else if (endIndex === text.length) {
       startIndex = Math.max(0, text.length - maxLength)
