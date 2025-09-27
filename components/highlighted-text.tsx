@@ -41,8 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-      startIndex = Math.max(0, text.length - maxLength)
-    }
   }
 
   // Extract the excerpt
