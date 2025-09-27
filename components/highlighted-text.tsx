@@ -41,9 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-  // Extract the excerpt
-  let excerpt = text.substring(startIndex, endIndex)
-
   // Add ellipsis if needed
   if (startIndex > 0) {
     excerpt = `...${excerpt}`
