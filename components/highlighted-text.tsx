@@ -41,8 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-      firstMatchIndex = index
-      matchTerm = term
     }
   }
 
