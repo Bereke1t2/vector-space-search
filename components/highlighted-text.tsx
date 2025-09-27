@@ -41,9 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-  let endIndex = Math.min(text.length, firstMatchIndex + matchTerm.length + contextSize)
-
-  // Adjust if the excerpt is shorter than maxLength
   if (endIndex - startIndex < maxLength) {
     if (startIndex === 0) {
       endIndex = Math.min(text.length, maxLength)
