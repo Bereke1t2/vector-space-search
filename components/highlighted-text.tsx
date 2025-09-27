@@ -41,8 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-    return <span>{text.length > maxLength ? `${text.substring(0, maxLength)}...` : text}</span>
-  }
 
   // Calculate the start and end indices for the excerpt
   const contextSize = Math.floor(maxLength / 2)
