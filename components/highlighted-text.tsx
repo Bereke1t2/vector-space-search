@@ -41,9 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-    }
-  }
-
   // If no match found, just return the truncated text
   if (firstMatchIndex === -1) {
     return <span>{text.length > maxLength ? `${text.substring(0, maxLength)}...` : text}</span>
