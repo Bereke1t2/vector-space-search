@@ -41,8 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-  const pattern = searchTerms
-    .map((term) => term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")) // Escape special regex characters
     .join("|")
 
   const regex = new RegExp(`(${pattern})`, "gi")
