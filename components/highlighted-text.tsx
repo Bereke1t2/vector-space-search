@@ -41,8 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-    excerpt = `...${excerpt}`
-  }
   if (endIndex < text.length) {
     excerpt = `${excerpt}...`
   }
