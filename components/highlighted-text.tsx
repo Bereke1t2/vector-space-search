@@ -41,8 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-  const regex = new RegExp(`(${pattern})`, "gi")
-
   // Split the excerpt by matches and create highlighted spans
   let match
   while ((match = regex.exec(excerpt)) !== null) {
