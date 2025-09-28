@@ -41,8 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-
-    // Add text before the match
     if (matchStart > lastIndex) {
       parts.push(<span key={`text-${lastIndex}`}>{excerpt.substring(lastIndex, matchStart)}</span>)
     }
