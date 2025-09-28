@@ -41,9 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-  // Highlight all search terms in the excerpt
-  const parts: React.ReactNode[] = []
-  let lastIndex = 0
 
   // Create a regex pattern for all search terms
   const pattern = searchTerms
