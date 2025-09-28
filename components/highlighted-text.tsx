@@ -41,8 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-    const matchStart = match.index
-    const matchEnd = matchStart + match[0].length
 
     // Add text before the match
     if (matchStart > lastIndex) {
