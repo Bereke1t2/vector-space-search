@@ -41,8 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-  if (endIndex < text.length) {
-    excerpt = `${excerpt}...`
   }
 
   // Highlight all search terms in the excerpt
