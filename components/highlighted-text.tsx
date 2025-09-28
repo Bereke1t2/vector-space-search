@@ -41,9 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-    // Add the highlighted match
-    parts.push(
-      <span key={`highlight-${matchStart}`} className="bg-yellow-200 dark:bg-yellow-800 rounded px-0.5">
         {excerpt.substring(matchStart, matchEnd)}
       </span>,
     )
