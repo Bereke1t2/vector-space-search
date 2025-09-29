@@ -41,8 +41,6 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-    lastIndex = matchEnd
-  }
 
   // Add any remaining text
   if (lastIndex < excerpt.length) {
