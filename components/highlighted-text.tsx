@@ -41,6 +41,4 @@ export function HighlightedText({
       {window.hasTrailingEllipsis && "..."}
     </>
   )
-
-  return <>{parts}</>
 }
