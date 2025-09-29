@@ -7,3 +7,5 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { countWords, formatFileTypeLabel } from "@/lib/format"
 
+interface DocumentCardProps {
+  id: string
