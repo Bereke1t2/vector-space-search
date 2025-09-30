@@ -11,3 +11,5 @@ interface DocumentCardProps {
   id: string
   name: string
   content: string
+  type: string
+  icon: React.ReactNode
