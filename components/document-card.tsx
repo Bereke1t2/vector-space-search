@@ -9,3 +9,5 @@ import { countWords, formatFileTypeLabel } from "@/lib/format"
 
 interface DocumentCardProps {
   id: string
+  name: string
+  content: string
