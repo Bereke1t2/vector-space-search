@@ -18,3 +18,5 @@ interface DocumentCardProps {
 
 export function DocumentCard({ id, name, content, type, icon, onRemove }: DocumentCardProps) {
   const words = countWords(content)
+
+  return (
