@@ -20,3 +20,5 @@ export function DocumentCard({ id, name, content, type, icon, onRemove }: Docume
   const words = countWords(content)
 
   return (
+    <motion.div
+      initial={{ opacity: 0, x: -20 }}
