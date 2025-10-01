@@ -24,3 +24,5 @@ export function DocumentCard({ id, name, content, type, icon, onRemove }: Docume
       initial={{ opacity: 0, x: -20 }}
       animate={{ opacity: 1, x: 0 }}
       exit={{ opacity: 0, x: 20 }}
+      transition={{ duration: 0.2 }}
+      className="flex items-center justify-between p-4 border rounded-lg bg-white dark:bg-slate-800 shadow-sm hover:shadow-md transition-shadow"
