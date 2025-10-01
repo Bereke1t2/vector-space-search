@@ -26,3 +26,6 @@ export function DocumentCard({ id, name, content, type, icon, onRemove }: Docume
       exit={{ opacity: 0, x: 20 }}
       transition={{ duration: 0.2 }}
       className="flex items-center justify-between p-4 border rounded-lg bg-white dark:bg-slate-800 shadow-sm hover:shadow-md transition-shadow"
+    >
+      <div className="flex items-center min-w-0">
+        <div className="shrink-0">{icon}</div>
