@@ -15,3 +15,6 @@ interface DocumentCardProps {
   icon: React.ReactNode
   onRemove: (id: string) => void
 }
+
+export function DocumentCard({ id, name, content, type, icon, onRemove }: DocumentCardProps) {
+  const words = countWords(content)
