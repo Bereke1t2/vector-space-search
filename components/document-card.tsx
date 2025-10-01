@@ -13,3 +13,5 @@ interface DocumentCardProps {
   content: string
   type: string
   icon: React.ReactNode
+  onRemove: (id: string) => void
+}
