@@ -31,3 +31,5 @@ export function DocumentCard({ id, name, content, type, icon, onRemove }: Docume
         <div className="shrink-0">{icon}</div>
         <div className="ml-3 min-w-0">
           <p className="font-medium text-slate-800 dark:text-slate-200 truncate">{name}</p>
+          <div className="flex flex-wrap items-center gap-2 mt-1">
+            <Badge variant="outline" className="text-xs">
