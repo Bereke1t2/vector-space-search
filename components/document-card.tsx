@@ -53,3 +53,5 @@ export function DocumentCard({ id, name, content, type, icon, onRemove }: Docume
       >
         <X className="h-5 w-5" />
       </Button>
+    </motion.div>
+  )
