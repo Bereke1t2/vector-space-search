@@ -44,3 +44,5 @@ export function DocumentCard({ id, name, content, type, icon, onRemove }: Docume
           </p>
         </div>
       </div>
+      <Button
+        variant="ghost"
