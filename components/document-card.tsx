@@ -37,3 +37,6 @@ export function DocumentCard({ id, name, content, type, icon, onRemove }: Docume
             </Badge>
             <p className="text-xs text-slate-500 dark:text-slate-400">
               {words.toLocaleString()} words · {content.length.toLocaleString()} chars
+            </p>
+          </div>
+          <p className="text-sm text-slate-500 dark:text-slate-400 mt-1 line-clamp-1">
