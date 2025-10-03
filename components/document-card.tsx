@@ -48,3 +48,6 @@ export function DocumentCard({ id, name, content, type, icon, onRemove }: Docume
         variant="ghost"
         size="icon"
         aria-label={`Remove ${name}`}
+        onClick={() => onRemove(id)}
+        className="shrink-0 text-slate-400 hover:text-red-500 dark:text-slate-500 dark:hover:text-red-400"
+      >
