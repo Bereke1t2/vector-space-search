@@ -55,3 +55,4 @@ export function DocumentCard({ id, name, content, type, icon, onRemove }: Docume
       </Button>
     </motion.div>
   )
+}
