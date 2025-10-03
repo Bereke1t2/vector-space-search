@@ -51,3 +51,5 @@ export function DocumentCard({ id, name, content, type, icon, onRemove }: Docume
         onClick={() => onRemove(id)}
         className="shrink-0 text-slate-400 hover:text-red-500 dark:text-slate-500 dark:hover:text-red-400"
       >
+        <X className="h-5 w-5" />
+      </Button>
