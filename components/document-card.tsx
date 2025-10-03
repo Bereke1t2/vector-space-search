@@ -40,3 +40,5 @@ export function DocumentCard({ id, name, content, type, icon, onRemove }: Docume
             </p>
           </div>
           <p className="text-sm text-slate-500 dark:text-slate-400 mt-1 line-clamp-1">
+            {content.substring(0, 120)}
+          </p>
