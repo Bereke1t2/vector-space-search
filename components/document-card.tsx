@@ -46,3 +46,5 @@ export function DocumentCard({ id, name, content, type, icon, onRemove }: Docume
       </div>
       <Button
         variant="ghost"
+        size="icon"
+        aria-label={`Remove ${name}`}
