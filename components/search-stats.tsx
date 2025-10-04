@@ -12,3 +12,6 @@ interface SearchStatsProps {
   results: SearchResult[]
   elapsedMs: number | null
   onExport: () => void
+}
+
+export function SearchStats({ query, model, results, elapsedMs, onExport }: SearchStatsProps) {
