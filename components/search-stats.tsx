@@ -10,3 +10,5 @@ interface SearchStatsProps {
   query: string
   model: RankingModel
   results: SearchResult[]
+  elapsedMs: number | null
+  onExport: () => void
