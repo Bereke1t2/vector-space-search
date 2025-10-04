@@ -19,3 +19,5 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
   const avgScore = results.length
     ? results.reduce((sum, result) => sum + result.similarity, 0) / results.length
     : 0
+  const queryTerms = results[0]?.queryTerms ?? []
+
