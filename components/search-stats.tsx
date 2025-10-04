@@ -8,3 +8,5 @@ import type { RankingModel, SearchResult } from "@/lib/types"
 
 interface SearchStatsProps {
   query: string
+  model: RankingModel
+  results: SearchResult[]
