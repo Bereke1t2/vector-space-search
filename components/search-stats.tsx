@@ -21,3 +21,5 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
     : 0
   const queryTerms = results[0]?.queryTerms ?? []
 
+  return (
+    <div className="mb-6 space-y-3">
