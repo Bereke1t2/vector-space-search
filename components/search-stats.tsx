@@ -6,3 +6,5 @@ import { Button } from "@/components/ui/button"
 import { formatScore } from "@/lib/format"
 import type { RankingModel, SearchResult } from "@/lib/types"
 
+interface SearchStatsProps {
+  query: string
