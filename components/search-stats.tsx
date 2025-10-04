@@ -15,3 +15,5 @@ interface SearchStatsProps {
 }
 
 export function SearchStats({ query, model, results, elapsedMs, onExport }: SearchStatsProps) {
+  const topScore = results[0]?.similarity ?? 0
+  const avgScore = results.length
