@@ -37,3 +37,5 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
         </div>
         <div className="flex items-center gap-2">
           <Badge className="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200">
+            Query: &ldquo;{query}&rdquo;
+          </Badge>
