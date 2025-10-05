@@ -39,3 +39,5 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
           <Badge className="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200">
             Query: &ldquo;{query}&rdquo;
           </Badge>
+          <Button variant="outline" size="sm" onClick={onExport}>
+            <Download className="mr-1.5 h-3.5 w-3.5" />
