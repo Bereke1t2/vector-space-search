@@ -28,3 +28,5 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
           <h3 className="text-xl font-semibold text-slate-800 dark:text-slate-200">
             Search Results ({results.length})
           </h3>
+          <Badge variant="outline" className="uppercase text-xs">
+            {model === "bm25" ? "BM25" : "TF-IDF Cosine"}
