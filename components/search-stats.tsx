@@ -48,3 +48,5 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
 
       <div className="p-4 bg-blue-50 dark:bg-blue-900/20 rounded-lg flex flex-wrap items-center justify-between gap-4">
         <div>
+          <p className="text-sm text-blue-700 dark:text-blue-300 mb-2">Query terms:</p>
+          <div className="flex flex-wrap gap-2">
