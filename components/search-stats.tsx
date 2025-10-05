@@ -45,3 +45,6 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
           </Button>
         </div>
       </div>
+
+      <div className="p-4 bg-blue-50 dark:bg-blue-900/20 rounded-lg flex flex-wrap items-center justify-between gap-4">
+        <div>
