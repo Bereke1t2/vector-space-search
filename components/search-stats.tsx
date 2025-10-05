@@ -43,3 +43,5 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
             <Download className="mr-1.5 h-3.5 w-3.5" />
             Export JSON
           </Button>
+        </div>
+      </div>
