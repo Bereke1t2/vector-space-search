@@ -26,3 +26,5 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex flex-wrap items-center gap-2">
           <h3 className="text-xl font-semibold text-slate-800 dark:text-slate-200">
+            Search Results ({results.length})
+          </h3>
