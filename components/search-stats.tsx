@@ -52,3 +52,5 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
           <div className="flex flex-wrap gap-2">
             {queryTerms.map((term) => (
               <Badge key={term} variant="outline" className="bg-white dark:bg-slate-800">
+                {term}
+              </Badge>
