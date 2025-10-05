@@ -30,3 +30,5 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
           </h3>
           <Badge variant="outline" className="uppercase text-xs">
             {model === "bm25" ? "BM25" : "TF-IDF Cosine"}
+          </Badge>
+          {elapsedMs !== null && (
