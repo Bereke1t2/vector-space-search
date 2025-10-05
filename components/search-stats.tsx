@@ -23,3 +23,6 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
 
   return (
     <div className="mb-6 space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <h3 className="text-xl font-semibold text-slate-800 dark:text-slate-200">
