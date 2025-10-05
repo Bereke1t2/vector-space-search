@@ -34,3 +34,6 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
           {elapsedMs !== null && (
             <span className="text-xs text-slate-500 dark:text-slate-400">{elapsedMs.toFixed(1)} ms</span>
           )}
+        </div>
+        <div className="flex items-center gap-2">
+          <Badge className="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200">
