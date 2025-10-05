@@ -41,3 +41,5 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
           </Badge>
           <Button variant="outline" size="sm" onClick={onExport}>
             <Download className="mr-1.5 h-3.5 w-3.5" />
+            Export JSON
+          </Button>
