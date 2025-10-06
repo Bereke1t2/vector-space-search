@@ -39,8 +39,10 @@ import {
   FileAudio,
   FileVideo,
   Sparkles,
+  Download,
 } from "lucide-react"
 import {
+  clearModelData,
   processDocumentsClient,
   searchDocumentsClient,
   modelData,
