@@ -45,6 +45,8 @@ import {
   clearModelData,
   exportModelIndex,
   extractTextFromFile,
+  getCorpusSummary,
+  getQuerySuggestions,
   processDocumentsClient,
   searchDocumentsClient,
   modelData,
