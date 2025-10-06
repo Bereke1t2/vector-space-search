@@ -67,3 +67,5 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
             <p className="font-semibold text-slate-800 dark:text-slate-200">{formatScore(avgScore)}</p>
           </div>
         </div>
+      </div>
+    </div>
