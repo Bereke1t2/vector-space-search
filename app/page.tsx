@@ -51,6 +51,8 @@ import {
   processDocumentsClient,
   searchDocumentsClient,
 } from "@/lib/vector-space-model-client"
+import { detectMimeType, formatFileTypeLabel, formatScore, normalizeTextDocName, serializeSearchResults } from "@/lib/format"
+import { SAMPLE_DOCUMENTS } from "@/lib/samples"
 import { motion, AnimatePresence } from "framer-motion"
 import { HighlightedText } from "@/components/highlighted-text"
 
