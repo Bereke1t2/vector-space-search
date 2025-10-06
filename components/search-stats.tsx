@@ -58,3 +58,6 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
           </div>
         </div>
         <div className="flex gap-6 text-sm">
+          <div>
+            <p className="text-slate-500 dark:text-slate-400">Top score</p>
+            <p className="font-semibold text-slate-800 dark:text-slate-200">{formatScore(topScore)}</p>
