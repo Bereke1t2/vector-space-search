@@ -47,10 +47,9 @@ import {
   extractTextFromFile,
   getCorpusSummary,
   getQuerySuggestions,
+  modelData,
   processDocumentsClient,
   searchDocumentsClient,
-  modelData,
-  extractTextFromFile,
 } from "@/lib/vector-space-model-client"
 import { motion, AnimatePresence } from "framer-motion"
 import { HighlightedText } from "@/components/highlighted-text"
