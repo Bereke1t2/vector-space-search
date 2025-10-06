@@ -69,3 +69,5 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
         </div>
       </div>
     </div>
+  )
+}

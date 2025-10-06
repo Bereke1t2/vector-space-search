@@ -15,6 +15,7 @@ import { Progress } from "@/components/ui/progress"
 import { Separator } from "@/components/ui/separator"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import { ThemeToggle } from "@/components/theme-toggle"
+import { DocumentCard } from "@/components/document-card"
 import {
   Upload,
   FileText,
