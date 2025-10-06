@@ -56,3 +56,5 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
               </Badge>
             ))}
           </div>
+        </div>
+        <div className="flex gap-6 text-sm">
