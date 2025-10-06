@@ -54,3 +54,5 @@ export function SearchStats({ query, model, results, elapsedMs, onExport }: Sear
               <Badge key={term} variant="outline" className="bg-white dark:bg-slate-800">
                 {term}
               </Badge>
+            ))}
+          </div>
