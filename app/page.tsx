@@ -43,6 +43,8 @@ import {
 } from "lucide-react"
 import {
   clearModelData,
+  exportModelIndex,
+  extractTextFromFile,
   processDocumentsClient,
   searchDocumentsClient,
   modelData,
