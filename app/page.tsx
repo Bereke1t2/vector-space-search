@@ -53,6 +53,8 @@ import {
 } from "@/lib/vector-space-model-client"
 import { detectMimeType, formatFileTypeLabel, formatScore, normalizeTextDocName, serializeSearchResults } from "@/lib/format"
 import { SAMPLE_DOCUMENTS } from "@/lib/samples"
+import { parseQuery } from "@/lib/search-core"
+import type { CorpusStats, RankingModel, SearchResult } from "@/lib/types"
 import { motion, AnimatePresence } from "framer-motion"
 import { HighlightedText } from "@/components/highlighted-text"
 
