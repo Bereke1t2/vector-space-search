@@ -16,6 +16,7 @@ import { Separator } from "@/components/ui/separator"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { DocumentCard } from "@/components/document-card"
+import { SearchStats } from "@/components/search-stats"
 import {
   Upload,
   FileText,
@@ -37,6 +38,7 @@ import {
   FileArchive,
   FileAudio,
   FileVideo,
+  Sparkles,
 } from "lucide-react"
 import {
   processDocumentsClient,
