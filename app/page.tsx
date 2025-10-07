@@ -61,6 +61,7 @@ import { HighlightedText } from "@/components/highlighted-text"
 // File type icons mapping
 const fileIcons: Record<string, React.ReactNode> = {
   "text/plain": <FileText className="h-6 w-6 text-blue-500" />,
+  "text/markdown": <FileText className="h-6 w-6 text-sky-500" />,
   "application/pdf": <FilePdf className="h-6 w-6 text-red-500" />,
   "application/msword": <FileText className="h-6 w-6 text-blue-700" />,
   "application/vnd.openxmlformats-officedocument.wordprocessingml.document": (
@@ -74,6 +75,7 @@ const fileIcons: Record<string, React.ReactNode> = {
   "text/csv": <FileSpreadsheet className="h-6 w-6 text-green-500" />,
   "text/html": <FileCode className="h-6 w-6 text-orange-500" />,
   "application/xml": <FileCode className="h-6 w-6 text-purple-500" />,
+  "text/xml": <FileCode className="h-6 w-6 text-purple-500" />,
   "application/zip": <FileArchive className="h-6 w-6 text-gray-600" />,
   image: <FileImage className="h-6 w-6 text-pink-500" />,
   audio: <FileAudio className="h-6 w-6 text-indigo-500" />,
