@@ -83,7 +83,6 @@ const fileIcons: Record<string, React.ReactNode> = {
   default: <FileQuestion className="h-6 w-6 text-gray-500" />,
 }
 
-// Get icon for file type
 const getFileIcon = (type: string) => {
   if (type.startsWith("image/")) return fileIcons["image"]
   if (type.startsWith("audio/")) return fileIcons["audio"]
@@ -91,7 +90,6 @@ const getFileIcon = (type: string) => {
   return fileIcons[type] || fileIcons["default"]
 }
 
-// Supported file types
 const SUPPORTED_FILE_TYPES = [
   "text/plain",
   "application/pdf",
