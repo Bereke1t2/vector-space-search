@@ -92,6 +92,7 @@ const getFileIcon = (type: string) => {
 
 const SUPPORTED_FILE_TYPES = [
   "text/plain",
+  "text/markdown",
   "application/pdf",
   "application/msword",
   "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
@@ -99,7 +100,9 @@ const SUPPORTED_FILE_TYPES = [
   "application/json",
   "text/html",
   "application/xml",
+  "text/xml",
 ]
+
 
 export default function Home() {
   const [documents, setDocuments] = useState<{ id: string; name: string; content: string; type: string }[]>([])
