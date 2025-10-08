@@ -103,6 +103,8 @@ const SUPPORTED_FILE_TYPES = [
   "text/xml",
 ]
 
+const triggerJsonDownload = (filename: string, payload: string) => {
+  const blob = new Blob([payload], { type: "application/json;charset=utf-8" })
 
 export default function Home() {
   const [documents, setDocuments] = useState<{ id: string; name: string; content: string; type: string }[]>([])
