@@ -105,6 +105,8 @@ const SUPPORTED_FILE_TYPES = [
 
 const triggerJsonDownload = (filename: string, payload: string) => {
   const blob = new Blob([payload], { type: "application/json;charset=utf-8" })
+  const url = URL.createObjectURL(blob)
+  const link = document.createElement("a")
 
 export default function Home() {
   const [documents, setDocuments] = useState<{ id: string; name: string; content: string; type: string }[]>([])
