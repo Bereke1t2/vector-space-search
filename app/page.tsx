@@ -109,6 +109,8 @@ const triggerJsonDownload = (filename: string, payload: string) => {
   const link = document.createElement("a")
   link.href = url
   link.download = filename
+  link.click()
+  URL.revokeObjectURL(url)
 
 export default function Home() {
   const [documents, setDocuments] = useState<{ id: string; name: string; content: string; type: string }[]>([])
