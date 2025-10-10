@@ -145,6 +145,8 @@ export default function Home() {
       setCorpusStats(getCorpusSummary())
     }
   }, [])
+
+  // Simulate progress for better UX while indexing
     if (isProcessing) {
       interval = setInterval(() => {
         setProcessingProgress((prev) => {
