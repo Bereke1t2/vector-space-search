@@ -141,6 +141,8 @@ export default function Home() {
   // Hydrate client state if a saved index was loaded from localStorage
   useEffect(() => {
     if (modelData && Object.keys(modelData.documents).length > 0) {
+      setHasIndex(true)
+      setCorpusStats(getCorpusSummary())
     if (isProcessing) {
       interval = setInterval(() => {
         setProcessingProgress((prev) => {
