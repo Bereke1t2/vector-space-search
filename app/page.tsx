@@ -127,6 +127,7 @@ export default function Home() {
   const [snippetLength, setSnippetLength] = useState(300)
   const [maxResults, setMaxResults] = useState(10)
   const [minScore, setMinScore] = useState(0)
+  const [searchElapsedMs, setSearchElapsedMs] = useState<number | null>(null)
   const [uploadMethod, setUploadMethod] = useState<"file" | "text">("file")
   const [textInput, setTextInput] = useState("")
   const [textDocName, setTextDocName] = useState("")
@@ -137,9 +138,9 @@ export default function Home() {
   const [processingFile, setProcessingFile] = useState<string | null>(null)
   const fileInputRef = useRef<HTMLInputElement>(null)
 
-  // Simulate progress for better UX
+  // Hydrate client state if a saved index was loaded from localStorage
   useEffect(() => {
-    let interval: NodeJS.Timeout
+    if (modelData && Object.keys(modelData.documents).length > 0) {
     if (isProcessing) {
       interval = setInterval(() => {
         setProcessingProgress((prev) => {
