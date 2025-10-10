@@ -111,9 +111,12 @@ const triggerJsonDownload = (filename: string, payload: string) => {
   link.download = filename
   link.click()
   URL.revokeObjectURL(url)
+}
 
 export default function Home() {
   const [documents, setDocuments] = useState<{ id: string; name: string; content: string; type: string }[]>([])
+  const [hasIndex, setHasIndex] = useState(false)
+  const [corpusStats, setCorpusStats] = useState<CorpusStats | null>(null)
   const [activeTab, setActiveTab] = useState("upload")
   const [searchQuery, setSearchQuery] = useState("")
   const [searchResults, setSearchResults] = useState<any[]>([])
