@@ -125,6 +125,8 @@ export default function Home() {
   const [suggestions, setSuggestions] = useState<string[]>([])
   const [rankingModel, setRankingModel] = useState<RankingModel>("tfidf")
   const [snippetLength, setSnippetLength] = useState(300)
+  const [maxResults, setMaxResults] = useState(10)
+  const [minScore, setMinScore] = useState(0)
   const [uploadMethod, setUploadMethod] = useState<"file" | "text">("file")
   const [textInput, setTextInput] = useState("")
   const [textDocName, setTextDocName] = useState("")
