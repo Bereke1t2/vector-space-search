@@ -123,6 +123,8 @@ export default function Home() {
   const [submittedPhrases, setSubmittedPhrases] = useState<string[]>([])
   const [searchResults, setSearchResults] = useState<SearchResult[]>([])
   const [suggestions, setSuggestions] = useState<string[]>([])
+  const [rankingModel, setRankingModel] = useState<RankingModel>("tfidf")
+  const [snippetLength, setSnippetLength] = useState(300)
   const [uploadMethod, setUploadMethod] = useState<"file" | "text">("file")
   const [textInput, setTextInput] = useState("")
   const [textDocName, setTextDocName] = useState("")
