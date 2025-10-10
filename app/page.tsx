@@ -143,6 +143,8 @@ export default function Home() {
     if (modelData && Object.keys(modelData.documents).length > 0) {
       setHasIndex(true)
       setCorpusStats(getCorpusSummary())
+    }
+  }, [])
     if (isProcessing) {
       interval = setInterval(() => {
         setProcessingProgress((prev) => {
