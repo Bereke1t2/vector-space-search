@@ -121,6 +121,8 @@ export default function Home() {
   const [searchQuery, setSearchQuery] = useState("")
   const [submittedQuery, setSubmittedQuery] = useState("")
   const [submittedPhrases, setSubmittedPhrases] = useState<string[]>([])
+  const [searchResults, setSearchResults] = useState<SearchResult[]>([])
+  const [suggestions, setSuggestions] = useState<string[]>([])
   const [uploadMethod, setUploadMethod] = useState<"file" | "text">("file")
   const [textInput, setTextInput] = useState("")
   const [textDocName, setTextDocName] = useState("")
