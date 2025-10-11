@@ -183,12 +183,12 @@ export default function Home() {
         const content = await extractTextFromFile(file)
 
         if (!content || content.trim() === "") {
-          setError(`Could not extract text from "${file.name}". The file may be empty or corrupted.`)
+          errors.push(`Could not extract text from "${file.name}". The file may be empty or corrupted.`)
           return
         }
 
         const id = `doc-${Date.now()}-${Math.random().toString(36).substring(2, 9)}`
-        newDocuments.push({ id, name: file.name, content, type: file.type })
+        added.push({ id, name: file.name, content, type: mimeType })
       } catch (err) {
         setError(`Error processing file "${file.name}": ${err instanceof Error ? err.message : String(err)}`)
       } finally {
