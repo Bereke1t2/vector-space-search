@@ -168,10 +168,10 @@ export default function Home() {
     const added: { id: string; name: string; content: string; type: string }[] = []
     const errors: string[] = []
 
-    const newDocuments = [...documents]
     const filePromises = Array.from(files).map(async (file) => {
       try {
         setProcessingFile(file.name)
+        const mimeType = detectMimeType(file.name, file.type)
 
         // Check if file type is supported
         const isSupported = SUPPORTED_FILE_TYPES.some(
