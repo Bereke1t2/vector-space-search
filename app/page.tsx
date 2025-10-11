@@ -164,8 +164,8 @@ export default function Home() {
     }
   }, [isProcessing])
 
-  // Handle file upload
-  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+  const processFiles = useCallback(async (files: FileList) => {
+    const added: { id: string; name: string; content: string; type: string }[] = []
     setError(null)
     if (e.target.files && e.target.files.length > 0) {
       processFiles(e.target.files)
