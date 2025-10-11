@@ -190,14 +190,14 @@ export default function Home() {
         const id = `doc-${Date.now()}-${Math.random().toString(36).substring(2, 9)}`
         added.push({ id, name: file.name, content, type: mimeType })
       } catch (err) {
-        setError(`Error processing file "${file.name}": ${err instanceof Error ? err.message : String(err)}`)
+        errors.push(`Error processing file "${file.name}": ${err instanceof Error ? err.message : String(err)}`)
       } finally {
         setProcessingFile(null)
       }
     })
 
     await Promise.all(filePromises)
-    setDocuments(newDocuments)
+    if (added.length > 0) {
   }
 
   // Handle drag events
