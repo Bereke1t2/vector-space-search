@@ -176,8 +176,6 @@ export default function Home() {
         if (!SUPPORTED_FILE_TYPES.includes(mimeType)) {
           errors.push(
             `File "${file.name}" (${mimeType || "unknown type"}) is not supported. Please upload TXT, MD, PDF, Word, CSV, JSON, HTML, or XML files.`,
-
-        if (!isSupported) {
           setError(
             `File "${file.name}" (${file.type || "unknown type"}) is not supported. Please upload text, PDF, Word, CSV, JSON, HTML, or XML files.`,
           )
