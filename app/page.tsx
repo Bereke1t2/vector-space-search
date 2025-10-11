@@ -166,8 +166,7 @@ export default function Home() {
 
   const processFiles = useCallback(async (files: FileList) => {
     const added: { id: string; name: string; content: string; type: string }[] = []
-    setError(null)
-    if (e.target.files && e.target.files.length > 0) {
+    const errors: string[] = []
       processFiles(e.target.files)
     }
   }
