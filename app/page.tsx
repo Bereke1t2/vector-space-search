@@ -152,14 +152,14 @@ export default function Home() {
     if (isProcessing) {
       interval = setInterval(() => {
         setProcessingProgress((prev) => {
-          const newProgress = prev + (100 - prev) * 0.1
-          return newProgress > 95 ? 95 : newProgress
+          const next = prev + (100 - prev) * 0.1
+          return next > 95 ? 95 : next
         })
       }, 200)
     } else {
       setProcessingProgress(0)
     }
-    return () => clearInterval(interval)
+    return () => {
   }, [isProcessing])
 
   // Handle file upload
