@@ -173,8 +173,8 @@ export default function Home() {
         setProcessingFile(file.name)
         const mimeType = detectMimeType(file.name, file.type)
 
-        // Check if file type is supported
-        const isSupported = SUPPORTED_FILE_TYPES.some(
+        if (!SUPPORTED_FILE_TYPES.includes(mimeType)) {
+          errors.push(
           (type) => file.type === type || (type.includes("*") && file.type.startsWith(type.replace("*", ""))),
         )
 
