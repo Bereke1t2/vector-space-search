@@ -160,6 +160,8 @@ export default function Home() {
       setProcessingProgress(0)
     }
     return () => {
+      if (interval) clearInterval(interval)
+    }
   }, [isProcessing])
 
   // Handle file upload
