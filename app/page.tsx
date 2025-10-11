@@ -147,6 +147,8 @@ export default function Home() {
   }, [])
 
   // Simulate progress for better UX while indexing
+  useEffect(() => {
+    let interval: ReturnType<typeof setInterval> | undefined
     if (isProcessing) {
       interval = setInterval(() => {
         setProcessingProgress((prev) => {
