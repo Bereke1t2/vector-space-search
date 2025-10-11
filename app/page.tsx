@@ -167,10 +167,7 @@ export default function Home() {
   const processFiles = useCallback(async (files: FileList) => {
     const added: { id: string; name: string; content: string; type: string }[] = []
     const errors: string[] = []
-  }
 
-  // Process uploaded files
-  const processFiles = async (files: FileList) => {
     const newDocuments = [...documents]
     const filePromises = Array.from(files).map(async (file) => {
       try {
