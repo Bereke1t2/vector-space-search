@@ -167,8 +167,6 @@ export default function Home() {
   const processFiles = useCallback(async (files: FileList) => {
     const added: { id: string; name: string; content: string; type: string }[] = []
     const errors: string[] = []
-      processFiles(e.target.files)
-    }
   }
 
   // Process uploaded files
