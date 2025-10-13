@@ -209,6 +209,8 @@ export default function Home() {
     setError(null)
     if (e.target.files && e.target.files.length > 0) {
       void processFiles(e.target.files)
+    }
+    e.target.value = ""
   }
 
   // Handle drag events
