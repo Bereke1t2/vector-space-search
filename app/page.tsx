@@ -207,6 +207,8 @@ export default function Home() {
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setError(null)
+    if (e.target.files && e.target.files.length > 0) {
+      void processFiles(e.target.files)
   }
 
   // Handle drag events
