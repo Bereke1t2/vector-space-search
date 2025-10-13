@@ -200,6 +200,8 @@ export default function Home() {
     if (added.length > 0) {
       setDocuments((prev) => [...prev, ...added])
     }
+    if (errors.length > 0) {
+      setError(errors[0])
   }
 
   // Handle drag events
