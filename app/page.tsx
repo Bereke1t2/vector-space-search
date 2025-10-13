@@ -202,6 +202,9 @@ export default function Home() {
     }
     if (errors.length > 0) {
       setError(errors[0])
+    }
+  }, [])
+
   }
 
   // Handle drag events
