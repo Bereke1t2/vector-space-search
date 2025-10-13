@@ -198,6 +198,8 @@ export default function Home() {
 
     await Promise.all(filePromises)
     if (added.length > 0) {
+      setDocuments((prev) => [...prev, ...added])
+    }
   }
 
   // Handle drag events
