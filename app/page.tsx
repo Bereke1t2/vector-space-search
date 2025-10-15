@@ -257,6 +257,8 @@ export default function Home() {
       const toAdd = SAMPLE_DOCUMENTS.filter((sample) => !existingNames.has(sample.name)).map((sample) => ({
         id: sample.id,
         name: sample.name,
+        content: sample.content,
+        type: sample.type,
   const handleProcessDocuments = async () => {
     if (documents.length === 0) {
       setError("Please upload at least one document.")
