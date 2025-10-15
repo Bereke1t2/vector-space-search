@@ -250,7 +250,8 @@ export default function Home() {
     setTextDocName("")
   }
 
-  // Process documents
+  const handleLoadSamples = () => {
+    setError(null)
   const handleProcessDocuments = async () => {
     if (documents.length === 0) {
       setError("Please upload at least one document.")
