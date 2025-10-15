@@ -213,7 +213,6 @@ export default function Home() {
     e.target.value = ""
   }
 
-  // Handle drag events
   const handleDrag = useCallback((e: React.DragEvent) => {
     e.preventDefault()
     e.stopPropagation()
@@ -224,7 +223,6 @@ export default function Home() {
     }
   }, [])
 
-  // Handle drop event
   const handleDrop = useCallback(
     (e: React.DragEvent) => {
       e.preventDefault()
