@@ -236,14 +236,13 @@ export default function Home() {
     [processFiles],
   )
 
-  // Add text document
   const handleAddTextDocument = () => {
     if (!textInput.trim()) {
       setError("Please enter some text content.")
       return
     }
 
-    const name = textDocName.trim() ? `${textDocName}.txt` : `Document-${documents.length + 1}.txt`
+    setError(null)
     const id = `doc-${Date.now()}-${Math.random().toString(36).substring(2, 9)}`
     setDocuments([...documents, { id, name, content: textInput, type: "text/plain" }])
     setTextInput("")
