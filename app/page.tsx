@@ -228,11 +228,12 @@ export default function Home() {
       e.preventDefault()
       e.stopPropagation()
       setDragActive(false)
+      setError(null)
       if (e.dataTransfer.files && e.dataTransfer.files.length > 0) {
-        processFiles(e.dataTransfer.files)
+        void processFiles(e.dataTransfer.files)
       }
     },
-    [documents],
+    [processFiles],
   )
 
   // Add text document
