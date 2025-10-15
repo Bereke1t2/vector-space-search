@@ -252,6 +252,8 @@ export default function Home() {
 
   const handleLoadSamples = () => {
     setError(null)
+    setDocuments((prev) => {
+      const existingNames = new Set(prev.map((doc) => doc.name))
   const handleProcessDocuments = async () => {
     if (documents.length === 0) {
       setError("Please upload at least one document.")
