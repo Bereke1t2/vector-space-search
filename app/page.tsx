@@ -243,8 +243,9 @@ export default function Home() {
     }
 
     setError(null)
+    const name = normalizeTextDocName(textDocName, documents.length + 1)
     const id = `doc-${Date.now()}-${Math.random().toString(36).substring(2, 9)}`
-    setDocuments([...documents, { id, name, content: textInput, type: "text/plain" }])
+    setDocuments((prev) => [...prev, { id, name, content: textInput, type: "text/plain" }])
     setTextInput("")
     setTextDocName("")
   }
