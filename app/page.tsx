@@ -285,6 +285,9 @@ export default function Home() {
 
       await processDocumentsClient(docMap)
       setHasIndex(true)
+      setCorpusStats(getCorpusSummary())
+      setSearchResults([])
+      setSubmittedQuery("")
       setProcessingProgress(100)
       setTimeout(() => {
         setActiveTab("stats")
