@@ -302,8 +302,8 @@ export default function Home() {
   }
 
   const runSearch = useCallback(
-  const handleSearch = () => {
-    if (!searchQuery.trim()) {
+    (queryToRun: string, modelOverride?: RankingModel) => {
+      const trimmed = queryToRun.trim()
       setError("Please enter a search query.")
       return
     }
