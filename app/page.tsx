@@ -294,14 +294,14 @@ export default function Home() {
       setTimeout(() => {
         setActiveTab("stats")
         setIsProcessing(false)
-      }, 500)
+      }, 300)
     } catch (err) {
       setError(`Error processing documents: ${err instanceof Error ? err.message : String(err)}`)
       setIsProcessing(false)
     }
   }
 
-  // Handle search
+  const runSearch = useCallback(
   const handleSearch = () => {
     if (!searchQuery.trim()) {
       setError("Please enter a search query.")
