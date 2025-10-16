@@ -288,6 +288,8 @@ export default function Home() {
       setCorpusStats(getCorpusSummary())
       setSearchResults([])
       setSubmittedQuery("")
+      setSubmittedPhrases([])
+      setSuggestions([])
       setProcessingProgress(100)
       setTimeout(() => {
         setActiveTab("stats")
