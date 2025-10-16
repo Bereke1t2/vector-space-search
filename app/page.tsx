@@ -259,6 +259,8 @@ export default function Home() {
         name: sample.name,
         content: sample.content,
         type: sample.type,
+      }))
+      return toAdd.length > 0 ? [...prev, ...toAdd] : prev
   const handleProcessDocuments = async () => {
     if (documents.length === 0) {
       setError("Please upload at least one document.")
