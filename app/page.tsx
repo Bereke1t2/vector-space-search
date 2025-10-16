@@ -263,6 +263,7 @@ export default function Home() {
       return toAdd.length > 0 ? [...prev, ...toAdd] : prev
     })
   }
+
   const handleProcessDocuments = async () => {
     if (documents.length === 0) {
       setError("Please upload at least one document.")
@@ -283,6 +284,7 @@ export default function Home() {
       )
 
       await processDocumentsClient(docMap)
+      setHasIndex(true)
       setProcessingProgress(100)
       setTimeout(() => {
         setActiveTab("stats")
