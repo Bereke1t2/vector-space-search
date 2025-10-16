@@ -306,9 +306,10 @@ export default function Home() {
       const trimmed = queryToRun.trim()
       if (!trimmed) {
         setError("Please enter a search query.")
-    }
+        return
+      }
 
-    if (!modelData || !modelData.documents || Object.keys(modelData.documents).length === 0) {
+      if (!modelData || !modelData.documents || Object.keys(modelData.documents).length === 0) {
       setError("No documents have been processed. Please process documents first.")
       setActiveTab("upload")
       return
