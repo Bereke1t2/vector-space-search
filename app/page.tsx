@@ -315,8 +315,8 @@ export default function Home() {
         return
       }
 
-    setError(null)
-    const results = searchDocumentsClient(searchQuery)
+      const activeModel = modelOverride ?? rankingModel
+      const startTime = typeof performance !== "undefined" ? performance.now() : Date.now()
     setSearchResults(results)
   }
 
