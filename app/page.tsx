@@ -328,6 +328,8 @@ export default function Home() {
       setError(null)
       setSubmittedQuery(trimmed)
       setSubmittedPhrases(parsed.phrases)
+      setSearchResults(results)
+      setSearchElapsedMs(elapsed)
   }
 
   // Remove a document
