@@ -317,7 +317,8 @@ export default function Home() {
 
       const activeModel = modelOverride ?? rankingModel
       const startTime = typeof performance !== "undefined" ? performance.now() : Date.now()
-    setSearchResults(results)
+      const parsed = parseQuery(trimmed)
+      const results = searchDocumentsClient(trimmed, {
   }
 
   // Remove a document
