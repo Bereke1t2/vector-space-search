@@ -330,6 +330,9 @@ export default function Home() {
       setSubmittedPhrases(parsed.phrases)
       setSearchResults(results)
       setSearchElapsedMs(elapsed)
+      setSuggestions(results.length === 0 ? getQuerySuggestions(trimmed) : [])
+    },
+    [rankingModel, minScore, maxResults],
   }
 
   // Remove a document
