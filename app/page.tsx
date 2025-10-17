@@ -326,6 +326,8 @@ export default function Home() {
       const elapsed = (typeof performance !== "undefined" ? performance.now() : Date.now()) - startTime
 
       setError(null)
+      setSubmittedQuery(trimmed)
+      setSubmittedPhrases(parsed.phrases)
   }
 
   // Remove a document
