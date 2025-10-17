@@ -324,6 +324,8 @@ export default function Home() {
         maxResults,
       })
       const elapsed = (typeof performance !== "undefined" ? performance.now() : Date.now()) - startTime
+
+      setError(null)
   }
 
   // Remove a document
