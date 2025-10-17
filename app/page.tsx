@@ -319,6 +319,9 @@ export default function Home() {
       const startTime = typeof performance !== "undefined" ? performance.now() : Date.now()
       const parsed = parseQuery(trimmed)
       const results = searchDocumentsClient(trimmed, {
+        model: activeModel,
+        minScore,
+        maxResults,
   }
 
   // Remove a document
