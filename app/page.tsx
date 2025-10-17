@@ -310,8 +310,8 @@ export default function Home() {
       }
 
       if (!modelData || !modelData.documents || Object.keys(modelData.documents).length === 0) {
-      setError("No documents have been processed. Please process documents first.")
-      setActiveTab("upload")
+        setError("No documents have been processed. Please process documents first.")
+        setActiveTab("upload")
       return
     }
 
