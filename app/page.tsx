@@ -322,6 +322,8 @@ export default function Home() {
         model: activeModel,
         minScore,
         maxResults,
+      })
+      const elapsed = (typeof performance !== "undefined" ? performance.now() : Date.now()) - startTime
   }
 
   // Remove a document
