@@ -337,6 +337,8 @@ export default function Home() {
 
   const handleSearch = () => runSearch(searchQuery)
 
+  const handleClearSearch = () => {
+    setSearchQuery("")
   }
 
   // Remove a document
