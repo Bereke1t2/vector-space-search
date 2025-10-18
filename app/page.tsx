@@ -358,6 +358,9 @@ export default function Home() {
     triggerJsonDownload("vector-space-index-stats.json", JSON.stringify(summary, null, 2))
   }
 
+  const handleClearIndex = () => {
+    clearModelData()
+    setHasIndex(false)
   const clearAllDocuments = () => {
     setDocuments([])
   }
