@@ -333,6 +333,8 @@ export default function Home() {
       setSuggestions(results.length === 0 ? getQuerySuggestions(trimmed) : [])
     },
     [rankingModel, minScore, maxResults],
+  )
+
   }
 
   // Remove a document
