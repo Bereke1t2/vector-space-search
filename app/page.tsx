@@ -352,7 +352,8 @@ export default function Home() {
     triggerJsonDownload(`search-results-${rankingModel}.json`, payload)
   }
 
-  // Clear all documents
+  const handleExportIndex = () => {
+    const summary = exportModelIndex()
   const clearAllDocuments = () => {
     setDocuments([])
   }
