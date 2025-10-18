@@ -335,6 +335,8 @@ export default function Home() {
     [rankingModel, minScore, maxResults],
   )
 
+  const handleSearch = () => runSearch(searchQuery)
+
   }
 
   // Remove a document
