@@ -346,8 +346,8 @@ export default function Home() {
     setSearchElapsedMs(null)
   }
 
-  // Remove a document
-  const removeDocument = (id: string) => {
+  const handleExportResults = () => {
+    if (searchResults.length === 0) return
     setDocuments(documents.filter((doc) => doc.id !== id))
   }
 
