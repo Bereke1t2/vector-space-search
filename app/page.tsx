@@ -341,6 +341,9 @@ export default function Home() {
     setSearchQuery("")
     setSubmittedQuery("")
     setSubmittedPhrases([])
+    setSearchResults([])
+    setSuggestions([])
+    setSearchElapsedMs(null)
   }
 
   // Remove a document
