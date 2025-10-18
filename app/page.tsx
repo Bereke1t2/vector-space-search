@@ -363,6 +363,8 @@ export default function Home() {
     setHasIndex(false)
     setCorpusStats(null)
     handleClearSearch()
+    setActiveTab("upload")
+  }
   const clearAllDocuments = () => {
     setDocuments([])
   }
