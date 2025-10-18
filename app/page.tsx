@@ -348,7 +348,8 @@ export default function Home() {
 
   const handleExportResults = () => {
     if (searchResults.length === 0) return
-    setDocuments(documents.filter((doc) => doc.id !== id))
+    const payload = serializeSearchResults(submittedQuery, searchResults)
+    triggerJsonDownload(`search-results-${rankingModel}.json`, payload)
   }
 
   // Clear all documents
