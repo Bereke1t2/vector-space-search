@@ -356,6 +356,8 @@ export default function Home() {
     const summary = exportModelIndex()
     if (!summary) return
     triggerJsonDownload("vector-space-index-stats.json", JSON.stringify(summary, null, 2))
+  }
+
   const clearAllDocuments = () => {
     setDocuments([])
   }
