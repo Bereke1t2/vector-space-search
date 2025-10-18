@@ -361,6 +361,8 @@ export default function Home() {
   const handleClearIndex = () => {
     clearModelData()
     setHasIndex(false)
+    setCorpusStats(null)
+    handleClearSearch()
   const clearAllDocuments = () => {
     setDocuments([])
   }
