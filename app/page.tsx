@@ -369,9 +369,12 @@ export default function Home() {
   const removeDocument = (id: string) => {
     setDocuments((prev) => prev.filter((doc) => doc.id !== id))
   }
+
   const clearAllDocuments = () => {
     setDocuments([])
   }
+
+  const totalDocs = corpusStats?.documentCount ?? (modelData ? Object.keys(modelData.documents).length : 0)
 
   return (
     <main className="min-h-screen bg-gradient-to-b from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-800">
