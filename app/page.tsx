@@ -367,6 +367,8 @@ export default function Home() {
   }
 
   const removeDocument = (id: string) => {
+    setDocuments((prev) => prev.filter((doc) => doc.id !== id))
+  }
   const clearAllDocuments = () => {
     setDocuments([])
   }
