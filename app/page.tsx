@@ -365,6 +365,8 @@ export default function Home() {
     handleClearSearch()
     setActiveTab("upload")
   }
+
+  const removeDocument = (id: string) => {
   const clearAllDocuments = () => {
     setDocuments([])
   }
