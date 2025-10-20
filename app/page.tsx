@@ -471,6 +471,8 @@ export default function Home() {
                         className="bg-purple-400/20 text-white border-purple-200 hover:bg-white/20"
                       >
                         <Sparkles className="mr-2 h-4 w-4" />
+                        Load Sample Docs
+                      </Button>
                     </div>
                   </CardHeader>
                   <CardContent className="pt-6">
