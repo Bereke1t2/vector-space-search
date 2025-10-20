@@ -598,8 +598,6 @@ export default function Home() {
                               icon={getFileIcon(doc.type)}
                               onRemove={removeDocument}
                             />
-                                <div className="ml-3">
-                                  <p className="font-medium text-slate-800 dark:text-slate-200">{doc.name}</p>
                                   <div className="flex items-center mt-1">
                                     <Badge variant="outline" className="text-xs mr-2">
                                       {doc.type.split("/")[1] || doc.type}
