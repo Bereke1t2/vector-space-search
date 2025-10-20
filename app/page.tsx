@@ -464,6 +464,8 @@ export default function Home() {
                         <Type className="mr-2 h-4 w-4" />
                         Text Input
                       </Button>
+                      <Button
+                        variant="outline"
                     </div>
                   </CardHeader>
                   <CardContent className="pt-6">
