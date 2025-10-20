@@ -466,6 +466,9 @@ export default function Home() {
                       </Button>
                       <Button
                         variant="outline"
+                        onClick={handleLoadSamples}
+                        size="sm"
+                        className="bg-purple-400/20 text-white border-purple-200 hover:bg-white/20"
                     </div>
                   </CardHeader>
                   <CardContent className="pt-6">
