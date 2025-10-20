@@ -387,8 +387,8 @@ export default function Home() {
             Vector Space Model Search Engine
           </h1>
           <p className="text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">
-            Upload documents, process them with the vector space model, and perform semantic searches with ranked
-            results.
+            Upload documents, process them with TF-IDF or BM25, and run ranked searches with phrase and boolean query
+            operators.
           </p>
         </div>
 
