@@ -435,9 +435,9 @@ export default function Home() {
                       Document Upload
                     </CardTitle>
                     <CardDescription className="text-purple-100">
-                      Upload files or enter text directly to process with the vector space model.
+                      Upload files, paste text directly, or load the built-in sample corpus.
                     </CardDescription>
-                    <div className="flex space-x-2 mt-4">
+                    <div className="flex flex-wrap gap-2 mt-4">
                       <Button
                         variant={uploadMethod === "file" ? "secondary" : "outline"}
                         onClick={() => setUploadMethod("file")}
