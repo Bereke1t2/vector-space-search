@@ -595,8 +595,8 @@ export default function Home() {
                               name={doc.name}
                               content={doc.content}
                               type={doc.type}
-                              className="flex items-center justify-between p-4 border rounded-lg bg-white dark:bg-slate-800 shadow-sm hover:shadow-md transition-shadow"
-                            >
+                              icon={getFileIcon(doc.type)}
+                              onRemove={removeDocument}
                               <div className="flex items-center">
                                 {getFileIcon(doc.type)}
                                 <div className="ml-3">
