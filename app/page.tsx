@@ -589,9 +589,9 @@ export default function Home() {
                       <ScrollArea className="h-[300px] pr-4">
                         <div className="space-y-3">
                           {documents.map((doc) => (
-                            <motion.div
+                            <DocumentCard
                               key={doc.id}
-                              initial={{ opacity: 0, x: -20 }}
+                              id={doc.id}
                               animate={{ opacity: 1, x: 0 }}
                               exit={{ opacity: 0, x: 20 }}
                               transition={{ duration: 0.2 }}
