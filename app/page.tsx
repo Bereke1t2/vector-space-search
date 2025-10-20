@@ -403,7 +403,7 @@ export default function Home() {
             </TabsTrigger>
             <TabsTrigger
               value="stats"
-              disabled={!modelData || !modelData.documents}
+              disabled={!hasIndex}
               className="data-[state=active]:bg-purple-100 dark:data-[state=active]:bg-purple-900"
             >
               <BarChart2 className="mr-2 h-4 w-4" />
@@ -411,7 +411,7 @@ export default function Home() {
             </TabsTrigger>
             <TabsTrigger
               value="search"
-              disabled={!modelData || !modelData.documents}
+              disabled={!hasIndex}
               className="data-[state=active]:bg-purple-100 dark:data-[state=active]:bg-purple-900"
             >
               <SearchIcon className="mr-2 h-4 w-4" />
