@@ -493,7 +493,7 @@ export default function Home() {
                           ref={fileInputRef}
                           type="file"
                           multiple
-                          accept=".txt,.pdf,.doc,.docx,.csv,.json,.html,.xml"
+                          accept=".txt,.md,.markdown,.pdf,.doc,.docx,.csv,.json,.html,.htm,.xml"
                           onChange={handleFileChange}
                           className="hidden"
                         />
@@ -506,7 +506,7 @@ export default function Home() {
                               Drag and drop files here or click to browse
                             </p>
                             <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
-                              Supports TXT, PDF, DOC, DOCX, CSV, JSON, HTML, and XML files
+                              Supports TXT, MD, PDF, DOC, DOCX, CSV, JSON, HTML, and XML files
                             </p>
                           </div>
                         </div>
