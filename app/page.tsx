@@ -598,9 +598,6 @@ export default function Home() {
                               icon={getFileIcon(doc.type)}
                               onRemove={removeDocument}
                             />
-                                      {doc.type.split("/")[1] || doc.type}
-                                    </Badge>
-                                    <p className="text-xs text-slate-500 dark:text-slate-400">
                                       {`${doc.content.length.toLocaleString()} characters`}
                                     </p>
                                   </div>
