@@ -598,8 +598,6 @@ export default function Home() {
                               icon={getFileIcon(doc.type)}
                               onRemove={removeDocument}
                             />
-                                  </div>
-                                  <p className="text-sm text-slate-500 dark:text-slate-400 mt-1 line-clamp-1">
                                     {doc.content.substring(0, 100)}
                                   </p>
                                 </div>
