@@ -651,9 +651,9 @@ export default function Home() {
                   <CardHeader className="bg-gradient-to-r from-indigo-500 to-purple-500 text-white rounded-t-lg">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <div>
-                      Document Statistics
-                    </CardTitle>
-                    <CardDescription className="text-indigo-100">
+                        <CardTitle className="flex items-center text-2xl">
+                          <BarChart2 className="mr-2 h-6 w-6" />
+                          Document Statistics
                       Overview of processed documents and terms.
                     </CardDescription>
                   </CardHeader>
