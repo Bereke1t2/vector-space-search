@@ -598,8 +598,6 @@ export default function Home() {
                               icon={getFileIcon(doc.type)}
                               onRemove={removeDocument}
                             />
-                              >
-                                <X className="h-5 w-5" />
                               </Button>
                             </motion.div>
                           ))}
