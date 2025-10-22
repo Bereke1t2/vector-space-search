@@ -598,8 +598,6 @@ export default function Home() {
                               icon={getFileIcon(doc.type)}
                               onRemove={removeDocument}
                             />
-                              </Button>
-                            </motion.div>
                           ))}
                         </div>
                       </ScrollArea>
