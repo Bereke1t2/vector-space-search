@@ -654,8 +654,8 @@ export default function Home() {
                         <CardTitle className="flex items-center text-2xl">
                           <BarChart2 className="mr-2 h-6 w-6" />
                           Document Statistics
-                      Overview of processed documents and terms.
-                    </CardDescription>
+                        </CardTitle>
+                        <CardDescription className="text-indigo-100">
                   </CardHeader>
                   <CardContent className="pt-6">
                     {modelData && (
