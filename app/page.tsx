@@ -658,6 +658,8 @@ export default function Home() {
                         <CardDescription className="text-indigo-100">
                           Overview of processed documents and indexed vocabulary terms.
                         </CardDescription>
+                      </div>
+                      <div className="flex gap-2">
                   </CardHeader>
                   <CardContent className="pt-6">
                     {modelData && (
