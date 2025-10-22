@@ -598,8 +598,6 @@ export default function Home() {
                               icon={getFileIcon(doc.type)}
                               onRemove={removeDocument}
                             />
-                                </div>
-                              </div>
                               <Button
                                 variant="ghost"
                                 size="icon"
