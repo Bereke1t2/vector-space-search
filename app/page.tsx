@@ -656,6 +656,8 @@ export default function Home() {
                           Document Statistics
                         </CardTitle>
                         <CardDescription className="text-indigo-100">
+                          Overview of processed documents and indexed vocabulary terms.
+                        </CardDescription>
                   </CardHeader>
                   <CardContent className="pt-6">
                     {modelData && (
