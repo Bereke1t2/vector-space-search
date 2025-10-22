@@ -598,9 +598,6 @@ export default function Home() {
                               icon={getFileIcon(doc.type)}
                               onRemove={removeDocument}
                             />
-                              <Button
-                                variant="ghost"
-                                size="icon"
                                 onClick={() => removeDocument(doc.id)}
                                 className="text-slate-400 hover:text-red-500 dark:text-slate-500 dark:hover:text-red-400"
                               >
