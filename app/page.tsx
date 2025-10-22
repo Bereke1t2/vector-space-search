@@ -665,6 +665,8 @@ export default function Home() {
                           size="sm"
                           onClick={handleExportIndex}
                           className="bg-indigo-400/20 text-white border-indigo-200 hover:bg-white/20"
+                        >
+                          <Download className="mr-1.5 h-3.5 w-3.5" />
                   </CardHeader>
                   <CardContent className="pt-6">
                     {modelData && (
