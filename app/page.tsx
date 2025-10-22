@@ -649,8 +649,8 @@ export default function Home() {
               >
                 <Card className="border-none shadow-lg">
                   <CardHeader className="bg-gradient-to-r from-indigo-500 to-purple-500 text-white rounded-t-lg">
-                    <CardTitle className="flex items-center text-2xl">
-                      <BarChart2 className="mr-2 h-6 w-6" />
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <div>
                       Document Statistics
                     </CardTitle>
                     <CardDescription className="text-indigo-100">
