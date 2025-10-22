@@ -662,6 +662,9 @@ export default function Home() {
                       <div className="flex gap-2">
                         <Button
                           variant="outline"
+                          size="sm"
+                          onClick={handleExportIndex}
+                          className="bg-indigo-400/20 text-white border-indigo-200 hover:bg-white/20"
                   </CardHeader>
                   <CardContent className="pt-6">
                     {modelData && (
