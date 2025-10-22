@@ -660,6 +660,8 @@ export default function Home() {
                         </CardDescription>
                       </div>
                       <div className="flex gap-2">
+                        <Button
+                          variant="outline"
                   </CardHeader>
                   <CardContent className="pt-6">
                     {modelData && (
