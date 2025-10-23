@@ -718,6 +718,8 @@ export default function Home() {
                           <Card className="border-none shadow-md bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-900/20 dark:to-cyan-900/20">
                             <CardHeader className="pb-2">
                               <CardTitle className="text-lg text-blue-700 dark:text-blue-300">Avg Length</CardTitle>
+                            </CardHeader>
+                            <CardContent>
                               </p>
                             </CardContent>
                           </Card>
