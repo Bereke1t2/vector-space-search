@@ -691,7 +691,6 @@ export default function Home() {
                             </CardHeader>
                             <CardContent>
                               <p className="text-4xl font-bold text-purple-600 dark:text-purple-400">{totalDocs}</p>
-                              </p>
                             </CardContent>
                           </Card>
                           <Card className="border-none shadow-md bg-gradient-to-br from-pink-50 to-purple-50 dark:from-pink-900/20 dark:to-purple-900/20">
@@ -700,7 +699,7 @@ export default function Home() {
                             </CardHeader>
                             <CardContent>
                               <p className="text-4xl font-bold text-pink-600 dark:text-pink-400">
-                                {Object.keys(modelData.idf).length}
+                                {corpusStats.uniqueTerms}
                               </p>
                             </CardContent>
                           </Card>
@@ -712,7 +711,7 @@ export default function Home() {
                             </CardHeader>
                             <CardContent>
                               <p className="text-4xl font-bold text-indigo-600 dark:text-indigo-400">
-                                {Object.values(modelData.documents).reduce(
+                                {corpusStats.totalTokens}
                                   (sum, doc) => sum + Object.values(doc.tf).reduce((a, b) => a + b, 0),
                                   0,
                                 )}
