@@ -690,8 +690,7 @@ export default function Home() {
                               <CardTitle className="text-lg text-purple-700 dark:text-purple-300">Documents</CardTitle>
                             </CardHeader>
                             <CardContent>
-                              <p className="text-4xl font-bold text-purple-600 dark:text-purple-400">
-                                {Object.keys(modelData.documents).length}
+                              <p className="text-4xl font-bold text-purple-600 dark:text-purple-400">{totalDocs}</p>
                               </p>
                             </CardContent>
                           </Card>
