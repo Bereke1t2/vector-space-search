@@ -714,7 +714,8 @@ export default function Home() {
                                 {corpusStats.totalTokens}
                               </p>
                             </CardContent>
-                                )}
+                          </Card>
+                          <Card className="border-none shadow-md bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-900/20 dark:to-cyan-900/20">
                               </p>
                             </CardContent>
                           </Card>
