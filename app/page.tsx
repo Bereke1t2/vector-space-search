@@ -673,6 +673,9 @@ export default function Home() {
                           variant="outline"
                           size="sm"
                           onClick={handleClearIndex}
+                          className="bg-indigo-400/20 text-white border-indigo-200 hover:bg-red-500/80"
+                        >
+                          <Trash2 className="mr-1.5 h-3.5 w-3.5" />
                   </CardHeader>
                   <CardContent className="pt-6">
                     {modelData && (
