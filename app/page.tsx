@@ -678,6 +678,8 @@ export default function Home() {
                           <Trash2 className="mr-1.5 h-3.5 w-3.5" />
                           Clear Index
                         </Button>
+                      </div>
+                    </div>
                   </CardHeader>
                   <CardContent className="pt-6">
                     {modelData && (
