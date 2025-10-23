@@ -671,6 +671,8 @@ export default function Home() {
                         </Button>
                         <Button
                           variant="outline"
+                          size="sm"
+                          onClick={handleClearIndex}
                   </CardHeader>
                   <CardContent className="pt-6">
                     {modelData && (
