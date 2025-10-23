@@ -667,6 +667,8 @@ export default function Home() {
                           className="bg-indigo-400/20 text-white border-indigo-200 hover:bg-white/20"
                         >
                           <Download className="mr-1.5 h-3.5 w-3.5" />
+                          Export Stats
+                        </Button>
                   </CardHeader>
                   <CardContent className="pt-6">
                     {modelData && (
