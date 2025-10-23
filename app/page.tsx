@@ -682,9 +682,9 @@ export default function Home() {
                     </div>
                   </CardHeader>
                   <CardContent className="pt-6">
-                    {modelData && (
+                    {modelData && corpusStats && (
                       <div className="space-y-8">
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                           <Card className="border-none shadow-md bg-gradient-to-br from-purple-50 to-indigo-50 dark:from-purple-900/20 dark:to-indigo-900/20">
                             <CardHeader className="pb-2">
                               <CardTitle className="text-lg text-purple-700 dark:text-purple-300">Documents</CardTitle>
