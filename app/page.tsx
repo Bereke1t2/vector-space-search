@@ -712,8 +712,8 @@ export default function Home() {
                             <CardContent>
                               <p className="text-4xl font-bold text-indigo-600 dark:text-indigo-400">
                                 {corpusStats.totalTokens}
-                                  (sum, doc) => sum + Object.values(doc.tf).reduce((a, b) => a + b, 0),
-                                  0,
+                              </p>
+                            </CardContent>
                                 )}
                               </p>
                             </CardContent>
