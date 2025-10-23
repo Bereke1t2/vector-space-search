@@ -720,6 +720,8 @@ export default function Home() {
                               <CardTitle className="text-lg text-blue-700 dark:text-blue-300">Avg Length</CardTitle>
                             </CardHeader>
                             <CardContent>
+                              <p className="text-4xl font-bold text-blue-600 dark:text-blue-400">
+                                {corpusStats.avgDocLength.toFixed(1)}
                               </p>
                             </CardContent>
                           </Card>
@@ -744,7 +746,7 @@ export default function Home() {
                                 {Object.entries(modelData.documents).map(([docId, doc]) => (
                                   <TableRow key={docId} className="hover:bg-slate-50 dark:hover:bg-slate-700/50">
                                     <TableCell className="font-medium">{doc.name}</TableCell>
-                                    <TableCell>{Object.values(doc.tf).reduce((a, b) => a + b, 0)}</TableCell>
+                                    <TableCell>
                                     <TableCell>{Object.keys(doc.tf).length}</TableCell>
                                     <TableCell>
                                       <Badge variant="outline" className="bg-slate-50 dark:bg-slate-800">
