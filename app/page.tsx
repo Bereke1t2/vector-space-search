@@ -747,6 +747,8 @@ export default function Home() {
                                   <TableRow key={docId} className="hover:bg-slate-50 dark:hover:bg-slate-700/50">
                                     <TableCell className="font-medium">{doc.name}</TableCell>
                                     <TableCell>
+                                      {doc.tokenCount ?? Object.values(doc.tf).reduce((a, b) => a + b, 0)}
+                                    </TableCell>
                                     <TableCell>{Object.keys(doc.tf).length}</TableCell>
                                     <TableCell>
                                       <Badge variant="outline" className="bg-slate-50 dark:bg-slate-800">
