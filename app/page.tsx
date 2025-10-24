@@ -772,8 +772,8 @@ export default function Home() {
                               {corpusStats.topTerms.map((stat, index) => (
                                 <Badge
                                   key={stat.term}
-                                .map(([term, idf], index) => (
-                                  <Badge
+                                  variant="secondary"
+                                  className={`text-sm py-1 px-3 ${
                                     key={term}
                                     variant="secondary"
                                     className={`text-sm py-1 px-3 ${
