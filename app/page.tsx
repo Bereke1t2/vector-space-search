@@ -752,7 +752,7 @@ export default function Home() {
                                     <TableCell>{Object.keys(doc.tf).length}</TableCell>
                                     <TableCell>
                                       <Badge variant="outline" className="bg-slate-50 dark:bg-slate-800">
-                                        {doc.type ? doc.type.split("/")[1] || doc.type : "text"}
+                                        {formatFileTypeLabel(doc.type)}
                                       </Badge>
                                     </TableCell>
                                   </TableRow>
@@ -769,7 +769,7 @@ export default function Home() {
                           </h3>
                           <div className="bg-white dark:bg-slate-800 p-6 rounded-lg shadow-md">
                             <div className="flex flex-wrap gap-2">
-                              {Object.entries(modelData.idf)
+                              {corpusStats.topTerms.map((stat, index) => (
                                 .sort((a, b) => b[1] - a[1])
                                 .slice(0, 30)
                                 .map(([term, idf], index) => (
