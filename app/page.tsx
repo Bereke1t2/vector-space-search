@@ -779,8 +779,8 @@ export default function Home() {
                                       : "bg-slate-100 text-slate-800 dark:bg-slate-700 dark:text-slate-200"
                                   }`}
                                 >
-                                        : "bg-slate-100 text-slate-800 dark:bg-slate-700 dark:text-slate-200"
-                                    }`}
+                                  {stat.term} ({stat.idf.toFixed(2)})
+                                </Badge>
                                   >
                                     {term} ({idf.toFixed(2)})
                                   </Badge>
