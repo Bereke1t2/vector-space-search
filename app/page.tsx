@@ -777,8 +777,8 @@ export default function Home() {
                                     index < 10
                                       ? "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-200"
                                       : "bg-slate-100 text-slate-800 dark:bg-slate-700 dark:text-slate-200"
-                                      index < 10
-                                        ? "bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-200"
+                                  }`}
+                                >
                                         : "bg-slate-100 text-slate-800 dark:bg-slate-700 dark:text-slate-200"
                                     }`}
                                   >
