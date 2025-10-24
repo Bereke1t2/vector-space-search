@@ -770,8 +770,8 @@ export default function Home() {
                           <div className="bg-white dark:bg-slate-800 p-6 rounded-lg shadow-md">
                             <div className="flex flex-wrap gap-2">
                               {corpusStats.topTerms.map((stat, index) => (
-                                .sort((a, b) => b[1] - a[1])
-                                .slice(0, 30)
+                                <Badge
+                                  key={stat.term}
                                 .map(([term, idf], index) => (
                                   <Badge
                                     key={term}
