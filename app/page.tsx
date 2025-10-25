@@ -827,6 +827,8 @@ export default function Home() {
                         />
                         <SearchIcon className="absolute left-3 top-3.5 h-5 w-5 text-slate-400" />
                         {searchQuery && (
+                          <button
+                            type="button"
                       </div>
                       <Button
                         onClick={handleSearch}
