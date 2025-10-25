@@ -819,8 +819,8 @@ export default function Home() {
                           placeholder='Try: "vector space" +retrieval -audio'
                           value={searchQuery}
                           onChange={(e) => setSearchQuery(e.target.value)}
-                          onKeyDown={(e) => e.key === "Enter" && handleSearch()}
-                          className="pl-10 border-slate-300 dark:border-slate-700 h-12"
+                          onKeyDown={(e) => {
+                            if (e.key === "Enter") handleSearch()
                         />
                         <SearchIcon className="absolute left-3 top-3.5 h-5 w-5 text-slate-400" />
                       </div>
