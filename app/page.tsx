@@ -782,8 +782,6 @@ export default function Home() {
                                   {stat.term} ({stat.idf.toFixed(2)})
                                 </Badge>
                               ))}
-                                  </Badge>
-                                ))}
                             </div>
                           </div>
                         </div>
