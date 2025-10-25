@@ -809,14 +809,14 @@ export default function Home() {
                       Search Documents
                     </CardTitle>
                     <CardDescription className="text-blue-100">
-                      Enter a query to search across processed documents using the vector space model.
+                      Supports &ldquo;exact phrases&rdquo;, +required terms, and -excluded terms.
                     </CardDescription>
                   </CardHeader>
-                  <CardContent className="pt-6">
+                  <CardContent className="pt-6 space-y-4">
                     <div className="flex space-x-2">
                       <div className="relative flex-1">
                         <Input
-                          placeholder="Enter search query..."
+                          placeholder='Try: "vector space" +retrieval -audio'
                           value={searchQuery}
                           onChange={(e) => setSearchQuery(e.target.value)}
                           onKeyDown={(e) => e.key === "Enter" && handleSearch()}
