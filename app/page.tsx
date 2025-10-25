@@ -823,8 +823,10 @@ export default function Home() {
                             if (e.key === "Enter") handleSearch()
                             if (e.key === "Escape") handleClearSearch()
                           }}
+                          className="pl-10 pr-9 border-slate-300 dark:border-slate-700 h-12"
                         />
                         <SearchIcon className="absolute left-3 top-3.5 h-5 w-5 text-slate-400" />
+                        {searchQuery && (
                       </div>
                       <Button
                         onClick={handleSearch}
