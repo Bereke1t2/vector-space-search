@@ -866,6 +866,8 @@ export default function Home() {
                           variant={rankingModel === "bm25" ? "default" : "outline"}
                           onClick={() => {
                             setRankingModel("bm25")
+                            if (submittedQuery) runSearch(submittedQuery, "bm25")
+                          }}
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
