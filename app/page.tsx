@@ -857,6 +857,8 @@ export default function Home() {
                             setRankingModel("tfidf")
                             if (submittedQuery) runSearch(submittedQuery, "tfidf")
                           }}
+                        >
+                          TF-IDF Cosine
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
