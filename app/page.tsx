@@ -853,6 +853,8 @@ export default function Home() {
                           type="button"
                           size="sm"
                           variant={rankingModel === "tfidf" ? "default" : "outline"}
+                          onClick={() => {
+                            setRankingModel("tfidf")
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
