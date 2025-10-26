@@ -855,6 +855,8 @@ export default function Home() {
                           variant={rankingModel === "tfidf" ? "default" : "outline"}
                           onClick={() => {
                             setRankingModel("tfidf")
+                            if (submittedQuery) runSearch(submittedQuery, "tfidf")
+                          }}
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
