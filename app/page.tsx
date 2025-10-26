@@ -850,6 +850,9 @@ export default function Home() {
                       <div className="flex items-center gap-2">
                         <span className="font-medium">Ranking:</span>
                         <Button
+                          type="button"
+                          size="sm"
+                          variant={rankingModel === "tfidf" ? "default" : "outline"}
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
