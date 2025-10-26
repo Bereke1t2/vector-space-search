@@ -834,6 +834,8 @@ export default function Home() {
                             className="absolute right-3 top-3.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200"
                           >
                             <X className="h-5 w-5" />
+                          </button>
+                        )}
                       </div>
                       <Button
                         onClick={handleSearch}
