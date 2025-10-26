@@ -859,6 +859,8 @@ export default function Home() {
                           }}
                         >
                           TF-IDF Cosine
+                        </Button>
+                        <Button
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
