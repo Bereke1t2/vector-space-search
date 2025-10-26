@@ -861,6 +861,9 @@ export default function Home() {
                           TF-IDF Cosine
                         </Button>
                         <Button
+                          type="button"
+                          size="sm"
+                          variant={rankingModel === "bm25" ? "default" : "outline"}
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
