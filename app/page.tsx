@@ -848,6 +848,8 @@ export default function Home() {
 
                     <div className="flex flex-wrap items-center gap-4 text-sm text-slate-600 dark:text-slate-300">
                       <div className="flex items-center gap-2">
+                        <span className="font-medium">Ranking:</span>
+                        <Button
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
