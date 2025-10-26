@@ -870,6 +870,8 @@ export default function Home() {
                           }}
                         >
                           BM25
+                        </Button>
+                      </div>
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
