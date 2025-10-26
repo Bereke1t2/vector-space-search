@@ -829,6 +829,9 @@ export default function Home() {
                         {searchQuery && (
                           <button
                             type="button"
+                            aria-label="Clear search query"
+                            onClick={handleClearSearch}
+                            className="absolute right-3 top-3.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200"
                       </div>
                       <Button
                         onClick={handleSearch}
