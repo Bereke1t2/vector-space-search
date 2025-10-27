@@ -875,6 +875,8 @@ export default function Home() {
 
                       <label className="flex items-center gap-2">
                         <span>Top:</span>
+                        <select
+                          value={maxResults}
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
