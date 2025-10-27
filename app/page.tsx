@@ -896,6 +896,9 @@ export default function Home() {
                         >
                           <option value={180}>Short</option>
                           <option value={300}>Medium</option>
+                          <option value={500}>Long</option>
+                        </select>
+                      </label>
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
