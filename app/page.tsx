@@ -879,6 +879,8 @@ export default function Home() {
                           value={maxResults}
                           onChange={(e) => setMaxResults(Number(e.target.value))}
                           className="rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-1"
+                        >
+                          <option value={5}>5</option>
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
