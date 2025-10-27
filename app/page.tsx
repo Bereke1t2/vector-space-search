@@ -872,6 +872,9 @@ export default function Home() {
                           BM25
                         </Button>
                       </div>
+
+                      <label className="flex items-center gap-2">
+                        <span>Top:</span>
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
