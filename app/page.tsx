@@ -890,6 +890,8 @@ export default function Home() {
                       <label className="flex items-center gap-2">
                         <span>Snippet:</span>
                         <select
+                          value={snippetLength}
+                          onChange={(e) => setSnippetLength(Number(e.target.value))}
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
