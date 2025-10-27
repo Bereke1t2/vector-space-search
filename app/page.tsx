@@ -894,6 +894,8 @@ export default function Home() {
                           onChange={(e) => setSnippetLength(Number(e.target.value))}
                           className="rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-1"
                         >
+                          <option value={180}>Short</option>
+                          <option value={300}>Medium</option>
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
