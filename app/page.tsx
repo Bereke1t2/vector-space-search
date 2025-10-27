@@ -881,6 +881,8 @@ export default function Home() {
                           className="rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-1"
                         >
                           <option value={5}>5</option>
+                          <option value={10}>10</option>
+                          <option value={25}>25</option>
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
