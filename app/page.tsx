@@ -888,6 +888,8 @@ export default function Home() {
                       </label>
 
                       <label className="flex items-center gap-2">
+                        <span>Snippet:</span>
+                        <select
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
