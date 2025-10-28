@@ -924,9 +924,9 @@ export default function Home() {
                         <SearchStats
                           query={submittedQuery}
                           model={rankingModel}
-                          </h3>
-                          <Badge className="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200">
-                            Query: "{searchQuery}"
+                          results={searchResults}
+                          elapsedMs={searchElapsedMs}
+                          onExport={handleExportResults}
                           </Badge>
                         </div>
 
