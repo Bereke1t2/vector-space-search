@@ -910,6 +910,8 @@ export default function Home() {
                           value={minScore}
                           onChange={(e) => setMinScore(Math.max(0, Number(e.target.value) || 0))}
                           className="w-20 rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-1"
+                        />
+                      </label>
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
