@@ -899,6 +899,8 @@ export default function Home() {
                           <option value={500}>Long</option>
                         </select>
                       </label>
+
+                      <label className="flex items-center gap-2">
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
