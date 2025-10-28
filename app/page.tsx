@@ -922,8 +922,8 @@ export default function Home() {
                         transition={{ duration: 0.3 }}
                       >
                         <SearchStats
-                          <h3 className="text-xl font-semibold text-slate-800 dark:text-slate-200">
-                            Search Results ({searchResults.length})
+                          query={submittedQuery}
+                          model={rankingModel}
                           </h3>
                           <Badge className="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200">
                             Query: "{searchQuery}"
