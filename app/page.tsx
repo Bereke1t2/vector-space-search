@@ -916,12 +916,12 @@ export default function Home() {
 
                     {searchResults.length > 0 && (
                       <motion.div
-                        className="mt-8"
+                        className="mt-6"
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ duration: 0.3 }}
                       >
-                        <div className="flex items-center justify-between mb-4">
+                        <SearchStats
                           <h3 className="text-xl font-semibold text-slate-800 dark:text-slate-200">
                             Search Results ({searchResults.length})
                           </h3>
