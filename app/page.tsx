@@ -907,6 +907,9 @@ export default function Home() {
                           min={0}
                           max={5}
                           step={0.05}
+                          value={minScore}
+                          onChange={(e) => setMinScore(Math.max(0, Number(e.target.value) || 0))}
+                          className="w-20 rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-1"
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
