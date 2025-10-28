@@ -928,8 +928,6 @@ export default function Home() {
                           elapsedMs={searchElapsedMs}
                           onExport={handleExportResults}
                         />
-                            <div className="flex flex-wrap gap-2">
-                              {searchResults[0].queryTerms.map((term: string) => (
                                 <Badge key={term} variant="outline" className="bg-white dark:bg-slate-800">
                                   {term}
                                 </Badge>
