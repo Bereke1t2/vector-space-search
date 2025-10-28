@@ -927,8 +927,7 @@ export default function Home() {
                           results={searchResults}
                           elapsedMs={searchElapsedMs}
                           onExport={handleExportResults}
-                          </Badge>
-                        </div>
+                        />
 
                         {searchResults.length > 0 && (
                           <div className="mb-6 p-4 bg-blue-50 dark:bg-blue-900/20 rounded-lg">
