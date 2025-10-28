@@ -901,6 +901,8 @@ export default function Home() {
                       </label>
 
                       <label className="flex items-center gap-2">
+                        <span>Min score:</span>
+                        <input
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
