@@ -905,6 +905,8 @@ export default function Home() {
                         <input
                           type="number"
                           min={0}
+                          max={5}
+                          step={0.05}
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
