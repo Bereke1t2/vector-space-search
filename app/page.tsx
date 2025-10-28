@@ -912,6 +912,8 @@ export default function Home() {
                           className="w-20 rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-1"
                         />
                       </label>
+                    </div>
+
                     {searchResults.length > 0 && (
                       <motion.div
                         className="mt-8"
