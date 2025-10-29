@@ -940,9 +940,9 @@ export default function Home() {
                               <Card className="overflow-hidden border-none shadow-md hover:shadow-lg transition-shadow">
                                 <CardHeader className="py-4 bg-gradient-to-r from-slate-50 to-blue-50 dark:from-slate-800 dark:to-blue-900/20">
                                   <div className="flex justify-between items-center gap-2">
-                                    <div className="flex items-center">
+                                    <div className="flex items-center min-w-0">
                                       {getFileIcon(result.document.type || "text/plain")}
-                                      <CardTitle className="ml-2">{result.document.name}</CardTitle>
+                                      <CardTitle className="ml-2 truncate">{result.document.name}</CardTitle>
                                     </div>
                                     <Badge className="bg-gradient-to-r from-blue-500 to-indigo-500 text-white">
                                       Score: {result.similarity.toFixed(4)}
