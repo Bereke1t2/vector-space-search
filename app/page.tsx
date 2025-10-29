@@ -928,8 +928,6 @@ export default function Home() {
                           elapsedMs={searchElapsedMs}
                           onExport={handleExportResults}
                         />
-                              ))}
-                            </div>
                           </div>
                         )}
 
