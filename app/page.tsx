@@ -928,9 +928,6 @@ export default function Home() {
                           elapsedMs={searchElapsedMs}
                           onExport={handleExportResults}
                         />
-                                <Badge key={term} variant="outline" className="bg-white dark:bg-slate-800">
-                                  {term}
-                                </Badge>
                               ))}
                             </div>
                           </div>
