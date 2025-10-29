@@ -932,14 +932,14 @@ export default function Home() {
                         <div className="space-y-4">
                           {searchResults.map((result, index) => (
                             <motion.div
-                              key={index}
+                              key={result.docId}
                               initial={{ opacity: 0, y: 20 }}
                               animate={{ opacity: 1, y: 0 }}
                               transition={{ duration: 0.3, delay: index * 0.05 }}
                             >
                               <Card className="overflow-hidden border-none shadow-md hover:shadow-lg transition-shadow">
                                 <CardHeader className="py-4 bg-gradient-to-r from-slate-50 to-blue-50 dark:from-slate-800 dark:to-blue-900/20">
-                                  <div className="flex justify-between items-center">
+                                  <div className="flex justify-between items-center gap-2">
                                     <div className="flex items-center">
                                       {getFileIcon(result.document.type || "text/plain")}
                                       <CardTitle className="ml-2">{result.document.name}</CardTitle>
