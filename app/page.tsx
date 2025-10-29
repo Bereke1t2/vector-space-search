@@ -928,8 +928,6 @@ export default function Home() {
                           elapsedMs={searchElapsedMs}
                           onExport={handleExportResults}
                         />
-                          </div>
-                        )}
 
                         <div className="space-y-4">
                           {searchResults.map((result, index) => (
