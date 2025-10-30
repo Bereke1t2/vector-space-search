@@ -971,6 +971,8 @@ export default function Home() {
                                           className="text-xs bg-indigo-100 text-indigo-800 dark:bg-indigo-900 dark:text-indigo-200"
                                         >
                                           {term}
+                                          {result.termContributions[term] !== undefined &&
+                                            ` (${result.termContributions[term].toFixed(2)})`}
                                         </Badge>
                                       ))}
                                     </div>
