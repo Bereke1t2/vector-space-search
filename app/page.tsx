@@ -956,6 +956,7 @@ export default function Home() {
                                         text={result.document.content}
                                         searchTerms={result.matchingTerms}
                                         phrases={submittedPhrases}
+                                        maxLength={snippetLength}
                                       />
                                     </p>
                                   </div>
@@ -963,7 +964,7 @@ export default function Home() {
                                   <div>
                                     <p className="text-sm text-slate-600 dark:text-slate-400 mb-2">Matching terms:</p>
                                     <div className="flex flex-wrap gap-1.5">
-                                      {result.matchingTerms.map((term: string) => (
+                                      {result.matchingTerms.map((term) => (
                                         <Badge
                                           key={term}
                                           variant="secondary"
