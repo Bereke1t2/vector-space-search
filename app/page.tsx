@@ -985,7 +985,7 @@ export default function Home() {
                       </motion.div>
                     )}
 
-                    {searchQuery && searchResults.length === 0 && (
+                    {submittedQuery && searchResults.length === 0 && (
                       <motion.div
                         className="mt-8 text-center p-12 border border-dashed rounded-lg"
                         initial={{ opacity: 0 }}
@@ -995,7 +995,7 @@ export default function Home() {
                         <SearchIcon className="mx-auto h-12 w-12 text-slate-300 dark:text-slate-600 mb-4" />
                         <p className="text-xl font-medium text-slate-700 dark:text-slate-300">No results found</p>
                         <p className="text-slate-500 dark:text-slate-400 mt-2 max-w-md mx-auto">
-                          Try different search terms, check your document collection, or upload more documents.
+                          Try different search terms, lower the minimum score, or upload more documents.
                         </p>
                       </motion.div>
                     )}
