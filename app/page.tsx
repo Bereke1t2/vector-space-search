@@ -944,8 +944,8 @@ export default function Home() {
                                       {getFileIcon(result.document.type || "text/plain")}
                                       <CardTitle className="ml-2 truncate">{result.document.name}</CardTitle>
                                     </div>
-                                    <Badge className="bg-gradient-to-r from-blue-500 to-indigo-500 text-white">
-                                      Score: {result.similarity.toFixed(4)}
+                                    <Badge className="shrink-0 bg-gradient-to-r from-blue-500 to-indigo-500 text-white">
+                                      Score: {formatScore(result.similarity)}
                                     </Badge>
                                   </div>
                                 </CardHeader>
@@ -955,7 +955,7 @@ export default function Home() {
                                       <HighlightedText
                                         text={result.document.content}
                                         searchTerms={result.matchingTerms}
-                                        maxLength={300}
+                                        phrases={submittedPhrases}
                                       />
                                     </p>
                                   </div>
