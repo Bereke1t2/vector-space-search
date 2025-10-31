@@ -997,6 +997,8 @@ export default function Home() {
                         <p className="text-slate-500 dark:text-slate-400 mt-2 max-w-md mx-auto">
                           Try different search terms, lower the minimum score, or upload more documents.
                         </p>
+                        {suggestions.length > 0 && (
+                          <div className="mt-4">
                       </motion.div>
                     )}
                   </CardContent>
