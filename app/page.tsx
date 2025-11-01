@@ -1002,6 +1002,8 @@ export default function Home() {
                             <p className="text-sm text-slate-500 dark:text-slate-400 mb-2">Did you mean:</p>
                             <div className="flex flex-wrap justify-center gap-2">
                               {suggestions.map((term) => (
+                                <Button
+                                  key={term}
                       </motion.div>
                     )}
                   </CardContent>
