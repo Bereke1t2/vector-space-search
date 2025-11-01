@@ -1010,6 +1010,9 @@ export default function Home() {
                                     setSearchQuery(term)
                                     runSearch(term)
                                   }}
+                                >
+                                  {term}
+                                </Button>
                       </motion.div>
                     )}
                   </CardContent>
