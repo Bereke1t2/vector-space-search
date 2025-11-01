@@ -1008,6 +1008,8 @@ export default function Home() {
                                   size="sm"
                                   onClick={() => {
                                     setSearchQuery(term)
+                                    runSearch(term)
+                                  }}
                       </motion.div>
                     )}
                   </CardContent>
