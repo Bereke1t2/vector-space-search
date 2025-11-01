@@ -1004,6 +1004,8 @@ export default function Home() {
                               {suggestions.map((term) => (
                                 <Button
                                   key={term}
+                                  variant="outline"
+                                  size="sm"
                       </motion.div>
                     )}
                   </CardContent>
