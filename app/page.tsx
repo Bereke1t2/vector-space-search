@@ -1013,6 +1013,8 @@ export default function Home() {
                                 >
                                   {term}
                                 </Button>
+                              ))}
+                            </div>
                       </motion.div>
                     )}
                   </CardContent>
