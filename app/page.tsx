@@ -1006,6 +1006,8 @@ export default function Home() {
                                   key={term}
                                   variant="outline"
                                   size="sm"
+                                  onClick={() => {
+                                    setSearchQuery(term)
                       </motion.div>
                     )}
                   </CardContent>
