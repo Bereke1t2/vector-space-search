@@ -16,3 +16,5 @@ import {
   parseQuery,
   preprocessText,
   rankDocuments,
+  scoreBM25,
+  stem,
