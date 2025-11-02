@@ -11,3 +11,5 @@ import {
   cosineSimilarity,
   extractSnippetWindow,
   findMatches,
+  getCorpusStats,
+  levenshteinDistance,
