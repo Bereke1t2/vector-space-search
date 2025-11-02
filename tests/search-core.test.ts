@@ -9,3 +9,5 @@ import {
   calculateTF,
   calculateTFIDF,
   cosineSimilarity,
+  extractSnippetWindow,
+  findMatches,
