@@ -13,3 +13,6 @@ import {
   findMatches,
   getCorpusStats,
   levenshteinDistance,
+  parseQuery,
+  preprocessText,
+  rankDocuments,
