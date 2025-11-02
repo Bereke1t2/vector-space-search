@@ -2,3 +2,6 @@ import assert from "node:assert/strict"
 import { test } from "node:test"
 import {
   buildModel,
+  calculateAverageDocLength,
+  calculateBM25IDF,
+  calculateIDF,
