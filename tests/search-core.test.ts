@@ -7,3 +7,5 @@ import {
   calculateIDF,
   calculateMagnitude,
   calculateTF,
+  calculateTFIDF,
+  cosineSimilarity,
