@@ -5,3 +5,5 @@ import {
   calculateAverageDocLength,
   calculateBM25IDF,
   calculateIDF,
+  calculateMagnitude,
+  calculateTF,
