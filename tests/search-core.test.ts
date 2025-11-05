@@ -29,3 +29,5 @@ test("related word forms share a stem", () => {
     ["studies", "study"],
     ["studied", "study"],
     ["making", "make"],
+    ["documents", "document"],
+    ["classes", "class"],
