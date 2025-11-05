@@ -35,3 +35,6 @@ test("related word forms share a stem", () => {
     ["happily", "happy"],
     ["movement", "move"],
   ]) {
+    assert.equal(stem(a), stem(b), `${a} / ${b}`)
+  }
+})
