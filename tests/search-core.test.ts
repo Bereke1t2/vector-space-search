@@ -38,3 +38,5 @@ test("related word forms share a stem", () => {
     assert.equal(stem(a), stem(b), `${a} / ${b}`)
   }
 })
+
+test("short words are not cut down to nothing", () => {
