@@ -42,3 +42,5 @@ test("related word forms share a stem", () => {
 test("short words are not cut down to nothing", () => {
   for (const word of ["string", "king", "red", "bus", "class", "analysis"]) {
     assert.equal(stem(word), word)
+  }
+})
