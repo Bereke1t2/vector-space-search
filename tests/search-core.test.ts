@@ -22,3 +22,5 @@ import {
   tokenize,
 } from "../lib/search-core.ts"
 import { createStopwordSet, isStopword } from "../lib/stopwords.ts"
+
+test("related word forms share a stem", () => {
