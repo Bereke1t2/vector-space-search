@@ -18,3 +18,5 @@ import {
   rankDocuments,
   scoreBM25,
   stem,
+  suggestTerms,
+  tokenize,
