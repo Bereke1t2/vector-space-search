@@ -33,3 +33,5 @@ test("related word forms share a stem", () => {
     ["classes", "class"],
     ["falling", "fall"],
     ["happily", "happy"],
+    ["movement", "move"],
+  ]) {
