@@ -24,3 +24,6 @@ import {
 import { createStopwordSet, isStopword } from "../lib/stopwords.ts"
 
 test("related word forms share a stem", () => {
+  for (const [a, b] of [
+    ["running", "run"],
+    ["studies", "study"],
