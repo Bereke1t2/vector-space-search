@@ -20,3 +20,5 @@ import {
   stem,
   suggestTerms,
   tokenize,
+} from "../lib/search-core.ts"
+import { createStopwordSet, isStopword } from "../lib/stopwords.ts"
