@@ -46,3 +46,6 @@ test("short words are not cut down to nothing", () => {
 })
 
 test("contractions are treated as stopwords", () => {
+  assert.deepEqual(preprocessText("Don't panic"), ["panic"])
+  assert.deepEqual(preprocessText("Don\u2019t panic"), ["panic"])
+})
