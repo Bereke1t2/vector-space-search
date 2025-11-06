@@ -53,3 +53,5 @@ test("contractions are treated as stopwords", () => {
 test("custom stopwords can extend defaults", () => {
   const custom = createStopwordSet(["Vector"])
   assert.equal(isStopword("vector", custom), true)
+  assert.equal(isStopword("retrieval", custom), false)
+  assert.deepEqual(preprocessText("Vector retrieval", custom), ["retrieval"])
