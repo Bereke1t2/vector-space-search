@@ -49,3 +49,5 @@ test("contractions are treated as stopwords", () => {
   assert.deepEqual(preprocessText("Don't panic"), ["panic"])
   assert.deepEqual(preprocessText("Don\u2019t panic"), ["panic"])
 })
+
+test("custom stopwords can extend defaults", () => {
