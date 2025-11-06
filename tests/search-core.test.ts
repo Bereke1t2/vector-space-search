@@ -44,3 +44,5 @@ test("short words are not cut down to nothing", () => {
     assert.equal(stem(word), word)
   }
 })
+
+test("contractions are treated as stopwords", () => {
