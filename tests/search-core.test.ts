@@ -55,3 +55,5 @@ test("custom stopwords can extend defaults", () => {
   assert.equal(isStopword("vector", custom), true)
   assert.equal(isStopword("retrieval", custom), false)
   assert.deepEqual(preprocessText("Vector retrieval", custom), ["retrieval"])
+})
+
