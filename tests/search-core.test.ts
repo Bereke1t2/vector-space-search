@@ -60,3 +60,5 @@ test("custom stopwords can extend defaults", () => {
 test("non-Latin text is kept", () => {
   assert.deepEqual(tokenize("ሰላም ዓለም! café"), ["ሰላም", "ዓለም", "café"])
 })
+
+test("a term in every document still has weight", () => {
