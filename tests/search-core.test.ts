@@ -57,3 +57,6 @@ test("custom stopwords can extend defaults", () => {
   assert.deepEqual(preprocessText("Vector retrieval", custom), ["retrieval"])
 })
 
+test("non-Latin text is kept", () => {
+  assert.deepEqual(tokenize("ሰላም ዓለም! café"), ["ሰላም", "ዓለም", "café"])
+})
