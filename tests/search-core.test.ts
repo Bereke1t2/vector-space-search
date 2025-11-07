@@ -64,3 +64,5 @@ test("non-Latin text is kept", () => {
 test("a term in every document still has weight", () => {
   const idf = calculateIDF({ a: new Set(["vector", "rare"]), b: new Set(["vector"]) }, 2)
   assert.ok(idf.vector > 0)
+  assert.ok(idf.rare > idf.vector)
+})
