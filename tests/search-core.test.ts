@@ -66,3 +66,5 @@ test("a term in every document still has weight", () => {
   assert.ok(idf.vector > 0)
   assert.ok(idf.rare > idf.vector)
 })
+
+test("words that match object properties are counted normally", () => {
