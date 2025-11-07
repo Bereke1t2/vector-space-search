@@ -68,3 +68,6 @@ test("a term in every document still has weight", () => {
 })
 
 test("words that match object properties are counted normally", () => {
+  assert.equal(calculateTF(["constructor", "constructor"]).constructor as unknown, 2)
+})
+
