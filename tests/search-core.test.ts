@@ -88,3 +88,5 @@ test("highlighting finds whole words by stem", () => {
   const text = "Several studies ran; understudy did not."
   assert.deepEqual(
     findMatches(text, preprocessText("study")).map((m) => text.slice(m.start, m.end)),
+    ["studies"],
+  )
