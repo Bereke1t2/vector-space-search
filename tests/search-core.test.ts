@@ -86,3 +86,5 @@ test("cosine similarity returns 0 for zero magnitude vectors", () => {
 
 test("highlighting finds whole words by stem", () => {
   const text = "Several studies ran; understudy did not."
+  assert.deepEqual(
+    findMatches(text, preprocessText("study")).map((m) => text.slice(m.start, m.end)),
