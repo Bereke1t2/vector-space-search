@@ -84,3 +84,5 @@ test("cosine similarity returns 0 for zero magnitude vectors", () => {
   assert.equal(cosineSimilarity({ a: 1 }, 1, {}, 0), 0)
 })
 
+test("highlighting finds whole words by stem", () => {
+  const text = "Several studies ran; understudy did not."
