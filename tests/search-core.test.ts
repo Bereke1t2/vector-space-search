@@ -90,3 +90,6 @@ test("highlighting finds whole words by stem", () => {
     findMatches(text, preprocessText("study")).map((m) => text.slice(m.start, m.end)),
     ["studies"],
   )
+})
+
+test("highlighting merges overlapping term and phrase matches", () => {
