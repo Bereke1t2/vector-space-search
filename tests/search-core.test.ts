@@ -73,3 +73,5 @@ test("words that match object properties are counted normally", () => {
 
 test("a single document can be found", () => {
   const tokens = preprocessText("vector search engine")
+  const idf = calculateIDF({ a: new Set(tokens) }, 1)
+  const doc = calculateTFIDF(calculateTF(tokens), idf)
