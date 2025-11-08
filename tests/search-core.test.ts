@@ -77,3 +77,5 @@ test("a single document can be found", () => {
   const doc = calculateTFIDF(calculateTF(tokens), idf)
   const query = calculateTFIDF(calculateTF(preprocessText("vector")), idf)
   assert.ok(cosineSimilarity(query, calculateMagnitude(query), doc, calculateMagnitude(doc)) > 0)
+})
+
