@@ -79,3 +79,6 @@ test("a single document can be found", () => {
   assert.ok(cosineSimilarity(query, calculateMagnitude(query), doc, calculateMagnitude(doc)) > 0)
 })
 
+test("cosine similarity returns 0 for zero magnitude vectors", () => {
+  assert.equal(cosineSimilarity({}, 0, { a: 1 }, 1), 0)
+  assert.equal(cosineSimilarity({ a: 1 }, 1, {}, 0), 0)
