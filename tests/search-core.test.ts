@@ -93,3 +93,5 @@ test("highlighting finds whole words by stem", () => {
 })
 
 test("highlighting merges overlapping term and phrase matches", () => {
+  const text = "The vector space model represents text."
+  const matches = findMatches(text, preprocessText("vector"), ["vector space"])
