@@ -99,3 +99,5 @@ test("highlighting merges overlapping term and phrase matches", () => {
     matches.map((m) => text.slice(m.start, m.end)),
     ["vector space"],
   )
+})
+
