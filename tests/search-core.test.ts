@@ -101,3 +101,5 @@ test("highlighting merges overlapping term and phrase matches", () => {
   )
 })
 
+test("snippet window centers around the first match", () => {
+  const window = extractSnippetWindow(1000, [{ start: 500, end: 510 }], 200)
