@@ -106,3 +106,5 @@ test("snippet window centers around the first match", () => {
   assert.equal(window.end - window.start, 200)
   assert.equal(window.hasLeadingEllipsis, true)
   assert.equal(window.hasTrailingEllipsis, true)
+  assert.ok(window.start <= 500 && window.end >= 510)
+})
