@@ -97,3 +97,5 @@ test("highlighting merges overlapping term and phrase matches", () => {
   const matches = findMatches(text, preprocessText("vector"), ["vector space"])
   assert.deepEqual(
     matches.map((m) => text.slice(m.start, m.end)),
+    ["vector space"],
+  )
