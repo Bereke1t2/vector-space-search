@@ -121,3 +121,5 @@ test("query parser extracts phrases, required terms, and excluded terms", () => 
   assert.ok(!parsed.terms.includes(stem("audio")))
 })
 
+test("BM25 IDF is positive and decreases for common terms", () => {
+  const rare = calculateBM25IDF(10, 1)
