@@ -112,3 +112,5 @@ test("snippet window centers around the first match", () => {
 test("query parser extracts phrases, required terms, and excluded terms", () => {
   const parsed = parseQuery('"vector space" +retrieval -audio ranking')
   assert.deepEqual(parsed.phrases, ["vector space"])
+  assert.deepEqual(parsed.requiredTerms, ["retrieval"])
+  assert.deepEqual(parsed.excludedTerms, ["audio"])
