@@ -117,3 +117,5 @@ test("query parser extracts phrases, required terms, and excluded terms", () => 
   assert.ok(parsed.terms.includes(stem("vector")))
   assert.ok(parsed.terms.includes(stem("space")))
   assert.ok(parsed.terms.includes(stem("retrieval")))
+  assert.ok(parsed.terms.includes(stem("ranking")))
+  assert.ok(!parsed.terms.includes(stem("audio")))
