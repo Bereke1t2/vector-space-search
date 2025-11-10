@@ -114,3 +114,6 @@ test("query parser extracts phrases, required terms, and excluded terms", () => 
   assert.deepEqual(parsed.phrases, ["vector space"])
   assert.deepEqual(parsed.requiredTerms, ["retrieval"])
   assert.deepEqual(parsed.excludedTerms, ["audio"])
+  assert.ok(parsed.terms.includes(stem("vector")))
+  assert.ok(parsed.terms.includes(stem("space")))
+  assert.ok(parsed.terms.includes(stem("retrieval")))
