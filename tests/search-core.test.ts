@@ -139,3 +139,5 @@ test("BM25 ranks documents with higher matching frequency higher", () => {
 
 test("average document length handles empty collections", () => {
   assert.equal(calculateAverageDocLength({}), 0)
+  assert.equal(calculateAverageDocLength({ a: { tokenCount: 10 }, b: { tokenCount: 20 } }), 15)
+})
