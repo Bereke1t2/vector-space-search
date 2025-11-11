@@ -141,3 +141,5 @@ test("average document length handles empty collections", () => {
   assert.equal(calculateAverageDocLength({}), 0)
   assert.equal(calculateAverageDocLength({ a: { tokenCount: 10 }, b: { tokenCount: 20 } }), 15)
 })
+
+test("rankDocuments supports TF-IDF, BM25, filters, and maxResults", () => {
