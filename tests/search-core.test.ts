@@ -128,3 +128,5 @@ test("BM25 IDF is positive and decreases for common terms", () => {
   assert.ok(common > 0)
   assert.equal(calculateBM25IDF(0, 0), 0)
 })
+
+test("BM25 ranks documents with higher matching frequency higher", () => {
