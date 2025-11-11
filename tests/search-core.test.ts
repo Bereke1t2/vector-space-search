@@ -134,3 +134,5 @@ test("BM25 ranks documents with higher matching frequency higher", () => {
   const low = scoreBM25(["vector"], { vector: 1 }, 10, 10, df, 2)
   const high = scoreBM25(["vector"], { vector: 4 }, 10, 10, df, 2)
   assert.ok(high.score > low.score)
+  assert.ok(high.contributions.vector > low.contributions.vector)
+})
