@@ -143,3 +143,5 @@ test("average document length handles empty collections", () => {
 })
 
 test("rankDocuments supports TF-IDF, BM25, filters, and maxResults", () => {
+  const model = buildModel({
+    d1: { name: "ir.txt", type: "text/plain", content: "Information retrieval systems index documents for search." },
