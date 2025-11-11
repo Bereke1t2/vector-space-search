@@ -130,3 +130,5 @@ test("BM25 IDF is positive and decreases for common terms", () => {
 })
 
 test("BM25 ranks documents with higher matching frequency higher", () => {
+  const df = new Map([["vector", 2]])
+  const low = scoreBM25(["vector"], { vector: 1 }, 10, 10, df, 2)
