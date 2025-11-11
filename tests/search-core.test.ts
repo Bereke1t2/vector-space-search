@@ -136,3 +136,6 @@ test("BM25 ranks documents with higher matching frequency higher", () => {
   assert.ok(high.score > low.score)
   assert.ok(high.contributions.vector > low.contributions.vector)
 })
+
+test("average document length handles empty collections", () => {
+  assert.equal(calculateAverageDocLength({}), 0)
