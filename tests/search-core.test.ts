@@ -169,3 +169,6 @@ test("rankDocuments supports TF-IDF, BM25, filters, and maxResults", () => {
 test("corpus stats reports counts and top IDF terms", () => {
   const model = buildModel({
     a: { name: "a.txt", type: "text/plain", content: "vector search engine" },
+    b: { name: "b.txt", type: "text/plain", content: "vector model ranking" },
+  })
+  const stats = getCorpusStats(model, 3)
