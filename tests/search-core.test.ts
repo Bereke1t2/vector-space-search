@@ -161,3 +161,5 @@ test("rankDocuments supports TF-IDF, BM25, filters, and maxResults", () => {
 
   const phrased = rankDocuments(model, '"vector space"')
   assert.deepEqual(
+    phrased.map((r) => r.docId),
+    ["d2"],
