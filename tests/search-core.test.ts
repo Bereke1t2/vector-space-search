@@ -174,3 +174,5 @@ test("corpus stats reports counts and top IDF terms", () => {
   const stats = getCorpusStats(model, 3)
   assert.equal(stats.documentCount, 2)
   assert.equal(stats.totalTokens, 6)
+  assert.equal(stats.avgDocLength, 3)
+  assert.equal(stats.topTerms.length, 3)
