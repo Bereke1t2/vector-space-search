@@ -150,3 +150,5 @@ test("rankDocuments supports TF-IDF, BM25, filters, and maxResults", () => {
   })
 
   const tfidf = rankDocuments(model, "vector space", { model: "tfidf" })
+  assert.equal(tfidf[0].docId, "d2")
+
