@@ -154,3 +154,5 @@ test("rankDocuments supports TF-IDF, BM25, filters, and maxResults", () => {
 
   const bm25 = rankDocuments(model, "vector retrieval", { model: "bm25", maxResults: 2 })
   assert.equal(bm25[0].docId, "d2")
+  assert.ok(bm25.length <= 2)
+
