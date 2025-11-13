@@ -147,3 +147,6 @@ test("rankDocuments supports TF-IDF, BM25, filters, and maxResults", () => {
     d1: { name: "ir.txt", type: "text/plain", content: "Information retrieval systems index documents for search." },
     d2: { name: "vsm.txt", type: "text/plain", content: "The vector space model uses vector weights and tf-idf retrieval." },
     d3: { name: "audio.txt", type: "text/plain", content: "Speech recognition and audio retrieval in NLP." },
+  })
+
+  const tfidf = rankDocuments(model, "vector space", { model: "tfidf" })
