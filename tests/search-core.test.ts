@@ -178,3 +178,5 @@ test("corpus stats reports counts and top IDF terms", () => {
   assert.equal(stats.topTerms.length, 3)
   assert.ok(stats.topTerms[0].idf >= stats.topTerms[2].idf)
 })
+
+test("levenshteinDistance and suggestTerms handle typos and prefixes", () => {
