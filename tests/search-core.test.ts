@@ -165,3 +165,5 @@ test("rankDocuments supports TF-IDF, BM25, filters, and maxResults", () => {
     ["d2"],
   )
 })
+
+test("corpus stats reports counts and top IDF terms", () => {
