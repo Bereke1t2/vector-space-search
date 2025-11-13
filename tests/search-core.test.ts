@@ -158,3 +158,6 @@ test("rankDocuments supports TF-IDF, BM25, filters, and maxResults", () => {
 
   const excluded = rankDocuments(model, "retrieval -audio")
   assert.ok(excluded.every((r) => r.docId !== "d3"))
+
+  const phrased = rankDocuments(model, '"vector space"')
+  assert.deepEqual(
