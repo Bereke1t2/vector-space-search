@@ -156,3 +156,5 @@ test("rankDocuments supports TF-IDF, BM25, filters, and maxResults", () => {
   assert.equal(bm25[0].docId, "d2")
   assert.ok(bm25.length <= 2)
 
+  const excluded = rankDocuments(model, "retrieval -audio")
+  assert.ok(excluded.every((r) => r.docId !== "d3"))
