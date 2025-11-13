@@ -172,3 +172,5 @@ test("corpus stats reports counts and top IDF terms", () => {
     b: { name: "b.txt", type: "text/plain", content: "vector model ranking" },
   })
   const stats = getCorpusStats(model, 3)
+  assert.equal(stats.documentCount, 2)
+  assert.equal(stats.totalTokens, 6)
