@@ -6,3 +6,5 @@ import {
   decodeHtmlEntities,
   detectMimeType,
   formatBytes,
+  formatFileTypeLabel,
+  formatScore,
