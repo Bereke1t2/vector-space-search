@@ -185,3 +185,5 @@ test("levenshteinDistance and suggestTerms handle typos and prefixes", () => {
   assert.equal(levenshteinDistance("", "abc"), 3)
 
   const suggestions = suggestTerms("vectr", ["vector", "space", "model"])
+  assert.deepEqual(suggestions, ["vector"])
+
