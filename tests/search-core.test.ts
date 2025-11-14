@@ -180,3 +180,6 @@ test("corpus stats reports counts and top IDF terms", () => {
 })
 
 test("levenshteinDistance and suggestTerms handle typos and prefixes", () => {
+  assert.equal(levenshteinDistance("vector", "vector"), 0)
+  assert.equal(levenshteinDistance("vectr", "vector"), 1)
+  assert.equal(levenshteinDistance("", "abc"), 3)
