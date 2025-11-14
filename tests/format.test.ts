@@ -4,3 +4,5 @@ import {
   countWords,
   csvToText,
   decodeHtmlEntities,
+  detectMimeType,
+  formatBytes,
