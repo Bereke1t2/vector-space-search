@@ -8,3 +8,5 @@ import {
   formatBytes,
   formatFileTypeLabel,
   formatScore,
+  jsonToText,
+  normalizeTextDocName,
