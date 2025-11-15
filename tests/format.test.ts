@@ -10,3 +10,6 @@ import {
   formatScore,
   jsonToText,
   normalizeTextDocName,
+  serializeSearchResults,
+  stripMarkup,
+} from "../lib/format.ts"
