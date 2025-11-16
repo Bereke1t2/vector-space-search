@@ -13,3 +13,5 @@ import {
   serializeSearchResults,
   stripMarkup,
 } from "../lib/format.ts"
+import { SAMPLE_DOCUMENTS } from "../lib/samples.ts"
+
