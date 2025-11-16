@@ -17,3 +17,5 @@ import { SAMPLE_DOCUMENTS } from "../lib/samples.ts"
 
 test("detectMimeType falls back to file extension when browser omits type", () => {
   assert.equal(detectMimeType("notes.md", ""), "text/markdown")
+  assert.equal(detectMimeType("data.csv", "application/octet-stream"), "text/csv")
+  assert.equal(detectMimeType("page.html", ""), "text/html")
