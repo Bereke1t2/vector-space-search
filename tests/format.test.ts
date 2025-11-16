@@ -21,3 +21,6 @@ test("detectMimeType falls back to file extension when browser omits type", () =
   assert.equal(detectMimeType("page.html", ""), "text/html")
   assert.equal(detectMimeType("doc.txt", "text/plain"), "text/plain")
   assert.equal(detectMimeType("README", ""), "text/plain")
+})
+
+test("formatFileTypeLabel returns compact labels", () => {
