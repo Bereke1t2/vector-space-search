@@ -15,3 +15,5 @@ import {
 } from "../lib/format.ts"
 import { SAMPLE_DOCUMENTS } from "../lib/samples.ts"
 
+test("detectMimeType falls back to file extension when browser omits type", () => {
+  assert.equal(detectMimeType("notes.md", ""), "text/markdown")
