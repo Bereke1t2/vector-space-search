@@ -30,3 +30,5 @@ test("formatFileTypeLabel returns compact labels", () => {
   )
   assert.equal(formatFileTypeLabel("application/msword"), "doc")
   assert.equal(formatFileTypeLabel("text/markdown"), "markdown")
+  assert.equal(formatFileTypeLabel(""), "text")
+})
