@@ -28,3 +28,5 @@ test("formatFileTypeLabel returns compact labels", () => {
     formatFileTypeLabel("application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
     "docx",
   )
+  assert.equal(formatFileTypeLabel("application/msword"), "doc")
+  assert.equal(formatFileTypeLabel("text/markdown"), "markdown")
