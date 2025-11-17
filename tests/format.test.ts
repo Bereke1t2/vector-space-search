@@ -43,3 +43,6 @@ test("stripMarkup removes scripts, styles, comments, and tags", () => {
 })
 
 test("csvToText and jsonToText normalize structured inputs", () => {
+  assert.equal(csvToText('name,role\n"Ada",engineer'), "name role Ada engineer")
+  assert.equal(jsonToText('{"a":1}'), '{\n  "a": 1\n}')
+  assert.throws(() => jsonToText("{bad"))
