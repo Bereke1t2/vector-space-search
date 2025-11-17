@@ -35,3 +35,5 @@ test("formatFileTypeLabel returns compact labels", () => {
 
 test("decodeHtmlEntities decodes named and numeric entities", () => {
   assert.equal(decodeHtmlEntities("A &amp; B &lt; C &quot;D&#39; &#x21;"), "A & B < C \"D' !")
+})
+
