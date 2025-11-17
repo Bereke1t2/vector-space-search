@@ -39,3 +39,5 @@ test("decodeHtmlEntities decodes named and numeric entities", () => {
 
 test("stripMarkup removes scripts, styles, comments, and tags", () => {
   const html = "<html><head><style>body{color:red}</style></head><body><!--hi--><script>alert(1)</script><p>Hello &amp; world</p></body></html>"
+  assert.equal(stripMarkup(html), "Hello & world")
+})
