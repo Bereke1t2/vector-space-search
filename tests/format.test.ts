@@ -26,3 +26,5 @@ test("detectMimeType falls back to file extension when browser omits type", () =
 test("formatFileTypeLabel returns compact labels", () => {
   assert.equal(
     formatFileTypeLabel("application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
+    "docx",
+  )
