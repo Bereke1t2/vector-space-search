@@ -70,3 +70,5 @@ test("serializeSearchResults produces valid structured JSON", () => {
     {
       docId: "doc-1",
       document: { name: "sample.txt", content: "vector space", type: "text/plain" },
+      similarity: 0.87654321,
+      model: "bm25",
