@@ -63,3 +63,5 @@ test("normalizeTextDocName sanitizes characters and appends .txt", () => {
   assert.equal(normalizeTextDocName("my notes", 1), "my notes.txt")
   assert.equal(normalizeTextDocName("report.md", 1), "report.md")
   assert.equal(normalizeTextDocName("a/b:c", 1), "a-b-c.txt")
+})
+
