@@ -74,3 +74,5 @@ test("serializeSearchResults produces valid structured JSON", () => {
       model: "bm25",
       queryTerms: ["vector"],
       matchingTerms: ["vector"],
+      termContributions: { vector: 0.87654321 },
+    },
