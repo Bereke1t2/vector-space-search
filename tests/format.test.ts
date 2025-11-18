@@ -54,3 +54,6 @@ test("countWords, formatScore, and formatBytes handle edge cases", () => {
   assert.equal(formatScore(0.5), "0.5000")
   assert.equal(formatScore(Number.NaN, 2), "0.00")
   assert.equal(formatBytes(0), "0 B")
+  assert.equal(formatBytes(512), "512 B")
+  assert.equal(formatBytes(2048), "2.0 KB")
+})
