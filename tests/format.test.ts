@@ -68,3 +68,5 @@ test("normalizeTextDocName sanitizes characters and appends .txt", () => {
 test("serializeSearchResults produces valid structured JSON", () => {
   const json = serializeSearchResults("vector", [
     {
+      docId: "doc-1",
+      document: { name: "sample.txt", content: "vector space", type: "text/plain" },
