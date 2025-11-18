@@ -61,3 +61,5 @@ test("countWords, formatScore, and formatBytes handle edge cases", () => {
 test("normalizeTextDocName sanitizes characters and appends .txt", () => {
   assert.equal(normalizeTextDocName("", 3), "Document-3.txt")
   assert.equal(normalizeTextDocName("my notes", 1), "my notes.txt")
+  assert.equal(normalizeTextDocName("report.md", 1), "report.md")
+  assert.equal(normalizeTextDocName("a/b:c", 1), "a-b-c.txt")
