@@ -48,3 +48,5 @@ test("csvToText and jsonToText normalize structured inputs", () => {
   assert.throws(() => jsonToText("{bad"))
 })
 
+test("countWords, formatScore, and formatBytes handle edge cases", () => {
+  assert.equal(countWords(""), 0)
