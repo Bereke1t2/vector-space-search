@@ -57,3 +57,5 @@ test("countWords, formatScore, and formatBytes handle edge cases", () => {
   assert.equal(formatBytes(512), "512 B")
   assert.equal(formatBytes(2048), "2.0 KB")
 })
+
+test("normalizeTextDocName sanitizes characters and appends .txt", () => {
