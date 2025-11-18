@@ -72,3 +72,5 @@ test("serializeSearchResults produces valid structured JSON", () => {
       document: { name: "sample.txt", content: "vector space", type: "text/plain" },
       similarity: 0.87654321,
       model: "bm25",
+      queryTerms: ["vector"],
+      matchingTerms: ["vector"],
