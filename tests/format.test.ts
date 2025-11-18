@@ -65,3 +65,6 @@ test("normalizeTextDocName sanitizes characters and appends .txt", () => {
   assert.equal(normalizeTextDocName("a/b:c", 1), "a-b-c.txt")
 })
 
+test("serializeSearchResults produces valid structured JSON", () => {
+  const json = serializeSearchResults("vector", [
+    {
