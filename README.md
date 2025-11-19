@@ -2,8 +2,6 @@
 
 An interactive client-side search engine that implements both the **Vector Space Model (TF-IDF + cosine similarity)** and **Okapi BM25** for information retrieval. Upload documents in multiple formats (or load the built-in samples), inspect corpus statistics, and run ranked searches with highlighted snippets and query operators.
 
-## Table of Contents
-
 - [Features](#features)
 - [Demo](#demo)
 - [How It Works](#how-it-works)
