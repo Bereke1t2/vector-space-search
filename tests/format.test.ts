@@ -85,3 +85,5 @@ test("serializeSearchResults produces valid structured JSON", () => {
   assert.equal(parsed.results[0].score, 0.876543)
 })
 
+test("built-in sample documents are populated", () => {
+  assert.equal(SAMPLE_DOCUMENTS.length, 3)
