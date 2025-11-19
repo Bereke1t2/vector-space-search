@@ -87,3 +87,6 @@ test("serializeSearchResults produces valid structured JSON", () => {
 
 test("built-in sample documents are populated", () => {
   assert.equal(SAMPLE_DOCUMENTS.length, 3)
+  for (const sample of SAMPLE_DOCUMENTS) {
+    assert.ok(sample.name.endsWith(".txt"))
+    assert.ok(sample.content.length > 100)
