@@ -81,3 +81,5 @@ test("serializeSearchResults produces valid structured JSON", () => {
   assert.equal(parsed.query, "vector")
   assert.equal(parsed.totalResults, 1)
   assert.equal(parsed.model, "bm25")
+  assert.equal(parsed.results[0].rank, 1)
+  assert.equal(parsed.results[0].score, 0.876543)
