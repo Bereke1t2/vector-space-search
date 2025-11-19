@@ -90,3 +90,5 @@ test("built-in sample documents are populated", () => {
   for (const sample of SAMPLE_DOCUMENTS) {
     assert.ok(sample.name.endsWith(".txt"))
     assert.ok(sample.content.length > 100)
+  }
+})
