@@ -76,3 +76,6 @@ test("serializeSearchResults produces valid structured JSON", () => {
       matchingTerms: ["vector"],
       termContributions: { vector: 0.87654321 },
     },
+  ])
+  const parsed = JSON.parse(json)
+  assert.equal(parsed.query, "vector")
