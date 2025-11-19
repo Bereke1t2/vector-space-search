@@ -1,7 +1,6 @@
 # Vector Space Model Search Engine
 
-
-A modern, interactive search engine that implements the Vector Space Model for information retrieval. This application allows users to upload multiple documents in various formats, process them using the vector space model, and perform semantic searches with ranked results.
+An interactive client-side search engine that implements both the **Vector Space Model (TF-IDF + cosine similarity)** and **Okapi BM25** for information retrieval. Upload documents in multiple formats (or load the built-in samples), inspect corpus statistics, and run ranked searches with highlighted snippets and query operators.
 
 ## Table of Contents
 
