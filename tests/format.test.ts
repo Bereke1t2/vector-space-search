@@ -79,3 +79,5 @@ test("serializeSearchResults produces valid structured JSON", () => {
   ])
   const parsed = JSON.parse(json)
   assert.equal(parsed.query, "vector")
+  assert.equal(parsed.totalResults, 1)
+  assert.equal(parsed.model, "bm25")
