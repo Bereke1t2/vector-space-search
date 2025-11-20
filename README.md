@@ -1,11 +1,10 @@
 # Vector Space Model Search Engine
 
 An interactive client-side search engine that implements both the **Vector Space Model (TF-IDF + cosine similarity)** and **Okapi BM25** for information retrieval. Upload documents in multiple formats (or load the built-in samples), inspect corpus statistics, and run ranked searches with highlighted snippets and query operators.
-- [Troubleshooting](#troubleshooting)
 
 ## Features
 
-- **Multiple File Format Support**:
+- **Multiple File Format Support**
   - Text Files (.txt)
   - PDF Documents (.pdf)
   - Word Documents (.doc, .docx)
