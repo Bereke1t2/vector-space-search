@@ -12,8 +12,8 @@ An interactive client-side search engine that implements both the **Vector Space
   - Extension-based MIME fallback when browsers report an empty or generic type
   - Safe HTML/XML stripping that drops `<script>`, `<style>`, and comments and decodes entities
 
-- **Document Processing**:
-  - Text tokenization
+- **Text Processing & Indexing**
+  - Unicode-aware tokenization with smart-quote normalization and contraction handling
   - Stopword removal
   - Word stemming
   - Term frequency (TF) calculation
