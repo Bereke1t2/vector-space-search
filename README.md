@@ -26,6 +26,8 @@ An interactive client-side search engine that implements both the **Vector Space
   - Adjustable result limit (Top 5/10/25/50), minimum score threshold, and snippet length
   - Centered excerpt highlighting for both stemmed terms and exact phrases
   - Per-term score contributions shown on each result card
+  - "Did you mean?" vocabulary suggestions (prefix and Levenshtein distance) on empty results
+  - One-click JSON export for both search results and corpus statistics
 
 - **User Interface**:
   - Modern, responsive design
