@@ -18,9 +18,9 @@ An interactive client-side search engine that implements both the **Vector Space
   - Consistent suffix stemming for documents and queries
   - Smoothed TF-IDF weighting (`log(1 + N / df)`) so single-document corpora stay searchable
   - Prototype-safe term frequency maps (`Object.create(null)`)
-  - TF-IDF weighting
+  - Browser-safe `localStorage` index persistence (`vectorSpaceModelData.v2`)
 
-- **Search Capabilities**:
+- **Search & Ranking**
   - Semantic search using vector space model
   - Cosine similarity for document ranking
   - Matching term highlighting
