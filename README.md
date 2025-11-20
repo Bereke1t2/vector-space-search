@@ -29,8 +29,8 @@ An interactive client-side search engine that implements both the **Vector Space
   - "Did you mean?" vocabulary suggestions (prefix and Levenshtein distance) on empty results
   - One-click JSON export for both search results and corpus statistics
 
-- **User Interface**:
-  - Modern, responsive design
+- **User Interface**
+  - Drag-and-drop file upload, direct text input, and one-click sample document loader
   - Drag-and-drop file upload
   - Document statistics visualization
   - Interactive search results
