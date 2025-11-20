@@ -21,9 +21,9 @@ An interactive client-side search engine that implements both the **Vector Space
   - Browser-safe `localStorage` index persistence (`vectorSpaceModelData.v2`)
 
 - **Search & Ranking**
-  - Semantic search using vector space model
-  - Cosine similarity for document ranking
-  - Matching term highlighting
+  - Switchable ranking models: **TF-IDF Cosine Similarity** and **Okapi BM25**
+  - Query operators: `"exact phrases"`, `+required` terms, and `-excluded` terms
+  - Adjustable result limit (Top 5/10/25/50), minimum score threshold, and snippet length
   - Detailed search results
 
 - **User Interface**:
