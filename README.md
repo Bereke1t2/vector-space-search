@@ -16,8 +16,8 @@ An interactive client-side search engine that implements both the **Vector Space
   - Unicode-aware tokenization with smart-quote normalization and contraction handling
   - Modular English stopword list (`lib/stopwords.ts`)
   - Consistent suffix stemming for documents and queries
-  - Term frequency (TF) calculation
-  - Inverse document frequency (IDF) calculation
+  - Smoothed TF-IDF weighting (`log(1 + N / df)`) so single-document corpora stay searchable
+  - Prototype-safe term frequency maps (`Object.create(null)`)
   - TF-IDF weighting
 
 - **Search Capabilities**:
