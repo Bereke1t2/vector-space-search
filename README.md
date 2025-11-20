@@ -7,8 +7,8 @@ An interactive client-side search engine that implements both the **Vector Space
 - **Multiple File Format Support**
   - Plain text (`.txt`) and Markdown (`.md`, `.markdown`)
   - PDF documents (`.pdf`) via `pdfjs-dist`
-  - Word Documents (.doc, .docx)
-  - CSV Files (.csv)
+  - Word documents (`.doc`, `.docx`) — simplified text extraction
+  - CSV (`.csv`), JSON (`.json`), HTML (`.html`, `.htm`), and XML (`.xml`)
   - JSON Files (.json)
   - HTML Files (.html)
   - XML Files (.xml)
