@@ -24,7 +24,8 @@ An interactive client-side search engine that implements both the **Vector Space
   - Switchable ranking models: **TF-IDF Cosine Similarity** and **Okapi BM25**
   - Query operators: `"exact phrases"`, `+required` terms, and `-excluded` terms
   - Adjustable result limit (Top 5/10/25/50), minimum score threshold, and snippet length
-  - Detailed search results
+  - Centered excerpt highlighting for both stemmed terms and exact phrases
+  - Per-term score contributions shown on each result card
 
 - **User Interface**:
   - Modern, responsive design
