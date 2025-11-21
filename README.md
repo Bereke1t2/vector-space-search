@@ -35,11 +35,11 @@ An interactive client-side search engine that implements both the **Vector Space
   - Statistics dashboard with document count, unique terms, total tokens, average length, and top IDF terms
   - Light and dark theme toggle
   - Keyboard shortcuts (`Enter` to search, `Escape` to clear)
-3. **Search**: Search across documents and view ranked results
 
 ## How It Works
 
-### Vector Space Model Explained
+1. **Term Frequency (TF)**: Counts occurrences of each stemmed term within a document.
+2. **Inverse Document Frequency (IDF)**:
 
 The Vector Space Model represents documents and queries as vectors in a high-dimensional space, where each dimension corresponds to a term in the vocabulary. This allows for:
 
