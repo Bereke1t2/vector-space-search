@@ -42,6 +42,8 @@ An interactive client-side search engine that implements both the **Vector Space
 2. **Inverse Document Frequency (IDF)**:
    - TF-IDF: `IDF(t) = log(1 + N / df(t))`
    - BM25: `IDF(t) = log(1 + (N - df(t) + 0.5) / (df(t) + 0.5))`
+3. **TF-IDF Weight**: `TF-IDF(t, d) = TF(t, d) × IDF(t)`
+4. **Cosine Similarity**: `cos(θ) = (A · B) / (||A|| × ||B||)`
 
 The Vector Space Model represents documents and queries as vectors in a high-dimensional space, where each dimension corresponds to a term in the vocabulary. This allows for:
 
