@@ -47,9 +47,6 @@ An interactive client-side search engine that implements both the **Vector Space
 5. **BM25**: Combines saturated term frequency with document-length normalization (`k1 = 1.5`, `b = 0.75`).
 
 ## Getting Started
-2. **Similarity calculation** between documents and queries
-3. **Ranked retrieval** based on relevance scores
-
 ### Key Concepts
 
 1. **Term Frequency (TF)**:
