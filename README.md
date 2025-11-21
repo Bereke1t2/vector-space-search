@@ -44,8 +44,9 @@ An interactive client-side search engine that implements both the **Vector Space
    - BM25: `IDF(t) = log(1 + (N - df(t) + 0.5) / (df(t) + 0.5))`
 3. **TF-IDF Weight**: `TF-IDF(t, d) = TF(t, d) × IDF(t)`
 4. **Cosine Similarity**: `cos(θ) = (A · B) / (||A|| × ||B||)`
+5. **BM25**: Combines saturated term frequency with document-length normalization (`k1 = 1.5`, `b = 0.75`).
 
-The Vector Space Model represents documents and queries as vectors in a high-dimensional space, where each dimension corresponds to a term in the vocabulary. This allows for:
+## Getting Started
 
 1. **Mathematical representation** of documents and queries
 2. **Similarity calculation** between documents and queries
