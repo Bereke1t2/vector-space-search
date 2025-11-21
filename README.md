@@ -33,9 +33,8 @@ An interactive client-side search engine that implements both the **Vector Space
   - Drag-and-drop file upload, direct text input, and one-click sample document loader
   - Word and character counts on uploaded document cards
   - Statistics dashboard with document count, unique terms, total tokens, average length, and top IDF terms
-  - Interactive search results
-  - Animations and transitions
-  - **Light and dark mode support with theme toggle**
+  - Light and dark theme toggle
+  - Keyboard shortcuts (`Enter` to search, `Escape` to clear)
   - **Search term highlighting in results**
 
 ## Demo
