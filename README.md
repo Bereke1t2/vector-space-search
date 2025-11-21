@@ -35,8 +35,6 @@ An interactive client-side search engine that implements both the **Vector Space
   - Statistics dashboard with document count, unique terms, total tokens, average length, and top IDF terms
   - Light and dark theme toggle
   - Keyboard shortcuts (`Enter` to search, `Escape` to clear)
-  - **Search term highlighting in results**
-
 ## Demo
 
 The application consists of three main sections:
