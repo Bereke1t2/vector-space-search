@@ -40,6 +40,8 @@ An interactive client-side search engine that implements both the **Vector Space
 
 1. **Term Frequency (TF)**: Counts occurrences of each stemmed term within a document.
 2. **Inverse Document Frequency (IDF)**:
+   - TF-IDF: `IDF(t) = log(1 + N / df(t))`
+   - BM25: `IDF(t) = log(1 + (N - df(t) + 0.5) / (df(t) + 0.5))`
 
 The Vector Space Model represents documents and queries as vectors in a high-dimensional space, where each dimension corresponds to a term in the vocabulary. This allows for:
 
