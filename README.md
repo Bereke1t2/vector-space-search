@@ -47,8 +47,6 @@ An interactive client-side search engine that implements both the **Vector Space
 5. **BM25**: Combines saturated term frequency with document-length normalization (`k1 = 1.5`, `b = 0.75`).
 
 ## Getting Started
-   - Combines TF and IDF to give importance to terms that are frequent in a document but rare across all documents
-   - Formula: TF-IDF(t,d) = TF(t,d) × IDF(t)
 
 4. **Cosine Similarity**:
    - Measures the similarity between two vectors (documents or queries)
