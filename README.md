@@ -47,8 +47,6 @@ An interactive client-side search engine that implements both the **Vector Space
 5. **BM25**: Combines saturated term frequency with document-length normalization (`k1 = 1.5`, `b = 0.75`).
 
 ## Getting Started
-1. **Term Frequency (TF)**:
-   - Measures how frequently a term occurs in a document
    - Formula: TF(t,d) = Number of times term t appears in document d
 
 2. **Inverse Document Frequency (IDF)**:
