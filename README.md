@@ -77,5 +77,7 @@ npm run build
 - `lib/format.ts` — MIME detection, HTML/XML/CSV/JSON helpers, word counts, and JSON export formatting
 - `lib/samples.ts` — Built-in sample documents matching `examples/`
 - `lib/vector-space-model-client.ts` — Browser file extraction, model lifecycle, and `localStorage` persistence
+- `tests/` — Unit tests (`search-core.test.ts`, `format.test.ts`)
+- `examples/` — Sample text documents (`sample1.txt`, `sample2.txt`, `sample3.txt`)
 
 These sample documents can be used to quickly test the functionality of the search engine without having to create your own test files.
