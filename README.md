@@ -72,5 +72,7 @@ npm run build
 - `app/` — Next.js App Router layout, styles, and main search UI (`app/page.tsx`)
 - `components/` — Reusable UI components (`highlighted-text.tsx`, `document-card.tsx`, `search-stats.tsx`, `theme-toggle.tsx`, `theme-provider.tsx`, and `ui/`)
 - `lib/types.ts` — Shared TypeScript interfaces for indexing, queries, and search results
+- `lib/stopwords.ts` — English stopword list and customization helpers
+- `lib/search-core.ts` — Pure tokenization, stemming, TF-IDF, BM25, query parsing, snippet windowing, suggestions, and ranking
 
 These sample documents can be used to quickly test the functionality of the search engine without having to create your own test files.
