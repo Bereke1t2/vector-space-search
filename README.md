@@ -58,8 +58,9 @@ An interactive client-side search engine that implements both the **Vector Space
 ```bash
 npm install
 npm run dev
+```
 
-\`\`\`bash
+### Testing & Build
 git clone https://github.com/yourusername/vector-space-search.git
 cd vector-space-search
 \`\`\`
