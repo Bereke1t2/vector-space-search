@@ -82,3 +82,5 @@ npm run build
 
 ## Example Queries
 
+- `information retrieval`
+- `"vector space" model`
