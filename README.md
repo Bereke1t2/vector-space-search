@@ -80,4 +80,5 @@ npm run build
 - `tests/` — Unit tests (`search-core.test.ts`, `format.test.ts`)
 - `examples/` — Sample text documents (`sample1.txt`, `sample2.txt`, `sample3.txt`)
 
-These sample documents can be used to quickly test the functionality of the search engine without having to create your own test files.
+## Example Queries
+
