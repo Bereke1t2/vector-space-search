@@ -70,7 +70,7 @@ npm run build
 ## Project Structure
 
 - `app/` — Next.js App Router layout, styles, and main search UI (`app/page.tsx`)
-- `sample2.txt`: Information about the Vector Space Model
-- `sample3.txt`: Information about Natural Language Processing
+- `components/` — Reusable UI components (`highlighted-text.tsx`, `document-card.tsx`, `search-stats.tsx`, `theme-toggle.tsx`, `theme-provider.tsx`, and `ui/`)
+- `lib/types.ts` — Shared TypeScript interfaces for indexing, queries, and search results
 
 These sample documents can be used to quickly test the functionality of the search engine without having to create your own test files.
