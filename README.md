@@ -53,9 +53,9 @@ An interactive client-side search engine that implements both the **Vector Space
 - Node.js 22.6+ recommended for running TypeScript unit tests directly with `node --test` (Node 18+ for running the Next.js app)
 - npm
 
-### Installation
+### Installation & Development
 
-1. **Clone the repository**:
+```bash
 
 \`\`\`bash
 git clone https://github.com/yourusername/vector-space-search.git
