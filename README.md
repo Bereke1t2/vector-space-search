@@ -47,12 +47,11 @@ An interactive client-side search engine that implements both the **Vector Space
 5. **BM25**: Combines saturated term frequency with document-length normalization (`k1 = 1.5`, `b = 0.75`).
 
 ## Getting Started
-## Project Setup
 
 ### Prerequisites
 
-- Node.js (version 16.x or higher)
-- npm or yarn package manager
+- Node.js 22.6+ recommended for running TypeScript unit tests directly with `node --test` (Node 18+ for running the Next.js app)
+- npm
 
 ### Installation
 
