@@ -74,5 +74,8 @@ npm run build
 - `lib/types.ts` — Shared TypeScript interfaces for indexing, queries, and search results
 - `lib/stopwords.ts` — English stopword list and customization helpers
 - `lib/search-core.ts` — Pure tokenization, stemming, TF-IDF, BM25, query parsing, snippet windowing, suggestions, and ranking
+- `lib/format.ts` — MIME detection, HTML/XML/CSV/JSON helpers, word counts, and JSON export formatting
+- `lib/samples.ts` — Built-in sample documents matching `examples/`
+- `lib/vector-space-model-client.ts` — Browser file extraction, model lifecycle, and `localStorage` persistence
 
 These sample documents can be used to quickly test the functionality of the search engine without having to create your own test files.
