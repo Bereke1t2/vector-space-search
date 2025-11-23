@@ -67,9 +67,9 @@ npm test
 npm run build
 ```
 
-The project includes example documents in the `examples` folder that you can use to test the search engine:
+## Project Structure
 
-- `sample1.txt`: Information about Information Retrieval Systems
+- `app/` — Next.js App Router layout, styles, and main search UI (`app/page.tsx`)
 - `sample2.txt`: Information about the Vector Space Model
 - `sample3.txt`: Information about Natural Language Processing
 
