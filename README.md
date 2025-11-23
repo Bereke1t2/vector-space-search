@@ -64,6 +64,8 @@ npm run dev
 
 ```bash
 npm test
+npm run build
+```
 
 The project includes example documents in the `examples` folder that you can use to test the search engine:
 
