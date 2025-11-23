@@ -61,8 +61,6 @@ npm run dev
 ```
 
 ### Testing & Build
-git clone https://github.com/yourusername/vector-space-search.git
-cd vector-space-search
 \`\`\`
 
 ## Example Documents
