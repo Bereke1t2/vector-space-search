@@ -86,3 +86,6 @@ npm run build
 - `"vector space" model`
 - `+retrieval -audio`
 - `natural language processing`
+
+## License
+
