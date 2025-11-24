@@ -84,3 +84,5 @@ npm run build
 
 - `information retrieval`
 - `"vector space" model`
+- `+retrieval -audio`
+- `natural language processing`
