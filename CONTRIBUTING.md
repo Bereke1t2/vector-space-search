@@ -11,7 +11,6 @@ Thank you for considering contributing to the Vector Space Model Search Engine! 
 - [Coding Standards](#coding-standards)
 - [Testing](#testing)
 - [Documentation](#documentation)
-- [Community](#community)
 
 ## Code of Conduct
 
