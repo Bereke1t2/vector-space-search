@@ -21,12 +21,12 @@ Be respectful, constructive, and considerate in issues, discussions, and pull re
 ### Prerequisites
 
 - Node.js (22.6+ recommended to run `npm test` directly with native TypeScript execution)
-- npm or yarn package manager
+- npm
 - Git
 
 ### Setting Up the Development Environment
 
-1. Fork the repository on GitHub
+1. Fork the repository on GitHub.
 2. Clone your fork locally:
    ```bash
    git clone https://github.com/YOUR-USERNAME/vector-space-search.git
