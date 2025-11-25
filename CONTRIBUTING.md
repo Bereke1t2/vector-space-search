@@ -31,3 +31,5 @@ Be respectful, constructive, and considerate in issues, discussions, and pull re
    ```bash
    git clone https://github.com/YOUR-USERNAME/vector-space-search.git
    cd vector-space-search
+   ```
+3. Install dependencies and start the development server:
