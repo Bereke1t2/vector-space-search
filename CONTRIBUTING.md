@@ -47,3 +47,5 @@ Be respectful, constructive, and considerate in issues, discussions, and pull re
 
 ## Pull Request Process
 
+- Keep pull requests focused and concise.
+- Describe the problem, approach, and any scoring or storage-schema changes (bump `MODEL_VERSION` and `STORAGE_KEY` if indexed data changes).
