@@ -33,3 +33,6 @@ Be respectful, constructive, and considerate in issues, discussions, and pull re
    cd vector-space-search
    ```
 3. Install dependencies and start the development server:
+   ```bash
+   npm install
+   npm run dev
