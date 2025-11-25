@@ -14,13 +14,13 @@ Thank you for considering contributing to the Vector Space Model Search Engine! 
 
 ## Code of Conduct
 
-This project adheres to a Code of Conduct that all contributors are expected to follow. By participating, you are expected to uphold this code. Please report unacceptable behavior.
+Be respectful, constructive, and considerate in issues, discussions, and pull requests.
 
 ## Getting Started
 
 ### Prerequisites
 
-- Node.js (version 16.x or higher)
+- Node.js (22.6+ recommended to run `npm test` directly with native TypeScript execution)
 - npm or yarn package manager
 - Git
 
