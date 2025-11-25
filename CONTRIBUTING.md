@@ -40,3 +40,5 @@ Be respectful, constructive, and considerate in issues, discussions, and pull re
 
 ## Development Workflow
 
+1. Create a feature or fix branch from `main`.
+2. Keep core retrieval logic pure and framework-free inside `lib/search-core.ts`, `lib/stopwords.ts`, and `lib/format.ts`.
