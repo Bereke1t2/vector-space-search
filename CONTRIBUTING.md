@@ -44,3 +44,6 @@ Be respectful, constructive, and considerate in issues, discussions, and pull re
 2. Keep core retrieval logic pure and framework-free inside `lib/search-core.ts`, `lib/stopwords.ts`, and `lib/format.ts`.
 3. Add or update unit tests in `tests/` for any new parsing, scoring, or formatting behavior.
 4. Run `npm test` and `npm run build` before opening a pull request.
+
+## Pull Request Process
+
