@@ -36,3 +36,5 @@ Be respectful, constructive, and considerate in issues, discussions, and pull re
    ```bash
    npm install
    npm run dev
+   ```
+
