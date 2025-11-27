@@ -55,3 +55,6 @@ Be respectful, constructive, and considerate in issues, discussions, and pull re
 
 - Follow the repository's TypeScript strict-mode settings and functional component style.
 - Use `Object.create(null)` or `Map` for arbitrary term dictionaries so words like `constructor` or `toString` cannot collide with object prototypes.
+- Guard browser-only globals (`window`, `localStorage`) so modules stay safe during SSR and testing.
+- Include accessible `aria-label` attributes on icon-only buttons.
+
