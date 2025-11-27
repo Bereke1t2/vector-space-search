@@ -60,3 +60,5 @@ Be respectful, constructive, and considerate in issues, discussions, and pull re
 
 ## Testing
 
+Unit tests use Node's built-in test runner:
+
