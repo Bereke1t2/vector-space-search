@@ -51,3 +51,5 @@ Be respectful, constructive, and considerate in issues, discussions, and pull re
 - Describe the problem, approach, and any scoring or storage-schema changes (bump `MODEL_VERSION` and `STORAGE_KEY` if indexed data changes).
 - Note how you tested your changes.
 
+## Coding Standards
+
