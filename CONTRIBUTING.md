@@ -53,3 +53,5 @@ Be respectful, constructive, and considerate in issues, discussions, and pull re
 
 ## Coding Standards
 
+- Follow the repository's TypeScript strict-mode settings and functional component style.
+- Use `Object.create(null)` or `Map` for arbitrary term dictionaries so words like `constructor` or `toString` cannot collide with object prototypes.
