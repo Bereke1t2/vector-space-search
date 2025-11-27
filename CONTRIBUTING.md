@@ -62,3 +62,5 @@ Be respectful, constructive, and considerate in issues, discussions, and pull re
 
 Unit tests use Node's built-in test runner:
 
+```bash
+npm test
