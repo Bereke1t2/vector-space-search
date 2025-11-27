@@ -58,3 +58,5 @@ Be respectful, constructive, and considerate in issues, discussions, and pull re
 - Guard browser-only globals (`window`, `localStorage`) so modules stay safe during SSR and testing.
 - Include accessible `aria-label` attributes on icon-only buttons.
 
+## Testing
+
