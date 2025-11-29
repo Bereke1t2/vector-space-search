@@ -11,3 +11,5 @@ All notable changes to this project are documented in this file.
 - Built-in **Load Sample Docs** action, **Export JSON** for search results, **Export Stats**, and **Clear Index** controls.
 - Result limit (`Top 5/10/25/50`), minimum score filter, and configurable snippet length.
 - "Did you mean?" vocabulary suggestions using prefix matching and Levenshtein distance when queries return no matches.
+- Extracted `components/document-card.tsx` and `components/search-stats.tsx` components.
+- Average document length card on the Statistics tab and word/character counts on uploaded document cards.
