@@ -9,3 +9,5 @@ All notable changes to this project are documented in this file.
 - Query parser supporting `"exact phrases"`, `+required` terms, and `-excluded` terms.
 - Modular `lib/types.ts`, `lib/stopwords.ts`, `lib/format.ts`, and `lib/samples.ts` modules.
 - Built-in **Load Sample Docs** action, **Export JSON** for search results, **Export Stats**, and **Clear Index** controls.
+- Result limit (`Top 5/10/25/50`), minimum score filter, and configurable snippet length.
+- "Did you mean?" vocabulary suggestions using prefix matching and Levenshtein distance when queries return no matches.
