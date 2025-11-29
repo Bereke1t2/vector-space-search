@@ -66,3 +66,6 @@ Unit tests use Node's built-in test runner:
 npm test
 ```
 
+## Documentation
+
+When adding ranking modes, query syntax, or supported file formats, update `README.md` and `CHANGELOG.md` in the same change.
