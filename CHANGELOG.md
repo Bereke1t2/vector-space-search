@@ -22,3 +22,5 @@ All notable changes to this project are documented in this file.
 - Switched IDF to smoothed `log(1 + N / df)` so terms present in every document retain non-zero weight.
 - Versioned `localStorage` persistence key to `vectorSpaceModelData.v2` and guarded access for SSR safety.
 - Upgraded `stripMarkup` to remove `<script>`, `<style>`, and comment blocks and decode common HTML entities.
+- Improved `HighlightedText` to highlight merged term and phrase ranges within centered snippet windows.
+- Updated `README.md` with BM25 formulas, query syntax, testing instructions, and project layout.
