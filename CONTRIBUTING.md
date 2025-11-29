@@ -64,3 +64,5 @@ Unit tests use Node's built-in test runner:
 
 ```bash
 npm test
+```
+
