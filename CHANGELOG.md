@@ -17,3 +17,6 @@ All notable changes to this project are documented in this file.
 - Expanded unit test suites in `tests/search-core.test.ts` and `tests/format.test.ts`.
 - Documented workflow, coding standards, and testing guidelines in `CONTRIBUTING.md`.
 
+### Changed
+- Extracted pure text processing and scoring logic into `lib/search-core.ts`.
+- Switched IDF to smoothed `log(1 + N / df)` so terms present in every document retain non-zero weight.
