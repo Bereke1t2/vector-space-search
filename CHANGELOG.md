@@ -15,3 +15,5 @@ All notable changes to this project are documented in this file.
 - Average document length card on the Statistics tab and word/character counts on uploaded document cards.
 - Markdown (`.md`, `.markdown`) support with extension-based MIME fallback detection.
 - Expanded unit test suites in `tests/search-core.test.ts` and `tests/format.test.ts`.
+- Documented workflow, coding standards, and testing guidelines in `CONTRIBUTING.md`.
+
