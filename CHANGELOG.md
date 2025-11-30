@@ -24,3 +24,5 @@ All notable changes to this project are documented in this file.
 - Upgraded `stripMarkup` to remove `<script>`, `<style>`, and comment blocks and decode common HTML entities.
 - Improved `HighlightedText` to highlight merged term and phrase ranges within centered snippet windows.
 - Updated `README.md` with BM25 formulas, query syntax, testing instructions, and project layout.
+
+### Fixed
