@@ -28,3 +28,6 @@ All notable changes to this project are documented in this file.
 ### Fixed
 - Fixed stale closure bug in drag-and-drop file uploads by using functional state updates in `processFiles`.
 - Fixed prototype property collisions in term frequency maps by using `Object.create(null)` and `Object.hasOwn`.
+- Fixed `components/theme-provider.tsx` `ThemeProviderProps` import compatibility with `next-themes`.
+- Added `pdfjs-dist` webpack alias (`canvas = false`) in `next.config.mjs` to keep browser builds clean.
+- Added accessible labels on icon-only remove and clear buttons and keyboard `Escape` clearing on search.
