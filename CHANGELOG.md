@@ -26,3 +26,5 @@ All notable changes to this project are documented in this file.
 - Updated `README.md` with BM25 formulas, query syntax, testing instructions, and project layout.
 
 ### Fixed
+- Fixed stale closure bug in drag-and-drop file uploads by using functional state updates in `processFiles`.
+- Fixed prototype property collisions in term frequency maps by using `Object.create(null)` and `Object.hasOwn`.
