@@ -1,113 +1,92 @@
 # Vector Space Model Search Engine
 
-
-A modern, interactive search engine that implements the Vector Space Model for information retrieval. This application allows users to upload multiple documents in various formats, process them using the vector space model, and perform semantic searches with ranked results.
-
-## Table of Contents
-
-- [Features](#features)
-- [Demo](#demo)
-- [How It Works](#how-it-works)
-- [Project Setup](#project-setup)
-- [Usage Guide](#usage-guide)
-- [Technical Implementation](#technical-implementation)
-- [File Structure](#file-structure)
-- [Customization](#customization)
-- [Troubleshooting](#troubleshooting)
+An interactive client-side search engine that implements both the **Vector Space Model (TF-IDF + cosine similarity)** and **Okapi BM25** for information retrieval. Upload documents in multiple formats (or load the built-in samples), inspect corpus statistics, and run ranked searches with highlighted snippets and query operators.
 
 ## Features
 
-- **Multiple File Format Support**:
-  - Text Files (.txt)
-  - PDF Documents (.pdf)
-  - Word Documents (.doc, .docx)
-  - CSV Files (.csv)
-  - JSON Files (.json)
-  - HTML Files (.html)
-  - XML Files (.xml)
+- **Multiple File Format Support**
+  - Plain text (`.txt`) and Markdown (`.md`, `.markdown`)
+  - PDF documents (`.pdf`) via `pdfjs-dist`
+  - Word documents (`.doc`, `.docx`) — simplified text extraction
+  - CSV (`.csv`), JSON (`.json`), HTML (`.html`, `.htm`), and XML (`.xml`)
+  - Extension-based MIME fallback when browsers report an empty or generic type
+  - Safe HTML/XML stripping that drops `<script>`, `<style>`, and comments and decodes entities
 
-- **Document Processing**:
-  - Text tokenization
-  - Stopword removal
-  - Word stemming
-  - Term frequency (TF) calculation
-  - Inverse document frequency (IDF) calculation
-  - TF-IDF weighting
+- **Text Processing & Indexing**
+  - Unicode-aware tokenization with smart-quote normalization and contraction handling
+  - Modular English stopword list (`lib/stopwords.ts`)
+  - Consistent suffix stemming for documents and queries
+  - Smoothed TF-IDF weighting (`log(1 + N / df)`) so single-document corpora stay searchable
+  - Prototype-safe term frequency maps (`Object.create(null)`)
+  - Browser-safe `localStorage` index persistence (`vectorSpaceModelData.v2`)
 
-- **Search Capabilities**:
-  - Semantic search using vector space model
-  - Cosine similarity for document ranking
-  - Matching term highlighting
-  - Detailed search results
+- **Search & Ranking**
+  - Switchable ranking models: **TF-IDF Cosine Similarity** and **Okapi BM25**
+  - Query operators: `"exact phrases"`, `+required` terms, and `-excluded` terms
+  - Adjustable result limit (Top 5/10/25/50), minimum score threshold, and snippet length
+  - Centered excerpt highlighting for both stemmed terms and exact phrases
+  - Per-term score contributions shown on each result card
+  - "Did you mean?" vocabulary suggestions (prefix and Levenshtein distance) on empty results
+  - One-click JSON export for both search results and corpus statistics
 
-- **User Interface**:
-  - Modern, responsive design
-  - Drag-and-drop file upload
-  - Document statistics visualization
-  - Interactive search results
-  - Animations and transitions
-  - **Light and dark mode support with theme toggle**
-  - **Search term highlighting in results**
-
-## Demo
-
-The application consists of three main sections:
-
-1. **Upload Documents**: Upload files or enter text directly
-2. **Statistics**: View document statistics and term frequencies
-3. **Search**: Search across documents and view ranked results
+- **User Interface**
+  - Drag-and-drop file upload, direct text input, and one-click sample document loader
+  - Word and character counts on uploaded document cards
+  - Statistics dashboard with document count, unique terms, total tokens, average length, and top IDF terms
+  - Light and dark theme toggle
+  - Keyboard shortcuts (`Enter` to search, `Escape` to clear)
 
 ## How It Works
 
-### Vector Space Model Explained
-
-The Vector Space Model represents documents and queries as vectors in a high-dimensional space, where each dimension corresponds to a term in the vocabulary. This allows for:
-
-1. **Mathematical representation** of documents and queries
-2. **Similarity calculation** between documents and queries
-3. **Ranked retrieval** based on relevance scores
-
-### Key Concepts
-
-1. **Term Frequency (TF)**:
-   - Measures how frequently a term occurs in a document
-   - Formula: TF(t,d) = Number of times term t appears in document d
-
+1. **Term Frequency (TF)**: Counts occurrences of each stemmed term within a document.
 2. **Inverse Document Frequency (IDF)**:
-   - Measures how important a term is across all documents
-   - Formula: IDF(t) = log(Total number of documents / Number of documents containing term t)
+   - TF-IDF: `IDF(t) = log(1 + N / df(t))`
+   - BM25: `IDF(t) = log(1 + (N - df(t) + 0.5) / (df(t) + 0.5))`
+3. **TF-IDF Weight**: `TF-IDF(t, d) = TF(t, d) × IDF(t)`
+4. **Cosine Similarity**: `cos(θ) = (A · B) / (||A|| × ||B||)`
+5. **BM25**: Combines saturated term frequency with document-length normalization (`k1 = 1.5`, `b = 0.75`).
 
-3. **TF-IDF Weight**:
-   - Combines TF and IDF to give importance to terms that are frequent in a document but rare across all documents
-   - Formula: TF-IDF(t,d) = TF(t,d) × IDF(t)
-
-4. **Cosine Similarity**:
-   - Measures the similarity between two vectors (documents or queries)
-   - Formula: cos(θ) = (A·B) / (||A|| × ||B||)
-   - Where A·B is the dot product and ||A||, ||B|| are the magnitudes
-
-## Project Setup
+## Getting Started
 
 ### Prerequisites
 
-- Node.js (version 16.x or higher)
-- npm or yarn package manager
+- Node.js 22.6+ recommended for running TypeScript unit tests directly with `node --test` (Node 18+ for running the Next.js app)
+- npm
 
-### Installation
+### Installation & Development
 
-1. **Clone the repository**:
+```bash
+npm install
+npm run dev
+```
 
-\`\`\`bash
-git clone https://github.com/yourusername/vector-space-search.git
-cd vector-space-search
-\`\`\`
+### Testing & Build
 
-## Example Documents
+```bash
+npm test
+npm run build
+```
 
-The project includes example documents in the `examples` folder that you can use to test the search engine:
+## Project Structure
 
-- `sample1.txt`: Information about Information Retrieval Systems
-- `sample2.txt`: Information about the Vector Space Model
-- `sample3.txt`: Information about Natural Language Processing
+- `app/` — Next.js App Router layout, styles, and main search UI (`app/page.tsx`)
+- `components/` — Reusable UI components (`highlighted-text.tsx`, `document-card.tsx`, `search-stats.tsx`, `theme-toggle.tsx`, `theme-provider.tsx`, and `ui/`)
+- `lib/types.ts` — Shared TypeScript interfaces for indexing, queries, and search results
+- `lib/stopwords.ts` — English stopword list and customization helpers
+- `lib/search-core.ts` — Pure tokenization, stemming, TF-IDF, BM25, query parsing, snippet windowing, suggestions, and ranking
+- `lib/format.ts` — MIME detection, HTML/XML/CSV/JSON helpers, word counts, and JSON export formatting
+- `lib/samples.ts` — Built-in sample documents matching `examples/`
+- `lib/vector-space-model-client.ts` — Browser file extraction, model lifecycle, and `localStorage` persistence
+- `tests/` — Unit tests (`search-core.test.ts`, `format.test.ts`)
+- `examples/` — Sample text documents (`sample1.txt`, `sample2.txt`, `sample3.txt`)
 
-These sample documents can be used to quickly test the functionality of the search engine without having to create your own test files.
+## Example Queries
+
+- `information retrieval`
+- `"vector space" model`
+- `+retrieval -audio`
+- `natural language processing`
+
+## License
+
+MIT — see [LICENSE](LICENSE).
